@@ -1,5 +1,172 @@
 {
  "version": 1,
+ "settings": {
+  "optionColors": {
+   "status": {
+    "超想看": "red",
+    "想看": "blue",
+    "考慮看": "gray",
+    "想推坑": "pink",
+    "觀看中": "yellow",
+    "棄坑中": "purple",
+    "已看完": "green"
+   },
+   "category": {
+    "動畫": "yellow",
+    "劇": "blue",
+    "實境秀": "purple",
+    "動畫電影": "red",
+    "電影": "green"
+   },
+   "origin": {
+    "日本": "blue",
+    "歐美": "yellow",
+    "韓國": "green",
+    "台灣": "purple",
+    "中國": "red",
+    "印度": "default"
+   },
+   "popularity": {
+    "霸權": "red",
+    "有名": "blue",
+    "普通": "green",
+    "冷門": "gray"
+   },
+   "tags": {
+    "熱血": "red",
+    "奇幻": "blue",
+    "運動": "purple",
+    "劇情": "yellow",
+    "日常": "brown",
+    "戀愛": "pink",
+    "搞笑": "green",
+    "洋蔥": "purple",
+    "治癒": "orange",
+    "致鬱": "default",
+    "溫腥": "pink",
+    "戰鬥": "brown",
+    "音樂": "green",
+    "異世界": "blue",
+    "經費": "yellow",
+    "懸疑": "gray",
+    "勵志": "orange",
+    "實境": "default",
+    "英雄": "brown",
+    "恐怖": "purple",
+    "血腥": "red"
+   }
+  },
+  "siteTitle": "Our Media List",
+  "options": {
+   "status": [
+    "超想看",
+    "想看",
+    "考慮看",
+    "想推坑",
+    "觀看中",
+    "棄坑中",
+    "已看完"
+   ],
+   "category": [
+    "動畫",
+    "劇",
+    "實境秀",
+    "動畫電影",
+    "電影"
+   ],
+   "origin": [
+    "日本",
+    "歐美",
+    "韓國",
+    "台灣",
+    "中國",
+    "印度"
+   ],
+   "popularity": [
+    "霸權",
+    "有名",
+    "普通",
+    "冷門"
+   ],
+   "tags": [
+    "熱血",
+    "奇幻",
+    "運動",
+    "劇情",
+    "日常",
+    "戀愛",
+    "搞笑",
+    "洋蔥",
+    "治癒",
+    "致鬱",
+    "溫腥",
+    "戰鬥",
+    "音樂",
+    "異世界",
+    "經費",
+    "懸疑",
+    "勵志",
+    "實境",
+    "英雄",
+    "恐怖",
+    "血腥"
+   ]
+  },
+  "people": {
+   "xu": {
+    "name": "許",
+    "avatar": ""
+   },
+   "zhu": {
+    "name": "朱",
+    "avatar": ""
+   }
+  },
+  "tiers": [
+   {
+    "label": "SSS",
+    "desc": "神作",
+    "min": 9.5,
+    "color": "#e5484d"
+   },
+   {
+    "label": "S",
+    "desc": "超好看",
+    "min": 8.5,
+    "color": "#e2a336"
+   },
+   {
+    "label": "A",
+    "desc": "好看",
+    "min": 7.5,
+    "color": "#8e4ec6"
+   },
+   {
+    "label": "B",
+    "desc": "還不錯",
+    "min": 6.5,
+    "color": "#3e63dd"
+   },
+   {
+    "label": "C",
+    "desc": "微妙",
+    "min": 5.5,
+    "color": "#30a46c"
+   },
+   {
+    "label": "D",
+    "desc": "不太行",
+    "min": 4.5,
+    "color": "#7c7c85"
+   },
+   {
+    "label": "E",
+    "desc": "大便",
+    "min": 0,
+    "color": "#8d6346"
+   }
+  ]
+ },
  "items": [
   {
    "id": "2ee70cd7c619804aa84ade9982e4159d",
@@ -2993,61 +3160,5 @@
    "cover": "covers/43c70cd7c619801fa232eb6f5106574a.webp"
   }
  ],
- "settings": {
-  "optionColors": {
-   "status": {
-    "超想看": "red",
-    "想看": "blue",
-    "考慮看": "gray",
-    "想推坑": "pink",
-    "觀看中": "yellow",
-    "棄坑中": "purple",
-    "已看完": "green"
-   },
-   "origin": {
-    "歐美": "yellow",
-    "中國": "red",
-    "台灣": "purple",
-    "韓國": "green",
-    "日本": "blue",
-    "印度": "default"
-   },
-   "tags": {
-    "熱血": "red",
-    "奇幻": "blue",
-    "運動": "purple",
-    "劇情": "yellow",
-    "日常": "brown",
-    "戀愛": "pink",
-    "搞笑": "green",
-    "洋蔥": "purple",
-    "治癒": "orange",
-    "致鬱": "default",
-    "溫腥": "pink",
-    "戰鬥": "brown",
-    "音樂": "green",
-    "異世界": "blue",
-    "經費": "yellow",
-    "懸疑": "gray",
-    "勵志": "orange",
-    "實境": "default",
-    "英雄": "brown",
-    "恐怖": "purple",
-    "血腥": "red"
-   },
-   "popularity": {
-    "霸權": "red",
-    "有名": "blue",
-    "普通": "green",
-    "冷門": "gray"
-   },
-   "category": {
-    "動畫": "yellow",
-    "劇": "blue",
-    "實境秀": "purple",
-    "動畫電影": "red",
-    "電影": "green"
-   }
-  }
- }
+ "deleted": {}
 }
