@@ -188,7 +188,17 @@
      "zhuScore"
     ],
     "cardW": 210,
-    "layout": "v"
+    "layout": "v",
+    "sort": [
+     {
+      "key": "status",
+      "dir": -1
+     },
+     {
+      "key": "endDate",
+      "dir": -1
+     }
+    ]
    }
   }
  },
