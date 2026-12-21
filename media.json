@@ -165,7 +165,21 @@
     "min": 0,
     "color": "#8d6346"
    }
-  ]
+  ],
+  "viewDefaults": {
+   "table": {
+    "sort": [
+     {
+      "key": "status",
+      "dir": 1
+     },
+     {
+      "key": "endDate",
+      "dir": -1
+     }
+    ]
+   }
+  }
  },
  "items": [
   {
