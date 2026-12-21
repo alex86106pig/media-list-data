@@ -178,6 +178,17 @@
       "dir": -1
      }
     ]
+   },
+   "gallery": {
+    "fields": [
+     "category",
+     "season",
+     "startDate",
+     "xuScore",
+     "zhuScore"
+    ],
+    "cardW": 210,
+    "layout": "v"
    }
   }
  },
