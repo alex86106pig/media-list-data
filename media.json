@@ -185,7 +185,7 @@
   {
    "id": "2ee70cd7c619804aa84ade9982e4159d",
    "createdAt": "2026-01-20T17:13:35.315Z",
-   "updatedAt": "2026-08-10T01:23:10.297Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 12,
    "status": "想看",
@@ -198,12 +198,30 @@
    "minutes": 23,
    "premiere": "2024年4月",
    "title": "失憶投捕",
-   "cover": "covers/2ee70cd7c619804aa84ade9982e4159d.webp"
+   "cover": "covers/2ee70cd7c619804aa84ade9982e4159d.webp",
+   "themes": [
+    {
+     "id": "be2583eb96b96d24f70b0b4f77e27182",
+     "kind": "片頭曲",
+     "title": "TVアニメ『忘却バッテリー』ノンクレジットオープニング映像｜Mrs. GREEN APPLE「ライラック」",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=Bcy8yp6iYGI",
+     "start": 0
+    },
+    {
+     "id": "4289a11fd2ab4c7334a9567c3c7ce6cc",
+     "kind": "片尾曲",
+     "title": "TVアニメ『忘却バッテリー』ノンクレジットエンディング映像｜マカロニえんぴつ「忘レナ唄」",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=ry9Mlnj3lnc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f370cd7c6198045b109cd45dac2cb7f",
    "createdAt": "2026-01-25T04:33:36.724Z",
-   "updatedAt": "2026-08-10T01:23:11.691Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 13,
    "status": "想看",
@@ -216,23 +234,59 @@
    "minutes": 23,
    "premiere": "2025年7月",
    "title": "CITY",
-   "cover": "covers/2f370cd7c6198045b109cd45dac2cb7f.webp"
+   "cover": "covers/2f370cd7c6198045b109cd45dac2cb7f.webp",
+   "themes": [
+    {
+     "id": "a0efa1ceb04f64f49ea016747ca85aa6",
+     "kind": "片頭曲",
+     "title": "TVアニメ『CITY THE ANIMATION』ノンクレジットオープニング主題歌映像／Furui Riho「Hello」",
+     "artist": "京アニチャンネル",
+     "url": "https://www.youtube.com/watch?v=10eZAXGuVT4",
+     "start": 0
+    },
+    {
+     "id": "fca0f611601a4a265d0e5fdd3e478adc",
+     "kind": "片尾曲",
+     "title": "TVアニメ『CITY THE ANIMATION』ノンクレジットエンディング主題歌映像／TOMOO「LUCKY」",
+     "artist": "京アニチャンネル",
+     "url": "https://www.youtube.com/watch?v=bP9yvQKl02Q",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "39070cd7c61980169195fb189ac8dcd9",
    "createdAt": "2026-07-01T01:18:29.566Z",
-   "updatedAt": "2026-08-10T01:23:23.297Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "status": "想看",
    "origin": "日本",
    "popularity": "有名",
    "category": "動畫",
-   "title": "魔法帽的工作室"
+   "title": "魔法帽的工作室",
+   "themes": [
+    {
+     "id": "cfc53ad0d4156f4dbc5a367b288e446f",
+     "kind": "片頭曲",
+     "title": "【ノンクレジットOP】TVアニメ「とんがり帽子のアトリエ」ノンクレジットオープニング映像｜Eve「風のアンセム」feat. suis from ヨルシカ",
+     "artist": "TVアニメ「とんがり帽子のアトリエ」公式",
+     "url": "https://www.youtube.com/watch?v=rQ0S_0CepIo",
+     "start": 0
+    },
+    {
+     "id": "04e3045131916c5f23fd51d040d18519",
+     "kind": "片尾曲",
+     "title": "【ノンクレジットED】TVアニメ「とんがり帽子のアトリエ」ノンクレジットエンディング映像｜Nakamura Hak「ただ美しい呪い」",
+     "artist": "TVアニメ「とんがり帽子のアトリエ」公式",
+     "url": "https://www.youtube.com/watch?v=tN_1OM5BGws",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c6198056bf18dee08af89a8e",
    "createdAt": "2026-01-27T04:13:05.063Z",
-   "updatedAt": "2026-09-09T07:58:38.832Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 24,
    "status": "考慮看",
@@ -242,12 +296,30 @@
    "minutes": 23,
    "premiere": "2025年4月",
    "title": "凸變英雄 X",
-   "cover": "covers/2f570cd7c6198056bf18dee08af89a8e.webp"
+   "cover": "covers/2f570cd7c6198056bf18dee08af89a8e.webp",
+   "themes": [
+    {
+     "id": "29518865703b5fdeb7bf2f819604fc8c",
+     "kind": "片頭曲",
+     "title": "New Type of Hero(《凸變英雄X》動畫原聲帶)",
+     "artist": "Chatterbox",
+     "url": "https://www.youtube.com/watch?v=EU9Cxak8_UA",
+     "start": 0
+    },
+    {
+     "id": "00a9d2762f6424d88b0121f953cb3f47",
+     "kind": "片尾曲",
+     "title": "SennaRin \"KONTINUUM\" Music Video",
+     "artist": "SennaRin official YouTube channel",
+     "url": "https://www.youtube.com/watch?v=qRcfxfHvdes",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f670cd7c61980868f99c3df4f00bce8",
    "createdAt": "2026-01-28T03:08:18.320Z",
-   "updatedAt": "2026-09-09T07:58:32.078Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~8季",
    "episodes": 81,
    "status": "考慮看",
@@ -260,23 +332,51 @@
    "minutes": 23,
    "premiere": "2013年12月",
    "title": "Rick & Morty",
-   "cover": "covers/2f670cd7c61980868f99c3df4f00bce8.webp"
+   "cover": "covers/2f670cd7c61980868f99c3df4f00bce8.webp",
+   "themes": [
+    {
+     "id": "e25cc1981349c55ba5d4cf9d8ad7dfaa",
+     "kind": "主題曲",
+     "title": "Rick and Morty Official Soundtrack | Don't Look Back - Kotomi & Ryan Elder | Rick and Morty",
+     "artist": "Rick",
+     "url": "https://www.youtube.com/watch?v=1l3iLpOiSHQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "39070cd7c6198000923ceb43727dd37f",
    "createdAt": "2026-07-01T01:18:36.568Z",
-   "updatedAt": "2026-09-09T07:58:36.082Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "status": "考慮看",
    "origin": "日本",
    "popularity": "普通",
    "category": "動畫",
-   "title": "杖與劍的魔劍譚"
+   "title": "杖與劍的魔劍譚",
+   "themes": [
+    {
+     "id": "d81af61fd170170bf138aa8d5eddac53",
+     "kind": "片頭曲",
+     "title": "TVアニメ『杖と剣のウィストリア』ノンクレジットオープニング映像｜PENGUIN RESEARCH「Fire and Fear」",
+     "artist": "isekai channel @バンダイナムコフィルムワークス",
+     "url": "https://www.youtube.com/watch?v=VJLJ15yIQlI",
+     "start": 0
+    },
+    {
+     "id": "027bea3bd6e09773a1e5c6a385c2123e",
+     "kind": "片尾曲",
+     "title": "【TRUE】「フローズン」Music Video（TVアニメ『杖と剣のウィストリア』エンディング主題歌）",
+     "artist": "TRUE Lantis Official Channel",
+     "url": "https://www.youtube.com/watch?v=YJJSdQldxtM",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c61980d18516cfd3e25dfadc",
    "createdAt": "2026-01-27T09:32:38.578Z",
-   "updatedAt": "2026-08-10T01:23:41.784Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 4,
    "status": "考慮看",
@@ -286,12 +386,22 @@
    "minutes": 60,
    "premiere": "2025年3月",
    "title": "混沌少年時",
-   "cover": "covers/2f570cd7c61980d18516cfd3e25dfadc.webp"
+   "cover": "covers/2f570cd7c61980d18516cfd3e25dfadc.webp",
+   "themes": [
+    {
+     "id": "857217e50a83258e28b69d57119aa2b7",
+     "kind": "主題曲",
+     "title": "Adolescence",
+     "artist": "Aaron May",
+     "url": "https://www.youtube.com/watch?v=9N1xDowNWSo",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f670cd7c61980929aecd75a7598c538",
    "createdAt": "2026-01-28T04:18:00.593Z",
-   "updatedAt": "2026-08-10T01:23:55.191Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全3季",
    "episodes": 26,
    "status": "考慮看",
@@ -304,12 +414,22 @@
    "minutes": 60,
    "premiere": "2017年12月",
    "title": "闇",
-   "cover": "covers/2f670cd7c61980929aecd75a7598c538.webp"
+   "cover": "covers/2f670cd7c61980929aecd75a7598c538.webp",
+   "themes": [
+    {
+     "id": "508c94bbff44d5a66cb775efb2166fb0",
+     "kind": "主題曲",
+     "title": "Apparat - Goodbye - Dark (Netflix) Theme Song",
+     "artist": "Mute",
+     "url": "https://www.youtube.com/watch?v=66VnOdk6oto",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980668fc7d56c066a4d3b",
    "createdAt": "2026-01-20T08:08:57.980Z",
-   "updatedAt": "2026-08-10T01:23:58.820Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "status": "考慮看",
    "origin": "日本",
@@ -322,12 +442,22 @@
    "minutes": 23,
    "premiere": "2026年1月",
    "title": "判處勇者刑",
-   "cover": "covers/2ee70cd7c61980668fc7d56c066a4d3b.webp"
+   "cover": "covers/2ee70cd7c61980668fc7d56c066a4d3b.webp",
+   "themes": [
+    {
+     "id": "ec201dbfa7d701f8f65a94cc4c114247",
+     "kind": "片頭曲",
+     "title": "SPYAIR \"Kill the Noise\" Music Video（the TV anime “Sentenced to Be a Hero”）",
+     "artist": "SPYAIR Official YouTube Channel",
+     "url": "https://www.youtube.com/watch?v=N79bSihoRUk",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980ae8553ef51a32f05ab",
    "createdAt": "2026-01-20T12:33:51.898Z",
-   "updatedAt": "2026-08-10T01:24:00.444Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第3季",
    "episodes": 11,
    "status": "考慮看",
@@ -342,12 +472,30 @@
    "minutes": 23,
    "premiere": "2026年1月",
    "title": "我推的孩子-S3",
-   "cover": "covers/2ee70cd7c61980ae8553ef51a32f05ab.webp"
+   "cover": "covers/2ee70cd7c61980ae8553ef51a32f05ab.webp",
+   "themes": [
+    {
+     "id": "47b16fd275f45c2f0d161d69755ac817",
+     "kind": "片頭曲",
+     "title": "【OSHI NO KO】 Season 3 Non-Credit Opening | CHANMINA \"TEST ME\"",
+     "artist": "TVアニメ【推しの子】公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=QgIQbeRzkkc",
+     "start": 0
+    },
+    {
+     "id": "3c99fb6ffaa89e175c93803395a53141",
+     "kind": "片尾曲",
+     "title": "【OSHI NO KO】 Season 3 Non-Credit Ending | natori \"Serenade\"",
+     "artist": "TVアニメ【推しの子】公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=ZWvFR00t-NE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ef70cd7c6198078b506de3f1b8b26ce",
    "createdAt": "2026-01-21T06:55:21.907Z",
-   "updatedAt": "2026-08-10T01:24:02.054Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全6季",
    "episodes": 63,
    "status": "考慮看",
@@ -360,12 +508,22 @@
    "minutes": 45,
    "premiere": "2015年2月",
    "title": "絕命律師",
-   "cover": "covers/2ef70cd7c6198078b506de3f1b8b26ce.webp"
+   "cover": "covers/2ef70cd7c6198078b506de3f1b8b26ce.webp",
+   "themes": [
+    {
+     "id": "5b8b408ef049348ce15f49b6047b2ebf",
+     "kind": "主題曲",
+     "title": "Better Call Saul Theme by Little Barrie Full Original Song",
+     "artist": "Pratik Vaidya",
+     "url": "https://www.youtube.com/watch?v=yBm4K00SMEk",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ef70cd7c619804fb531df10ec680ee9",
    "createdAt": "2026-01-21T06:55:29.132Z",
-   "updatedAt": "2026-08-10T01:24:03.785Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全5季",
    "episodes": 62,
    "status": "考慮看",
@@ -378,12 +536,22 @@
    "minutes": 50,
    "premiere": "2008年1月",
    "title": "絕命毒師",
-   "cover": "covers/2ef70cd7c619804fb531df10ec680ee9.webp"
+   "cover": "covers/2ef70cd7c619804fb531df10ec680ee9.webp",
+   "themes": [
+    {
+     "id": "528032f84a784e8e4ea5c1fd4a0285ee",
+     "kind": "主題曲",
+     "title": "Breaking Bad Main Title Theme (Extended)",
+     "artist": "Dave Porter",
+     "url": "https://www.youtube.com/watch?v=ilfYnhXD-bE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980c8bdbdd51f5547c530",
    "createdAt": "2026-01-22T06:42:49.935Z",
-   "updatedAt": "2026-08-10T01:24:05.152Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 25,
    "status": "考慮看",
@@ -396,7 +564,17 @@
    "minutes": 23,
    "premiere": "2022年4月",
    "title": "夏日回憶",
-   "cover": "covers/2f070cd7c61980c8bdbdd51f5547c530.webp"
+   "cover": "covers/2f070cd7c61980c8bdbdd51f5547c530.webp",
+   "themes": [
+    {
+     "id": "695214e7adb17f0eb33cfbcb9197ba0e",
+     "kind": "片頭曲",
+     "title": "亜咲花「夏夢ノイジー」Music Video Full ver.（TVアニメ『サマータイムレンダ』2nd OP）",
+     "artist": "亜咲花公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=jdB-2YgI7Bw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f470cd7c61980c89fdccfa6041e36b1",
@@ -420,7 +598,7 @@
   {
    "id": "2f470cd7c6198033b618c9ac98fea73e",
    "createdAt": "2026-01-26T09:09:46.958Z",
-   "updatedAt": "2026-08-10T01:24:16.053Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 10,
    "status": "考慮看",
@@ -433,12 +611,22 @@
    "minutes": 23,
    "premiere": "2018年1月",
    "title": "惡魔人",
-   "cover": "covers/2f470cd7c6198033b618c9ac98fea73e.webp"
+   "cover": "covers/2f470cd7c6198033b618c9ac98fea73e.webp",
+   "themes": [
+    {
+     "id": "d1b803b43dea7760bc1685cb3e8377b6",
+     "kind": "片頭曲",
+     "title": "D.V.M.N. (Theme from \"DEVILMAN crybaby\")",
+     "artist": "kensuke ushio",
+     "url": "https://www.youtube.com/watch?v=A0ajIeNqHVI",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c619801cb0fef5ea5b1d9afb",
    "createdAt": "2026-01-27T04:11:45.921Z",
-   "updatedAt": "2026-08-10T01:24:17.960Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 24,
    "status": "考慮看",
@@ -452,12 +640,22 @@
    "minutes": 23,
    "premiere": "2025年7月",
    "title": "GACHIAGUTA",
-   "cover": "covers/2f570cd7c619801cb0fef5ea5b1d9afb.webp"
+   "cover": "covers/2f570cd7c619801cb0fef5ea5b1d9afb.webp",
+   "themes": [
+    {
+     "id": "99d9d592c7b3ebeaad35eec3bae7fb94",
+     "kind": "片頭曲",
+     "title": "【MV】LET'S JUST CRASH - Mori Calliope (GACHIAKUTA TV Anime 2nd Opening )",
+     "artist": "Mori Calliope Ch. hololive",
+     "url": "https://www.youtube.com/watch?v=do8EmK-XoAg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c61980c1b1c4db7779e50525",
    "createdAt": "2026-01-27T04:29:50.377Z",
-   "updatedAt": "2026-08-10T01:24:19.903Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 12,
    "status": "考慮看",
@@ -471,12 +669,22 @@
    "minutes": 23,
    "premiere": "2025年4月",
    "title": "末日後酒店",
-   "cover": "covers/2f570cd7c61980c1b1c4db7779e50525.webp"
+   "cover": "covers/2f570cd7c61980c1b1c4db7779e50525.webp",
+   "themes": [
+    {
+     "id": "c3fe0f217d8b8df66f077ffe0d690b1e",
+     "kind": "片頭曲",
+     "title": "TVアニメ「アポカリプスホテル」ノンクレジットオープニング｜ aiko「skirt」",
+     "artist": "CyberAgent ANIME",
+     "url": "https://www.youtube.com/watch?v=oHs-XfeUjIU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2fc70cd7c619808485b7cefb9e68930f",
    "createdAt": "2026-02-03T00:43:29.994Z",
-   "updatedAt": "2026-08-10T01:24:22.014Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 13,
    "status": "考慮看",
@@ -486,7 +694,17 @@
    "minutes": 23,
    "premiere": "2020年1月",
    "title": "ID:INVADED",
-   "cover": "covers/2fc70cd7c619808485b7cefb9e68930f.webp"
+   "cover": "covers/2fc70cd7c619808485b7cefb9e68930f.webp",
+   "themes": [
+    {
+     "id": "495e10f38d8928a2e741f4d5ed45daab",
+     "kind": "片頭曲",
+     "title": "ID:INVADED [OPENING FULL] [Lyrics CC]『Mr. Fixer』by Sou",
+     "artist": "Fixed",
+     "url": "https://www.youtube.com/watch?v=gtDC6VtAk8c",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2fc70cd7c619801d845dec1d9db4bd95",
@@ -506,10 +724,20 @@
   {
    "id": "34870cd7c619803892f7c1c0d3fc8f20",
    "createdAt": "2026-04-20T05:51:11.337Z",
-   "updatedAt": "2026-08-10T01:24:28.291Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "status": "考慮看",
    "origin": "歐美",
-   "title": "冰與火之歌：權力遊戲"
+   "title": "冰與火之歌：權力遊戲",
+   "themes": [
+    {
+     "id": "93dfed6cb67c7c02a25bbb3e74d69870",
+     "kind": "主題曲",
+     "title": "The Game Of Thrones Theme Song | Fender Custom Shop | Fender",
+     "artist": "Fender",
+     "url": "https://www.youtube.com/watch?v=6i0a7RDPkM8",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "35870cd7c61980feac58d4e0ab14395e",
@@ -522,7 +750,7 @@
   {
    "id": "2ee70cd7c6198093afbef5011eb3a548",
    "createdAt": "2026-01-20T12:35:53.603Z",
-   "updatedAt": "2026-08-10T01:24:33.899Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 23,
    "status": "想推坑",
@@ -538,12 +766,22 @@
    "minutes": 23,
    "premiere": "2021年4月",
    "title": "86 不存在的戰區",
-   "cover": "covers/2ee70cd7c6198093afbef5011eb3a548.webp"
+   "cover": "covers/2ee70cd7c6198093afbef5011eb3a548.webp",
+   "themes": [
+    {
+     "id": "913ba04f3ba919754ef454032f5ea727",
+     "kind": "片頭曲",
+     "title": "SawanoHiroyuki[nZk]:mizuki「Avid」×TVアニメ「８６―エイティシックス―」Collaboration Movie",
+     "artist": "澤野弘之 / SawanoHiroyuki[nZk]",
+     "url": "https://www.youtube.com/watch?v=YGOX7Tj0dMY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980039f07e5abd2321cd2",
    "createdAt": "2026-01-20T12:35:30.309Z",
-   "updatedAt": "2026-08-10T01:24:36.161Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全集",
    "episodes": 45,
    "status": "想推坑",
@@ -561,12 +799,30 @@
    "minutes": 23,
    "premiere": "2019年1月",
    "title": "輝夜姬想讓人告白",
-   "cover": "covers/2ee70cd7c61980039f07e5abd2321cd2.webp"
+   "cover": "covers/2ee70cd7c61980039f07e5abd2321cd2.webp",
+   "themes": [
+    {
+     "id": "16fdf8b2fae489bb0fef88fb9e87392a",
+     "kind": "片頭曲",
+     "title": "TVアニメ『かぐや様は告らせたい～天才たちの恋愛頭脳戦～』オープニング映像 ♪鈴木雅之「ラブ・ドラマティック feat. 伊原六花」",
+     "artist": "アニプレックス チャンネル",
+     "url": "https://www.youtube.com/watch?v=6vRxlXHH4H8",
+     "start": 0
+    },
+    {
+     "id": "01154da45aaa566f7c086a0288b2b04c",
+     "kind": "片尾曲",
+     "title": "TVアニメ『かぐや様は告らせたい～天才たちの恋愛頭脳戦～』エンディング映像 ♪halca「センチメンタルクライシス」",
+     "artist": "アニプレックス チャンネル",
+     "url": "https://www.youtube.com/watch?v=DScR3LonMFA",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980f9ad12eeecf2d8c642",
    "createdAt": "2026-01-20T08:07:47.364Z",
-   "updatedAt": "2026-08-10T01:24:40.030Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季+劇場版",
    "episodes": 25,
    "status": "想推坑",
@@ -584,12 +840,30 @@
    "minutes": 23,
    "premiere": "2017年7月",
    "title": "來自深淵",
-   "cover": "covers/2ee70cd7c61980f9ad12eeecf2d8c642.webp"
+   "cover": "covers/2ee70cd7c61980f9ad12eeecf2d8c642.webp",
+   "themes": [
+    {
+     "id": "eb0881fda93802e2b6a6b135ef0226ae",
+     "kind": "片頭曲",
+     "title": "「メイドインアビス 烈日の黄金郷」ノンクレジットオープニング映像",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=o_RG03t7cVE",
+     "start": 0
+    },
+    {
+     "id": "92e47c7e04c3b3057a989722ff7409ff",
+     "kind": "片尾曲",
+     "title": "MYTH & ROID「Endless Embrace」MV（TVアニメ「メイドインアビス 烈日の黄金郷」EDテーマ）",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=Q-0s23Wu4QI",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198050a768efd82c159938",
    "createdAt": "2026-01-20T17:15:05.064Z",
-   "updatedAt": "2026-08-10T01:24:41.791Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全3季",
    "episodes": 39,
    "status": "想推坑",
@@ -607,12 +881,30 @@
    "minutes": 23,
    "premiere": "2016年7月",
    "title": "路人超能100",
-   "cover": "covers/2ee70cd7c6198050a768efd82c159938.webp"
+   "cover": "covers/2ee70cd7c6198050a768efd82c159938.webp",
+   "themes": [
+    {
+     "id": "b82914e585c23b04cd70925e188e086f",
+     "kind": "片頭曲",
+     "title": "Mob Psycho 100 OP / Opening Full - \"99\" by MOB CHOIR (Engsub)",
+     "artist": "AnoKira Senpai",
+     "url": "https://www.youtube.com/watch?v=F5OJPUXJvHk",
+     "start": 0
+    },
+    {
+     "id": "5b1cff5fd540c904335ae6d5dd2adc35",
+     "kind": "片尾曲",
+     "title": "Mob Psycho 100 - Refrain Boy (ED)",
+     "artist": "Gaurav",
+     "url": "https://www.youtube.com/watch?v=1XT3x16sJE0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980f5aeedf61a3de1d583",
    "createdAt": "2026-01-20T08:42:31.172Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~3季+劇場版",
    "episodes": 38,
    "status": "想推坑",
@@ -628,12 +920,22 @@
    "minutes": 23,
    "premiere": "2016年1月",
    "title": "為美好世界獻上祝福",
-   "cover": "covers/2ee70cd7c61980f5aeedf61a3de1d583.webp"
+   "cover": "covers/2ee70cd7c61980f5aeedf61a3de1d583.webp",
+   "themes": [
+    {
+     "id": "7b370b0bf44a1a5fd4a1edfc3b6e3470",
+     "kind": "片頭曲",
+     "title": "TVアニメ『この素晴らしい世界に祝福を！３』ノンクレジットオープニング映像【このすば】",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=nPJhLiqv8Jc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980f18207ff0c800f0c67",
    "createdAt": "2026-01-22T06:36:06.982Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全集",
    "episodes": 1155,
    "status": "想推坑",
@@ -649,12 +951,22 @@
    "minutes": 23,
    "premiere": "1999年10月",
    "title": "海賊王",
-   "cover": "covers/2f070cd7c61980f18207ff0c800f0c67.webp"
+   "cover": "covers/2f070cd7c61980f18207ff0c800f0c67.webp",
+   "themes": [
+    {
+     "id": "fbaa37f8dfc75a8d63937c7abaee9221",
+     "kind": "片頭曲",
+     "title": "Opening Theme | We Are! | Hiroshi Kitadani",
+     "artist": "ONE PIECE Official - ENG",
+     "url": "https://www.youtube.com/watch?v=YoeP9w5UIlg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980ad97aef755bf7e7a3c",
    "createdAt": "2026-01-22T06:36:10.839Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全集",
    "episodes": 350,
    "status": "想推坑",
@@ -671,12 +983,22 @@
    "minutes": 23,
    "premiere": "2002年10月",
    "title": "火影忍者",
-   "cover": "covers/2f070cd7c61980ad97aef755bf7e7a3c.webp"
+   "cover": "covers/2f070cd7c61980ad97aef755bf7e7a3c.webp",
+   "themes": [
+    {
+     "id": "0604b097df2e47a8561ee14fa11e755f",
+     "kind": "片頭曲",
+     "title": "Naruto Shippuden Opening 16 | Silhouette by KANA-BOON",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=zVgKnfN9i34",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980f3be8dcec6081df461",
    "createdAt": "2026-01-22T06:36:22.085Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全集",
    "episodes": 353,
    "status": "想推坑",
@@ -696,12 +1018,30 @@
    "minutes": 23,
    "premiere": "2006年4月",
    "title": "銀魂",
-   "cover": "covers/2f070cd7c61980f3be8dcec6081df461.webp"
+   "cover": "covers/2f070cd7c61980f3be8dcec6081df461.webp",
+   "themes": [
+    {
+     "id": "9c735891a61d16efe6b3e470106bb896",
+     "kind": "片頭曲",
+     "title": "SPYAIR - Sakuramitsutsuki",
+     "artist": "SPYAIR Official YouTube Channel",
+     "url": "https://www.youtube.com/watch?v=CpGPYFU4n0Y",
+     "start": 0
+    },
+    {
+     "id": "cf984aedfc5edc69af19b84346dba5d8",
+     "kind": "片尾曲",
+     "title": "SPYAIR - Some Like It Hot!!",
+     "artist": "SPYAIR Official YouTube Channel",
+     "url": "https://www.youtube.com/watch?v=gqsMJ1wezOY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c6198035a82be29bd20acf01",
    "createdAt": "2026-01-22T06:36:46.593Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全集",
    "episodes": 148,
    "status": "想推坑",
@@ -717,12 +1057,30 @@
    "minutes": 23,
    "premiere": "2011年10月",
    "title": "獵人(2011)",
-   "cover": "covers/2f070cd7c6198035a82be29bd20acf01.webp"
+   "cover": "covers/2f070cd7c6198035a82be29bd20acf01.webp",
+   "themes": [
+    {
+     "id": "c9d01f367b2cba083cd70939a9a6530b",
+     "kind": "片頭曲",
+     "title": "Hunter X Hunter Opening 1 \"Departure!\" by Masatoshi Ono",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=faqmNf_fZlE",
+     "start": 0
+    },
+    {
+     "id": "1dfa0bb1e06b8eb85f34ea032af829d4",
+     "kind": "片尾曲",
+     "title": "Hunter X Hunter Ending 5 \"Hyori Ittai\" by Yuzu",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=MCYm453CE6Y",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c619806ebdbfdb4c5778e916",
    "createdAt": "2026-01-22T06:37:35.177Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 24,
    "status": "想推坑",
@@ -737,12 +1095,22 @@
    "minutes": 23,
    "premiere": "2024年1月",
    "title": "迷宮飯",
-   "cover": "covers/2f070cd7c619806ebdbfdb4c5778e916.webp"
+   "cover": "covers/2f070cd7c619806ebdbfdb4c5778e916.webp",
+   "themes": [
+    {
+     "id": "0840343299717ad8352e9b5a04ebd446",
+     "kind": "片頭曲",
+     "title": "TV Animation \"Delicious in Dungeon\" [Clean]2nd OPENING",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=asyT-N1Ip70",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f370cd7c61980ee9b65c094340b6593",
    "createdAt": "2026-01-25T04:33:27.369Z",
-   "updatedAt": "2026-08-10T01:24:55.348Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 26,
    "status": "想推坑",
@@ -760,12 +1128,22 @@
    "minutes": 23,
    "premiere": "2011年4月",
    "title": "日常",
-   "cover": "covers/2f370cd7c61980ee9b65c094340b6593.webp"
+   "cover": "covers/2f370cd7c61980ee9b65c094340b6593.webp",
+   "themes": [
+    {
+     "id": "cd4dc49ae70703b0bd146f0154f18d0b",
+     "kind": "片頭曲",
+     "title": "Nichijou My Ordinary Life Opening | Hyadain no Kakakata☆Kataomoi - C",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=qUk1ZoCGqsA",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c61980b5928fc6a2e826a5c8",
    "createdAt": "2026-01-27T04:30:04.648Z",
-   "updatedAt": "2026-08-10T01:25:03.975Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 13,
    "status": "想推坑",
@@ -781,12 +1159,30 @@
    "minutes": 23,
    "premiere": "2018年1月",
    "title": "比宇宙更遠的地方",
-   "cover": "covers/2f570cd7c61980b5928fc6a2e826a5c8.webp"
+   "cover": "covers/2f570cd7c61980b5928fc6a2e826a5c8.webp",
+   "themes": [
+    {
+     "id": "51c0241c318ae3c9281f1d93aeca6d36",
+     "kind": "片頭曲",
+     "title": "Sora yori mo Tooi Basho Opening  -  宇宙よりも遠い場所 OP  -  The Girls Are Alright!\" by saya",
+     "artist": "Yashi1",
+     "url": "https://www.youtube.com/watch?v=Nyex8jMEq8Y",
+     "start": 0
+    },
+    {
+     "id": "02bc4783e25fb7b154e00f8e41e56528",
+     "kind": "片尾曲",
+     "title": "Sora yori mo Tooi Basho ED - Koko kara, Koko kara",
+     "artist": "Kiranime",
+     "url": "https://www.youtube.com/watch?v=cKoB_R3paik",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c619800498a1c69c6ae4e8cc",
    "createdAt": "2026-01-27T08:44:39.953Z",
-   "updatedAt": "2026-08-10T01:25:03.975Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全5季",
    "episodes": 62,
    "status": "想推坑",
@@ -803,12 +1199,30 @@
    "minutes": 23,
    "premiere": "2018年4月",
    "title": "黃金神威",
-   "cover": "covers/2f570cd7c619800498a1c69c6ae4e8cc.webp"
+   "cover": "covers/2f570cd7c619800498a1c69c6ae4e8cc.webp",
+   "themes": [
+    {
+     "id": "f4443c13eddbe966f2bc98d97accb3cd",
+     "kind": "片頭曲",
+     "title": "Golden Kamuy - Opening 2 | Reimei",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=uEL-RZ5PKgQ",
+     "start": 0
+    },
+    {
+     "id": "4004f1b58cde0e1bda3085785aedcca8",
+     "kind": "片尾曲",
+     "title": "TVアニメ『ゴールデンカムイ』ED  THE SIXTH LIE「Hibana」",
+     "artist": "NBCUniversal Anime/Music",
+     "url": "https://www.youtube.com/watch?v=5MdJDg5dJq0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "34870cd7c61980708629c8074cf14f1b",
    "createdAt": "2026-04-20T05:50:04.008Z",
-   "updatedAt": "2026-08-10T01:25:03.975Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季+劇場版",
    "episodes": 30,
    "status": "想推坑",
@@ -824,12 +1238,30 @@
    "minutes": 23,
    "premiere": "2018年10月",
    "title": "佐賀偶像是傳奇",
-   "cover": "covers/34870cd7c61980708629c8074cf14f1b.webp"
+   "cover": "covers/34870cd7c61980708629c8074cf14f1b.webp",
+   "themes": [
+    {
+     "id": "5217c6c1a2f3263eaa1971e655c34922",
+     "kind": "片頭曲",
+     "title": "TVアニメ「ゾンビランドサガ」OPテーマ『徒花ネクロマンシー』",
+     "artist": "劇場版『ゾンビランドサガ ゆめぎんがパラダイス』公式",
+     "url": "https://www.youtube.com/watch?v=yDXVqicnWeo",
+     "start": 0
+    },
+    {
+     "id": "846868a028aeffe18ee3bd9c03283a9d",
+     "kind": "片尾曲",
+     "title": "TVアニメ「ゾンビランドサガ」EDテーマ『光へ』",
+     "artist": "劇場版『ゾンビランドサガ ゆめぎんがパラダイス』公式",
+     "url": "https://www.youtube.com/watch?v=Yny1Z5v7A2c",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "35f70cd7c619801bad75c78d8e7d72ba",
    "createdAt": "2026-05-13T08:03:22.924Z",
-   "updatedAt": "2026-09-09T07:59:04.132Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "status": "想推坑",
@@ -845,12 +1277,22 @@
    "minutes": 95,
    "premiere": "2003年1月",
    "title": "星銀島",
-   "cover": "covers/35f70cd7c619801bad75c78d8e7d72ba.webp"
+   "cover": "covers/35f70cd7c619801bad75c78d8e7d72ba.webp",
+   "themes": [
+    {
+     "id": "18600f9d8db3c72469bc589297e0fc87",
+     "kind": "主題曲",
+     "title": "John Rzeznik - I'm Still Here (Jim's Theme) (From \"Treasure Planet\")",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=tujQOScrVR4",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "38870cd7c61980d189f4e656b3e43040",
    "createdAt": "2026-06-23T01:03:34.061Z",
-   "updatedAt": "2026-08-10T01:25:03.975Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 10,
    "status": "想推坑",
@@ -865,12 +1307,22 @@
    "minutes": 23,
    "premiere": "2022年9月",
    "title": "電馭叛客：邊緣行者",
-   "cover": "covers/38870cd7c61980d189f4e656b3e43040.webp"
+   "cover": "covers/38870cd7c61980d189f4e656b3e43040.webp",
+   "themes": [
+    {
+     "id": "3c3a5f3520d1516cff93327f86ed27eb",
+     "kind": "片頭曲",
+     "title": "Cyberpunk: Edgerunners | I Really Want to Stay At Your House by Rosa Walton | Netflix",
+     "artist": "Cyberpunk 2077",
+     "url": "https://www.youtube.com/watch?v=h4VJGNNSQnw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "43b70cd7c6198055b00fe3f7758b6f64",
    "createdAt": "2026-12-19T08:53:19.558Z",
-   "updatedAt": "2026-12-21T02:34:14.717Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 12,
    "startDate": "2026-11-14",
@@ -884,12 +1336,22 @@
    "minutes": 23,
    "premiere": "2026年10月",
    "title": "作弊賦予",
-   "cover": "covers/43b70cd7c6198055b00fe3f7758b6f64.webp"
+   "cover": "covers/43b70cd7c6198055b00fe3f7758b6f64.webp",
+   "themes": [
+    {
+     "id": "af8ed801cf73440fc1a0db5856cb3748",
+     "kind": "片頭曲",
+     "title": "🎵「ロールプレイングライフ」- Luov |《被放逐的作弊賦予魔術師享受隨心所欲的第二人生。》片尾曲【Ani-One】",
+     "artist": "Ani-One中文官方動畫頻道",
+     "url": "https://www.youtube.com/watch?v=0yFhWmSGYOU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c619802badd7cb645bfc728e",
    "createdAt": "2026-01-27T05:30:18.611Z",
-   "updatedAt": "2026-12-15T07:21:36.495Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全5季",
    "episodes": 42,
    "startDate": "2026-07-18",
@@ -904,12 +1366,22 @@
    "minutes": 80,
    "premiere": "2016年7月",
    "title": "怪奇物語",
-   "cover": "covers/2f570cd7c619802badd7cb645bfc728e.webp"
+   "cover": "covers/2f570cd7c619802badd7cb645bfc728e.webp",
+   "themes": [
+    {
+     "id": "8a9c4d1652ab2e2042b1add3446d936b",
+     "kind": "主題曲",
+     "title": "Stranger Things",
+     "artist": "Kyle Dixon & Michael Stein",
+     "url": "https://www.youtube.com/watch?v=2obv0DHuhu4",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980da8c6be8e0d2e18558",
    "createdAt": "2026-01-20T06:31:49.628Z",
-   "updatedAt": "2026-08-10T01:25:12.881Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~3季+劇場版",
    "episodes": 54,
    "startDate": "2026-05-10",
@@ -926,12 +1398,22 @@
    "minutes": 23,
    "premiere": "2022年4月",
    "title": "SPYxFamily",
-   "cover": "covers/2ee70cd7c61980da8c6be8e0d2e18558.webp"
+   "cover": "covers/2ee70cd7c61980da8c6be8e0d2e18558.webp",
+   "themes": [
+    {
+     "id": "35ee7817a659afc2809f669d52a86e93",
+     "kind": "片頭曲",
+     "title": "『SPY×FAMILY』第2クールオープニング主題歌アニメ映像(ノンクレジット)／“SPY x FAMILY” part2  Opening theme song animation",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=YOIJOJsUkUg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "31370cd7c61980bcbcf5c5c9038f56fd",
    "createdAt": "2026-02-26T09:28:24.960Z",
-   "updatedAt": "2026-11-17T05:33:28.525Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全10季",
    "episodes": 283,
    "startDate": "2026-03-12",
@@ -949,12 +1431,22 @@
    "premiere": "2010年4月",
    "title": "探險活寶",
    "cover": "covers/31370cd7c61980bcbcf5c5c9038f56fd.webp",
-   "notes": "聽說正版只剩HBO Max然後刪減很多\n盜版完整的也只剩這個\n三次元成瘾者康复中心\n除非好色龍重新在他的部落格上傳"
+   "notes": "聽說正版只剩HBO Max然後刪減很多\n盜版完整的也只剩這個\n三次元成瘾者康复中心\n除非好色龍重新在他的部落格上傳",
+   "themes": [
+    {
+     "id": "9ad739fc2b7a10325e33eda16cd098e9",
+     "kind": "主題曲",
+     "title": "Island Song (Come Along with Me) [feat. Ashley Eriksson]",
+     "artist": "Adventure Time",
+     "url": "https://www.youtube.com/watch?v=xXQNdUpCQzw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "31b70cd7c61980808a69f230dfdd6a9f",
    "createdAt": "2026-03-06T06:26:35.113Z",
-   "updatedAt": "2026-11-17T05:33:33.206Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~8季",
    "episodes": 178,
    "startDate": "2026-02-22",
@@ -972,12 +1464,22 @@
    "premiere": "1999年5月",
    "title": "海綿寶寶",
    "cover": "covers/31b70cd7c61980808a69f230dfdd6a9f.webp",
-   "notes": "抱歉了，想看只有盜版1~120集\n\n1~8季(178集)才是原汁原味\n第9季之後就是新版海綿寶寶\n雖然到現在還在播，好像已經第16季(2026)\n但聽說已經變調，不好看了"
+   "notes": "抱歉了，想看只有盜版1~120集\n\n1~8季(178集)才是原汁原味\n第9季之後就是新版海綿寶寶\n雖然到現在還在播，好像已經第16季(2026)\n但聽說已經變調，不好看了",
+   "themes": [
+    {
+     "id": "01a94dbc50753852dad39dbf87e3bc7e",
+     "kind": "主題曲",
+     "title": "Every SpongeBob Theme Song Variation! 🎶 | SpongeBob",
+     "artist": "SpongeBob SquarePants Official",
+     "url": "https://www.youtube.com/watch?v=NT_xceS621Q",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619801b8a2fe25988d60638",
    "createdAt": "2026-01-20T17:04:14.545Z",
-   "updatedAt": "2026-08-10T01:26:02.820Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "episodes": 24,
    "zhuNote": "第一季滿好看的，第二季開始好拖，就沒什麼興致看了",
@@ -995,12 +1497,22 @@
    "premiere": "2024年4月",
    "zhuScore": 6,
    "title": "怪獸8號",
-   "cover": "covers/2ee70cd7c619801b8a2fe25988d60638.webp"
+   "cover": "covers/2ee70cd7c619801b8a2fe25988d60638.webp",
+   "themes": [
+    {
+     "id": "684eecd37ec63bbd7e9b80550c055637",
+     "kind": "片頭曲",
+     "title": "OneRepublic - Nobody (from Kaiju No. 8) [Official Lyric Video]",
+     "artist": "OneRepublic",
+     "url": "https://www.youtube.com/watch?v=ChukpOHfAI8",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980d1bae3c887b69d9073",
    "createdAt": "2026-01-20T08:06:22.425Z",
-   "updatedAt": "2026-08-10T01:26:04.454Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全4季+劇場版",
    "episodes": 92,
    "status": "棄坑中",
@@ -1017,12 +1529,22 @@
    "minutes": 23,
    "premiere": "2014年4月",
    "title": "排球少年",
-   "cover": "covers/2ee70cd7c61980d1bae3c887b69d9073.webp"
+   "cover": "covers/2ee70cd7c61980d1bae3c887b69d9073.webp",
+   "themes": [
+    {
+     "id": "0a010ea2ca5eb29d9486ecc180a8a2fb",
+     "kind": "片頭曲",
+     "title": "『劇場版ハイキュー!! ゴミ捨て場の決戦』主題歌SPYAIR「オレンジ」アニメコラボMV／Collaboration Music Video",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=Wb-EeKm497o",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "43b70cd7c6198008ba73ed63995de4ac",
    "createdAt": "2026-12-19T08:53:34.947Z",
-   "updatedAt": "2026-12-21T02:31:06.899Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-19",
@@ -1039,12 +1561,22 @@
    "minutes": 142,
    "premiere": "2026年7月",
    "title": "蜘蛛人-重生日",
-   "cover": "covers/43b70cd7c6198008ba73ed63995de4ac.webp"
+   "cover": "covers/43b70cd7c6198008ba73ed63995de4ac.webp",
+   "themes": [
+    {
+     "id": "24684f5f53790f4394280a7e1a5348b8",
+     "kind": "主題曲",
+     "title": "Michael Giacchino - Suite New Day from \"Spider-Man: Brand New Day\" Soundtrack",
+     "artist": "SonySoundtracksVEVO",
+     "url": "https://www.youtube.com/watch?v=YpFweSMfEYs",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "36070cd7c61980a1a4fdf2ee1c130690",
    "createdAt": "2026-05-14T02:08:07.471Z",
-   "updatedAt": "2026-12-19T10:06:34.709Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-13",
@@ -1063,12 +1595,22 @@
    "premiere": "2024年9月",
    "zhuScore": 8.8,
    "title": "荒野機器人",
-   "cover": "covers/36070cd7c61980a1a4fdf2ee1c130690.webp"
+   "cover": "covers/36070cd7c61980a1a4fdf2ee1c130690.webp",
+   "themes": [
+    {
+     "id": "8a71a6517896adfc4367d60facb2249f",
+     "kind": "主題曲",
+     "title": "The Wild Robot Main Theme/Motif Medley",
+     "artist": "Hamburger Melman",
+     "url": "https://www.youtube.com/watch?v=nbpkxGkb_4w",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "33470cd7c61980208988d39835ce47a7",
    "createdAt": "2026-03-31T07:14:22.478Z",
-   "updatedAt": "2026-12-21T02:36:18.315Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 13,
    "startDate": "2026-10-02",
@@ -1089,12 +1631,22 @@
    "premiere": "2026年9月",
    "zhuScore": 6.7,
    "title": "JoJo-飆馬野郎S1",
-   "cover": "covers/33470cd7c61980208988d39835ce47a7.webp"
+   "cover": "covers/33470cd7c61980208988d39835ce47a7.webp",
+   "themes": [
+    {
+     "id": "b139ee1fdfc5c023ffd59e7a02aa056b",
+     "kind": "片頭曲",
+     "title": "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』ノンクレジットオープニング映像｜Kroi 『SPIN』",
+     "artist": "Warner Bros. Japan Anime",
+     "url": "https://www.youtube.com/watch?v=6UF_qprQiu0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42e70cd7c6198001a82be3f5eea872db",
    "createdAt": "2026-12-06T08:56:57.650Z",
-   "updatedAt": "2026-12-21T02:22:41.722Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-06",
@@ -1113,12 +1665,22 @@
    "premiere": "2025年7月",
    "zhuScore": 6.4,
    "title": "驚奇4超人",
-   "cover": "covers/42e70cd7c6198001a82be3f5eea872db.webp"
+   "cover": "covers/42e70cd7c6198001a82be3f5eea872db.webp",
+   "themes": [
+    {
+     "id": "cc120091a12d7a52afcd099830d377e2",
+     "kind": "主題曲",
+     "title": "The Fantastic Four: First Steps Main Theme (From \"The Fantastic Four: First Steps\"/Visualizer Video",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=g2qteuFPdZQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42370cd7c61980acb66ccf7c569d8b68",
    "createdAt": "2026-11-25T07:44:36.875Z",
-   "updatedAt": "2026-12-21T02:20:36.041Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第2季",
    "episodes": 6,
    "startDate": "2026-11-22",
@@ -1135,12 +1697,22 @@
    "minutes": 50,
    "premiere": "2023年10月",
    "title": "洛基-S2",
-   "cover": "covers/42370cd7c61980acb66ccf7c569d8b68.webp"
+   "cover": "covers/42370cd7c61980acb66ccf7c569d8b68.webp",
+   "themes": [
+    {
+     "id": "3ba1373982a5ee479707ffd2f8dad581",
+     "kind": "主題曲",
+     "title": "Loki Green Theme",
+     "artist": "Natalie Holt",
+     "url": "https://www.youtube.com/watch?v=yV_76cm2BWU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42d70cd7c6198044b337eaef471dee27",
    "createdAt": "2026-12-05T15:14:17.115Z",
-   "updatedAt": "2026-12-21T02:18:18.291Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-05",
@@ -1158,12 +1730,22 @@
    "premiere": "2025年5月",
    "zhuScore": 8.1,
    "title": "雷霆特攻隊",
-   "cover": "covers/42d70cd7c6198044b337eaef471dee27.webp"
+   "cover": "covers/42d70cd7c6198044b337eaef471dee27.webp",
+   "themes": [
+    {
+     "id": "f4d42a0334eef809c047bd7f182f7241",
+     "kind": "主題曲",
+     "title": "Son Lux - Thunderbolts* (From \"Thunderbolts*/Visualizer Video)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=8-Jzgp1jNiQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42d70cd7c6198043a943ce01f7ef9e29",
    "createdAt": "2026-12-05T15:14:04.513Z",
-   "updatedAt": "2026-12-21T02:17:15.367Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-05",
@@ -1180,12 +1762,22 @@
    "minutes": 118,
    "premiere": "2025年2月",
    "title": "美國隊長4",
-   "cover": "covers/42d70cd7c6198043a943ce01f7ef9e29.webp"
+   "cover": "covers/42d70cd7c6198043a943ce01f7ef9e29.webp",
+   "themes": [
+    {
+     "id": "e591720ca964082e61852380a58fb1ba",
+     "kind": "主題曲",
+     "title": "Captain America: Brave New World Main Title (From \"Captain America: Brave New World\")",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=Z6sfzLzqREw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42b70cd7c61980dfa4e9d199aa1aa040",
    "createdAt": "2026-12-03T11:10:32.621Z",
-   "updatedAt": "2026-12-21T02:15:11.406Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-29",
@@ -1202,12 +1794,22 @@
    "minutes": 128,
    "premiere": "2024年7月",
    "title": "死侍與金鋼狼",
-   "cover": "covers/42b70cd7c61980dfa4e9d199aa1aa040.webp"
+   "cover": "covers/42b70cd7c61980dfa4e9d199aa1aa040.webp",
+   "themes": [
+    {
+     "id": "1119186842dc40d6ee4e08b13c6d45b9",
+     "kind": "主題曲",
+     "title": "Rob Simonsen - LFG (Theme from \"Deadpool & Wolverine\"/Visualizer Video)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=OYy81a5K6Jo",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42770cd7c6198071aa6be27a41a11eb4",
    "createdAt": "2026-11-29T11:51:54.583Z",
-   "updatedAt": "2026-12-21T02:14:23.973Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-29",
@@ -1224,12 +1826,22 @@
    "minutes": 132,
    "premiere": "2014年5月",
    "title": "X戰警-未來昔日",
-   "cover": "covers/42770cd7c6198071aa6be27a41a11eb4.webp"
+   "cover": "covers/42770cd7c6198071aa6be27a41a11eb4.webp",
+   "themes": [
+    {
+     "id": "0db76f091c1e9401114c08e4a67610e9",
+     "kind": "主題曲",
+     "title": "X-Men: Days Of Future Past - Hope (Xavier's Theme) [Soundtrack HD]",
+     "artist": "xmdofpost",
+     "url": "https://www.youtube.com/watch?v=MH4uuWITmgY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "42370cd7c619800c906fc402c1dec214",
    "createdAt": "2026-11-25T07:43:47.127Z",
-   "updatedAt": "2026-12-21T02:13:19.532Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-22",
@@ -1246,12 +1858,22 @@
    "minutes": 149,
    "premiere": "2023年5月",
    "title": "星際異攻隊3",
-   "cover": "covers/42370cd7c619800c906fc402c1dec214.webp"
+   "cover": "covers/42370cd7c619800c906fc402c1dec214.webp",
+   "themes": [
+    {
+     "id": "827c02c612b39bd0655d72c735537c22",
+     "kind": "主題曲",
+     "title": "John Murphy - Into the Light (From \"Guardians of the Galaxy Vol. 3\"/Audio Only)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=kXORoQZLZ2M",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "41e70cd7c619806ea3fae4620deb7bda",
    "createdAt": "2026-11-20T14:05:28.738Z",
-   "updatedAt": "2026-12-06T08:56:44.220Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-19",
@@ -1268,12 +1890,22 @@
    "minutes": 127,
    "premiere": "2022年5月",
    "title": "奇異博士2",
-   "cover": "covers/41e70cd7c619806ea3fae4620deb7bda.webp"
+   "cover": "covers/41e70cd7c619806ea3fae4620deb7bda.webp",
+   "themes": [
+    {
+     "id": "ea0833c8047beb267db7a3fa51aa249c",
+     "kind": "主題曲",
+     "title": "Danny Elfman - Main Titles (From \"Doctor Strange in the Multiverse of Madness\"/Audio Only)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=odZTmtqL8Z8",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "41b70cd7c61980dfa804e452a98a65ce",
    "createdAt": "2026-11-17T03:12:41.405Z",
-   "updatedAt": "2026-12-21T02:57:33.254Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-07",
@@ -1291,12 +1923,22 @@
    "minutes": 97,
    "premiere": "2026年9月",
    "title": "惡靈古堡爆發夜",
-   "cover": "covers/41b70cd7c61980dfa804e452a98a65ce.webp"
+   "cover": "covers/41b70cd7c61980dfa804e452a98a65ce.webp",
+   "themes": [
+    {
+     "id": "7d4dad7d07c2b35755bc52afdf5ed6d0",
+     "kind": "主題曲",
+     "title": "Main Titles Extended | Resident Evil (Original Motion Picture Soundtrack)",
+     "artist": "SonySoundtracksVEVO",
+     "url": "https://www.youtube.com/watch?v=b5cchtusa0w",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "41b70cd7c61980719d67c639fac8db75",
    "createdAt": "2026-11-17T03:26:53.249Z",
-   "updatedAt": "2026-12-21T02:56:31.512Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-11-07",
@@ -1313,12 +1955,22 @@
    "minutes": 148,
    "premiere": "2021年12月",
    "title": "蜘蛛人-無家日",
-   "cover": "covers/41b70cd7c61980719d67c639fac8db75.webp"
+   "cover": "covers/41b70cd7c61980719d67c639fac8db75.webp",
+   "themes": [
+    {
+     "id": "bb5fd205fef922776c5da97274ad1cca",
+     "kind": "主題曲",
+     "title": "Michael Giacchino - Arachnoverture | Spider-Man: No Way Home (Original Motion Picture Soundtrack)",
+     "artist": "SonySoundtracksVEVO",
+     "url": "https://www.youtube.com/watch?v=PDmE1thmRFI",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3f870cd7c61980aba98ff5875662ea5a",
    "createdAt": "2026-10-13T02:26:23.323Z",
-   "updatedAt": "2026-12-21T08:28:09.120Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 6,
    "startDate": "2026-10-24",
@@ -1336,12 +1988,22 @@
    "premiere": "2021年6月",
    "title": "洛基-S1",
    "cover": "covers/3f870cd7c61980aba98ff5875662ea5a.webp",
-   "xuReview": "洛基跟莫比烏斯就是這部最好看的地方，塑造得很好，還有有趣的OB，剩下的就是無止盡的缺點跟沒人在乎又不明所以的角色，抓不太到一些配角的動機。\n時間邏輯完全亂七八糟，講述管理時間的時間局，但是整部對於時間跟世界線的邏輯、原理等根本完全是意識流，感覺像編劇說，阿反正大概就是這樣，編一堆專有名詞煞有其事，有太多不合理的事情，當你不懂邏輯時，就很難共感劇中角色對於現狀的急迫。\n女洛基很煩，有些角色收尾收得很爛，甚至根本沒收，缺點真的太多了，不懂為什麼網路上很多人把這部捧那麼高，大家都這麼能無視世界觀不嚴謹跟邏輯不通的劇情嗎?"
+   "xuReview": "洛基跟莫比烏斯就是這部最好看的地方，塑造得很好，還有有趣的OB，剩下的就是無止盡的缺點跟沒人在乎又不明所以的角色，抓不太到一些配角的動機。\n時間邏輯完全亂七八糟，講述管理時間的時間局，但是整部對於時間跟世界線的邏輯、原理等根本完全是意識流，感覺像編劇說，阿反正大概就是這樣，編一堆專有名詞煞有其事，有太多不合理的事情，當你不懂邏輯時，就很難共感劇中角色對於現狀的急迫。\n女洛基很煩，有些角色收尾收得很爛，甚至根本沒收，缺點真的太多了，不懂為什麼網路上很多人把這部捧那麼高，大家都這麼能無視世界觀不嚴謹跟邏輯不通的劇情嗎?",
+   "themes": [
+    {
+     "id": "afa458e0e15f66f5166fee840575a85f",
+     "kind": "主題曲",
+     "title": "Loki Green Theme",
+     "artist": "Natalie Holt",
+     "url": "https://www.youtube.com/watch?v=yV_76cm2BWU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "40b70cd7c61980dbb8c4f7babacf38d5",
    "createdAt": "2026-11-01T06:45:18.705Z",
-   "updatedAt": "2026-11-17T03:59:58.156Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-10-31",
@@ -1359,12 +2021,22 @@
    "minutes": 141,
    "premiere": "2014年10月",
    "title": "大法官",
-   "cover": "covers/40b70cd7c61980dbb8c4f7babacf38d5.webp"
+   "cover": "covers/40b70cd7c61980dbb8c4f7babacf38d5.webp",
+   "themes": [
+    {
+     "id": "72c68bac7c404122404af0b3995103b1",
+     "kind": "主題曲",
+     "title": "The Judge Soundtrack-Holocene song Lyrics",
+     "artist": "Music Maverick",
+     "url": "https://www.youtube.com/watch?v=-WjCo0IgNgc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "39070cd7c61980579b34ee1142b9cfe3",
    "createdAt": "2026-07-01T01:18:22.189Z",
-   "updatedAt": "2026-10-31T06:43:12.996Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 24,
    "startDate": "2026-07-03",
@@ -1383,12 +2055,22 @@
    "minutes": 23,
    "premiere": "2026年4月",
    "title": "黃泉使者",
-   "cover": "covers/39070cd7c61980579b34ee1142b9cfe3.webp"
+   "cover": "covers/39070cd7c61980579b34ee1142b9cfe3.webp",
+   "themes": [
+    {
+     "id": "90950abf03c3c5705f287d807835ae4f",
+     "kind": "片頭曲",
+     "title": "TVアニメ「黄泉のツガイ」ノンクレジットオープニングムービー｜Vaundy「飛ぶ時」",
+     "artist": "アニプレックス チャンネル",
+     "url": "https://www.youtube.com/watch?v=E1fSjs1bA04",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c619808eaf94c7d96c0517c3",
    "createdAt": "2026-10-02T09:22:19.480Z",
-   "updatedAt": "2026-12-21T02:55:48.738Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-10-03",
@@ -1405,12 +2087,22 @@
    "minutes": 129,
    "premiere": "2019年7月",
    "title": "蜘蛛人-離家日",
-   "cover": "covers/3ed70cd7c619808eaf94c7d96c0517c3.webp"
+   "cover": "covers/3ed70cd7c619808eaf94c7d96c0517c3.webp",
+   "themes": [
+    {
+     "id": "1e406e2a1b8c906a2c30f5351eab8072",
+     "kind": "主題曲",
+     "title": "Michael Giacchino - Far From Home Suite Home (From \"Spider-Man: Far from Home\" Soundtrack)",
+     "artist": "SonySoundtracksVEVO",
+     "url": "https://www.youtube.com/watch?v=eoSDzpU5XVE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "38770cd7c619807e8f5df47efe476030",
    "createdAt": "2026-06-22T09:34:52.912Z",
-   "updatedAt": "2026-10-13T02:33:35.419Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第4季",
    "episodes": 19,
    "startDate": "2026-04-10",
@@ -1430,12 +2122,22 @@
    "minutes": 23,
    "premiere": "2026年4月",
    "title": "Re:從零開始的異世界生活-S4",
-   "cover": "covers/38770cd7c619807e8f5df47efe476030.webp"
+   "cover": "covers/38770cd7c619807e8f5df47efe476030.webp",
+   "themes": [
+    {
+     "id": "4cfcf921ef36a7e90b473f5334307ead",
+     "kind": "片頭曲",
+     "title": "【リゼロ】4th seasonノンクレジットオープニング映像│「Recollect」鈴木このみ feat. Ashnikko",
+     "artist": "「Re:ゼロから始める異世界生活」チャンネル【公式】",
+     "url": "https://www.youtube.com/watch?v=VDGG9zi53rQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3a370cd7c61980c783e5f904157f5aa9",
    "createdAt": "2026-07-20T12:13:30.455Z",
-   "updatedAt": "2026-10-13T02:44:26.747Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第3季上半",
    "episodes": 14,
    "startDate": "2026-07-04",
@@ -1454,12 +2156,22 @@
    "minutes": 23,
    "premiere": "2026年7月",
    "title": "無職轉生-S3上半季",
-   "cover": "covers/3a370cd7c61980c783e5f904157f5aa9.webp"
+   "cover": "covers/3a370cd7c61980c783e5f904157f5aa9.webp",
+   "themes": [
+    {
+     "id": "3aceef41f189ae9f4018ae132da38084",
+     "kind": "片尾曲",
+     "title": "『無職転生Ⅲ ～異世界行ったら本気だす～』ノンクレジットED映像／EDテーマ：「祈り、終われば」中島美嘉",
+     "artist": "TOHO animation",
+     "url": "https://www.youtube.com/watch?v=UKcJqQqiXq0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c61980d79c67c7ec6bf8e8c9",
    "createdAt": "2026-10-02T09:22:06.410Z",
-   "updatedAt": "2026-11-17T03:41:36.954Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-19",
@@ -1476,12 +2188,22 @@
    "minutes": 184,
    "premiere": "2019年4月",
    "title": "復仇者聯盟-終局之戰",
-   "cover": "covers/3ed70cd7c61980d79c67c7ec6bf8e8c9.webp"
+   "cover": "covers/3ed70cd7c61980d79c67c7ec6bf8e8c9.webp",
+   "themes": [
+    {
+     "id": "d97cec27b933919347c70f3c2d343b13",
+     "kind": "主題曲",
+     "title": "Alan Silvestri - Portals (From \"Avengers: Endgame\"/Audio Only)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=F_mhWxOjxp4",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c619806b86f4f999914f57ff",
    "createdAt": "2026-10-02T09:21:53.832Z",
-   "updatedAt": "2026-12-21T02:55:20.467Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-18",
@@ -1498,12 +2220,22 @@
    "minutes": 124,
    "premiere": "2019年3月",
    "title": "驚奇隊長",
-   "cover": "covers/3ed70cd7c619806b86f4f999914f57ff.webp"
+   "cover": "covers/3ed70cd7c619806b86f4f999914f57ff.webp",
+   "themes": [
+    {
+     "id": "dda09b1eefcaf39db0bc07d92ebad94c",
+     "kind": "主題曲",
+     "title": "20. I'm All Fired Up (Captain Marvel Soundtrack)",
+     "artist": "OfficialMovieSoundtrack",
+     "url": "https://www.youtube.com/watch?v=IVTCGE0359U",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c619804e9ddbf55e74aaed8c",
    "createdAt": "2026-10-02T09:21:38.466Z",
-   "updatedAt": "2026-12-21T02:54:54.516Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-17",
@@ -1520,12 +2252,22 @@
    "minutes": 119,
    "premiere": "2018年7月",
    "title": "蟻人與黃蜂女",
-   "cover": "covers/3ed70cd7c619804e9ddbf55e74aaed8c.webp"
+   "cover": "covers/3ed70cd7c619804e9ddbf55e74aaed8c.webp",
+   "themes": [
+    {
+     "id": "c30a9c696c725192d5d899a1d36b4681",
+     "kind": "主題曲",
+     "title": "01. It Ain’t Over Till the Wasp Lady Stings (Ant-Man and The Wasp Soundtrack)",
+     "artist": "OfficialMovieSoundtrack",
+     "url": "https://www.youtube.com/watch?v=E8nxMWr2sr4",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c6198063be1ee79cc8bb4dde",
    "createdAt": "2026-10-02T09:21:13.124Z",
-   "updatedAt": "2026-11-17T03:41:49.559Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-13",
@@ -1542,12 +2284,22 @@
    "minutes": 149,
    "premiere": "2018年4月",
    "title": "復仇者聯盟-無限之戰",
-   "cover": "covers/3ed70cd7c6198063be1ee79cc8bb4dde.webp"
+   "cover": "covers/3ed70cd7c6198063be1ee79cc8bb4dde.webp",
+   "themes": [
+    {
+     "id": "99944986ed5d44f99e89f35657f39ed3",
+     "kind": "主題曲",
+     "title": "Alan Silvestri - Infinity War (From \"Avengers: Infinity War\"/Audio Only)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=a10dXUS3ch0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3ed70cd7c619800d830dc3df63f61caa",
    "createdAt": "2026-10-02T09:20:34.131Z",
-   "updatedAt": "2026-11-17T03:41:45.381Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-12",
@@ -1564,12 +2316,22 @@
    "minutes": 135,
    "premiere": "2018年2月",
    "title": "黑豹",
-   "cover": "covers/3ed70cd7c619800d830dc3df63f61caa.webp"
+   "cover": "covers/3ed70cd7c619800d830dc3df63f61caa.webp",
+   "themes": [
+    {
+     "id": "2b4abc66f47a99be90e67a238d19c0f9",
+     "kind": "主題曲",
+     "title": "We Know What You Whisper (From \"Black Panther: Wakanda Forever\"/Audio Only)",
+     "artist": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=zlCWHebx0oc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3d670cd7c61980538ceaf0c491ad9a2e",
    "createdAt": "2026-09-09T07:51:40.064Z",
-   "updatedAt": "2026-10-13T02:49:27.026Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-09-06",
@@ -1586,12 +2348,22 @@
    "minutes": 120,
    "premiere": "2017年11月",
    "title": "雷神索爾3-諸神黃昏",
-   "cover": "covers/3d670cd7c61980538ceaf0c491ad9a2e.webp"
+   "cover": "covers/3d670cd7c61980538ceaf0c491ad9a2e.webp",
+   "themes": [
+    {
+     "id": "27a979e89f83093cd2f44773f05163d4",
+     "kind": "主題曲",
+     "title": "'Thor: Ragnarok' Main Theme by Mark Mothersbaugh",
+     "artist": "Luis Martín G.",
+     "url": "https://www.youtube.com/watch?v=G22gUee8ijU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3cd70cd7c61980698eceee10cc59ba67",
    "createdAt": "2026-08-31T06:51:04.562Z",
-   "updatedAt": "2026-10-13T02:49:06.822Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-30",
@@ -1608,12 +2380,22 @@
    "minutes": 133,
    "premiere": "2017年7月",
    "title": "蜘蛛人-返校日",
-   "cover": "covers/3cd70cd7c61980698eceee10cc59ba67.webp"
+   "cover": "covers/3cd70cd7c61980698eceee10cc59ba67.webp",
+   "themes": [
+    {
+     "id": "cb0b7683a2d2b3b1dc946cc205d3e860",
+     "kind": "主題曲",
+     "title": "Michael Giacchino - Spider-Man: Homecoming Suite",
+     "artist": "SonySoundtracksVEVO",
+     "url": "https://www.youtube.com/watch?v=I42Y1bl5uXs",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3cd70cd7c61980d2b634e3aca4ba48b5",
    "createdAt": "2026-08-31T06:50:54.354Z",
-   "updatedAt": "2026-10-13T02:48:47.592Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-29",
@@ -1630,12 +2412,22 @@
    "minutes": 137,
    "premiere": "2017年5月",
    "title": "星際異攻隊2",
-   "cover": "covers/3cd70cd7c61980d2b634e3aca4ba48b5.webp"
+   "cover": "covers/3cd70cd7c61980d2b634e3aca4ba48b5.webp",
+   "themes": [
+    {
+     "id": "02f8e7a0e513f5af0c64cfb31a4b5d8d",
+     "kind": "主題曲",
+     "title": "'Guardians of the Galaxy Vol. 2' Main Theme by Tyler Bates",
+     "artist": "Luis Martín G.",
+     "url": "https://www.youtube.com/watch?v=Isl7vY5FjAE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3cd70cd7c619805ea9d4cdcc05fb6547",
    "createdAt": "2026-08-31T06:50:48.958Z",
-   "updatedAt": "2026-10-13T02:48:28.888Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-26",
@@ -1652,12 +2444,22 @@
    "minutes": 115,
    "premiere": "2016年11月",
    "title": "奇異博士",
-   "cover": "covers/3cd70cd7c619805ea9d4cdcc05fb6547.webp"
+   "cover": "covers/3cd70cd7c619805ea9d4cdcc05fb6547.webp",
+   "themes": [
+    {
+     "id": "1df8518562098ef2ab2f97243b1d5f1c",
+     "kind": "主題曲",
+     "title": "'Doctor Strange' Main Theme by Michael Giacchino",
+     "artist": "Luis Martín G.",
+     "url": "https://www.youtube.com/watch?v=O6Gkdme2bck",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3c470cd7c6198037a445d3993d2bc55f",
    "createdAt": "2026-08-22T17:59:38.194Z",
-   "updatedAt": "2026-10-13T02:48:05.032Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-22",
@@ -1674,12 +2476,22 @@
    "minutes": 148,
    "premiere": "2016年5月",
    "title": "美國隊長3-英雄內戰",
-   "cover": "covers/3c470cd7c6198037a445d3993d2bc55f.webp"
+   "cover": "covers/3c470cd7c6198037a445d3993d2bc55f.webp",
+   "themes": [
+    {
+     "id": "add15da462252dbf000cd88601be3d56",
+     "kind": "主題曲",
+     "title": "Captain America: Civil War - Main Theme",
+     "artist": "Darkslayer",
+     "url": "https://www.youtube.com/watch?v=tvNEBzNj_TE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3c470cd7c6198072bcfff58556a42d39",
    "createdAt": "2026-08-22T17:59:27.722Z",
-   "updatedAt": "2026-10-13T02:47:40.265Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-20",
@@ -1698,12 +2510,22 @@
    "premiere": "2015年7月",
    "zhuScore": 7,
    "title": "蟻人",
-   "cover": "covers/3c470cd7c6198072bcfff58556a42d39.webp"
+   "cover": "covers/3c470cd7c6198072bcfff58556a42d39.webp",
+   "themes": [
+    {
+     "id": "876cbfe6b79d8d9666564dd8a7305782",
+     "kind": "主題曲",
+     "title": "Marvel’s Ant Man: Official Main Theme (by Christophe Beck)",
+     "artist": "Christophe Beck",
+     "url": "https://www.youtube.com/watch?v=O_5NwVy8L5M",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3be70cd7c61980f78c13e11475db25b2",
    "createdAt": "2026-08-16T08:25:38.679Z",
-   "updatedAt": "2026-11-25T07:53:51.899Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-16",
@@ -1720,12 +2542,22 @@
    "minutes": 150,
    "premiere": "2015年5月",
    "title": "復仇者聯盟-奧創紀元",
-   "cover": "covers/3be70cd7c61980f78c13e11475db25b2.webp"
+   "cover": "covers/3be70cd7c61980f78c13e11475db25b2.webp",
+   "themes": [
+    {
+     "id": "51589a6537ee9085c013f97ea3980398",
+     "kind": "主題曲",
+     "title": "The Avengers - Theme Song",
+     "artist": "Gal Halperin",
+     "url": "https://www.youtube.com/watch?v=cVq4zJ1WbaQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b870cd7c6198010aa9fdee8cc512d78",
    "createdAt": "2026-08-10T00:44:52.585Z",
-   "updatedAt": "2026-10-13T02:35:38.455Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-09",
@@ -1742,12 +2574,22 @@
    "minutes": 120,
    "premiere": "2014年4月",
    "title": "美國隊長2-酷寒戰士",
-   "cover": "covers/3b870cd7c6198010aa9fdee8cc512d78.webp"
+   "cover": "covers/3b870cd7c6198010aa9fdee8cc512d78.webp",
+   "themes": [
+    {
+     "id": "938e3344f31550a8306f59c5680c4205",
+     "kind": "主題曲",
+     "title": "28. WS Causeway Battle (Captain America: The Winter Soldier Complete Score)",
+     "artist": "OfficialMovieSoundtrack",
+     "url": "https://www.youtube.com/watch?v=9jtTYm4Yi30",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b870cd7c619802a9591edce05d00c0a",
    "createdAt": "2026-08-10T00:45:52.307Z",
-   "updatedAt": "2026-09-09T08:03:18.226Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-09",
@@ -1764,12 +2606,22 @@
    "minutes": 120,
    "premiere": "2014年7月",
    "title": "星際異攻隊",
-   "cover": "covers/3b870cd7c619802a9591edce05d00c0a.webp"
+   "cover": "covers/3b870cd7c619802a9591edce05d00c0a.webp",
+   "themes": [
+    {
+     "id": "08f0b2fc4dd31e177f873981b5bae2a8",
+     "kind": "主題曲",
+     "title": "Theme of the Week #21 - Guardians of the Galaxy Main Theme",
+     "artist": "ThemesOf TheWeek",
+     "url": "https://www.youtube.com/watch?v=GBp1Y-LoObs",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b170cd7c619805eabecc49f296fcf23",
    "createdAt": "2026-08-03T02:53:28.103Z",
-   "updatedAt": "2026-08-10T01:28:23.899Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-08",
@@ -1786,12 +2638,22 @@
    "minutes": 120,
    "premiere": "2013年4月",
    "title": "鋼鐵人3",
-   "cover": "covers/3b170cd7c619805eabecc49f296fcf23.webp"
+   "cover": "covers/3b170cd7c619805eabecc49f296fcf23.webp",
+   "themes": [
+    {
+     "id": "5d0eb2ad12de7b5f60467d95be8ecc36",
+     "kind": "主題曲",
+     "title": "Iron man 3 - Main Theme Extended",
+     "artist": "Extended Soundtracks",
+     "url": "https://www.youtube.com/watch?v=F1Y5fg7l1PI",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b870cd7c61980019816dac9051cac6b",
    "createdAt": "2026-08-10T00:44:37.975Z",
-   "updatedAt": "2026-12-19T10:00:37.972Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-08",
@@ -1809,12 +2671,22 @@
    "minutes": 120,
    "premiere": "2013年11月",
    "title": "雷神索爾2-黑暗世界",
-   "cover": "covers/3b870cd7c61980019816dac9051cac6b.webp"
+   "cover": "covers/3b870cd7c61980019816dac9051cac6b.webp",
+   "themes": [
+    {
+     "id": "ae3dd5db4baad7450b5eedc0638af72f",
+     "kind": "主題曲",
+     "title": "Theme Song  - Thor: The Dark World Soundtrack",
+     "artist": "Epic Music Movie Games",
+     "url": "https://www.youtube.com/watch?v=Bd6F2UOjOI8",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b070cd7c61980ef9d9fde189e6a04b7",
    "createdAt": "2026-08-02T14:31:04.314Z",
-   "updatedAt": "2026-08-31T08:58:58.186Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-02",
@@ -1833,12 +2705,22 @@
    "premiere": "2011年7月",
    "zhuScore": 8.5,
    "title": "美國隊長",
-   "cover": "covers/3b070cd7c61980ef9d9fde189e6a04b7.webp"
+   "cover": "covers/3b070cd7c61980ef9d9fde189e6a04b7.webp",
+   "themes": [
+    {
+     "id": "7245f5875d53fc4422ca77616940ef7d",
+     "kind": "主題曲",
+     "title": "Captain America Suite (Theme from Captain America: The First Avenger)",
+     "artist": "Jorah the Andal",
+     "url": "https://www.youtube.com/watch?v=II21X3AZTUE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b070cd7c6198020b032ddfa8e8f6d45",
    "createdAt": "2026-08-02T14:31:21.581Z",
-   "updatedAt": "2026-08-31T09:00:41.396Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-02",
@@ -1857,12 +2739,22 @@
    "premiere": "2012年5月",
    "zhuScore": 9,
    "title": "復仇者聯盟",
-   "cover": "covers/3b070cd7c6198020b032ddfa8e8f6d45.webp"
+   "cover": "covers/3b070cd7c6198020b032ddfa8e8f6d45.webp",
+   "themes": [
+    {
+     "id": "8bff1fa1ece5e4dda1d990ded38f35d8",
+     "kind": "主題曲",
+     "title": "The Avengers - Theme Song",
+     "artist": "Gal Halperin",
+     "url": "https://www.youtube.com/watch?v=cVq4zJ1WbaQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b070cd7c61980b885b8cae5754c5103",
    "createdAt": "2026-08-02T14:30:27.394Z",
-   "updatedAt": "2026-08-31T09:03:05.257Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-01",
@@ -1881,12 +2773,22 @@
    "premiere": "2008年5月",
    "zhuScore": 8,
    "title": "鋼鐵人",
-   "cover": "covers/3b070cd7c61980b885b8cae5754c5103.webp"
+   "cover": "covers/3b070cd7c61980b885b8cae5754c5103.webp",
+   "themes": [
+    {
+     "id": "f9fbfc994b7959568e0e9111a5df6622",
+     "kind": "主題曲",
+     "title": "Iron Man Soundtrack Main Theme Song",
+     "artist": "TheReviewer88",
+     "url": "https://www.youtube.com/watch?v=s5Cf2J64Xmk",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b070cd7c619805ba743d93e6bd5ae5d",
    "createdAt": "2026-08-02T14:30:50.206Z",
-   "updatedAt": "2026-08-31T08:58:34.100Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-01",
@@ -1905,12 +2807,22 @@
    "premiere": "2010年5月",
    "zhuScore": 8,
    "title": "鋼鐵人2",
-   "cover": "covers/3b070cd7c619805ba743d93e6bd5ae5d.webp"
+   "cover": "covers/3b070cd7c619805ba743d93e6bd5ae5d.webp",
+   "themes": [
+    {
+     "id": "4233bf8d5201ff7cab6289cafe186e6b",
+     "kind": "主題曲",
+     "title": "AC/DC - Shoot To Thrill (Iron Man 2 Version)",
+     "artist": "AC/DC",
+     "url": "https://www.youtube.com/watch?v=xRQnJyP77tY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "3b070cd7c619806599d0e45dfa541fde",
    "createdAt": "2026-08-02T14:30:54.843Z",
-   "updatedAt": "2026-08-31T08:57:58.414Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-01",
@@ -1929,7 +2841,17 @@
    "premiere": "2011年5月",
    "zhuScore": 5,
    "title": "雷神索爾",
-   "cover": "covers/3b070cd7c619806599d0e45dfa541fde.webp"
+   "cover": "covers/3b070cd7c619806599d0e45dfa541fde.webp",
+   "themes": [
+    {
+     "id": "05769feaeab97cf1ad423910d734625d",
+     "kind": "主題曲",
+     "title": "Thor Main Theme",
+     "artist": "Marvel Comics - Anima Estudios",
+     "url": "https://www.youtube.com/watch?v=tTNC_8nCJdo",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "38e70cd7c619804a91d7dfc49aa90c3b",
@@ -1958,7 +2880,7 @@
   {
    "id": "2fc70cd7c61980b9a7f4f8dc9771d3e3",
    "createdAt": "2026-02-03T00:44:21.133Z",
-   "updatedAt": "2026-08-10T01:28:13.597Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季+廣播劇+劇場版",
    "episodes": 13,
    "startDate": "2026-06-05",
@@ -1979,12 +2901,22 @@
    "premiere": "2021年4月",
    "zhuScore": 9.5,
    "title": "奇巧計程車",
-   "cover": "covers/2fc70cd7c61980b9a7f4f8dc9771d3e3.webp"
+   "cover": "covers/2fc70cd7c61980b9a7f4f8dc9771d3e3.webp",
+   "themes": [
+    {
+     "id": "c3c8449c2d49664b1a68ab57dc2b51bc",
+     "kind": "片頭曲",
+     "title": "スカートとPUNPEE『ODDTAXI』Official Music Video（TVアニメ「オッドタクシー」オープニングテーマ）",
+     "artist": "ponycanyon",
+     "url": "https://www.youtube.com/watch?v=LKMw0hBDBUw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "38870cd7c619800492b4d97323e1c8eb",
    "createdAt": "2026-06-23T00:40:35.406Z",
-   "updatedAt": "2026-08-10T01:28:10.623Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-06-17",
@@ -2004,12 +2936,22 @@
    "premiere": "2019年6月",
    "zhuScore": 8.5,
    "title": "玩具總動員4",
-   "cover": "covers/38870cd7c619800492b4d97323e1c8eb.webp"
+   "cover": "covers/38870cd7c619800492b4d97323e1c8eb.webp",
+   "themes": [
+    {
+     "id": "a980b2d426688b504c26c77cd4ceef16",
+     "kind": "主題曲",
+     "title": "Randy Newman - You've Got a Friend in Me (From \"Toy Story 4\"/Audio Only)",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=DNZUKm0ApEM",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "38870cd7c61980f2b421d0bd3225fabc",
    "createdAt": "2026-06-23T00:40:27.628Z",
-   "updatedAt": "2026-08-10T01:28:09.072Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-06-13",
@@ -2030,12 +2972,22 @@
    "premiere": "2023年6月",
    "zhuScore": 7,
    "title": "元素方程式",
-   "cover": "covers/38870cd7c61980f2b421d0bd3225fabc.webp"
+   "cover": "covers/38870cd7c61980f2b421d0bd3225fabc.webp",
+   "themes": [
+    {
+     "id": "61cc9fde84d8a5d8f239f2abef62a299",
+     "kind": "主題曲",
+     "title": "Lauv - Steal The Show (From \"Elemental\")",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=DwuJeGYlYyw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619805fa55ecfb038f31cbf",
    "createdAt": "2026-01-20T09:30:15.842Z",
-   "updatedAt": "2026-08-10T01:28:00.756Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-06-06",
@@ -2056,12 +3008,22 @@
    "premiere": "2025年9月",
    "zhuScore": 8,
    "title": "一百公尺",
-   "cover": "covers/2ee70cd7c619805fa55ecfb038f31cbf.webp"
+   "cover": "covers/2ee70cd7c619805fa55ecfb038f31cbf.webp",
+   "themes": [
+    {
+     "id": "a8f2b850c4082f2a68c79c74953b1cf1",
+     "kind": "主題曲",
+     "title": "OFFICIAL HIGE DANDISM“Rashisa” × anime \"100 Meters\" Collaboration MV",
+     "artist": "OFFICIAL HIGE DANDISM",
+     "url": "https://www.youtube.com/watch?v=CWZ0lTUs5Mk",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "31f70cd7c619808a9cd2fb189039b931",
    "createdAt": "2026-03-10T03:01:03.928Z",
-   "updatedAt": "2026-08-10T01:27:57.777Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "startDate": "2026-05-30",
    "zhuNote": "很喜歡深入了解角色心理的部分，Jax & Caine。表情生動，內心掙扎也都表現的很到位，希望有續集再多講講其他角色的人生或是恢復抽象化的人",
@@ -2081,12 +3043,22 @@
    "premiere": "2023年10月",
    "zhuScore": 9.5,
    "title": "驚奇數位馬戲團",
-   "cover": "covers/31f70cd7c619808a9cd2fb189039b931.webp"
+   "cover": "covers/31f70cd7c619808a9cd2fb189039b931.webp",
+   "themes": [
+    {
+     "id": "3e230d99929f619c3feae721a3e9eb4c",
+     "kind": "主題曲",
+     "title": "The Amazing Digital Circus",
+     "artist": "Carameii",
+     "url": "https://www.youtube.com/watch?v=T2rvU_G8TKo",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f470cd7c61980469a3ae9ddd4015565",
    "createdAt": "2026-01-26T09:10:04.584Z",
-   "updatedAt": "2026-08-10T01:27:54.342Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 24,
    "startDate": "2026-04-11",
@@ -2107,12 +3079,22 @@
    "premiere": "2024年10月",
    "zhuScore": 9,
    "title": "地-關於地球的運動",
-   "cover": "covers/2f470cd7c61980469a3ae9ddd4015565.webp"
+   "cover": "covers/2f470cd7c61980469a3ae9ddd4015565.webp",
+   "themes": [
+    {
+     "id": "b643586ab7732f5aa0b43f3cc0907baf",
+     "kind": "片頭曲",
+     "title": "サカナクション / 怪獣　-Music Video-",
+     "artist": "サカナクション sakanaction",
+     "url": "https://www.youtube.com/watch?v=a8dgNdJVluc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198097bd18faf1ce9b1c05",
    "createdAt": "2026-01-20T07:52:51.505Z",
-   "updatedAt": "2026-08-10T01:27:54.342Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第3季",
    "episodes": 12,
    "startDate": "2026-04-05",
@@ -2132,12 +3114,22 @@
    "premiere": "2026年1月",
    "zhuScore": 8,
    "title": "咒術迴戰-S3",
-   "cover": "covers/2ee70cd7c6198097bd18faf1ce9b1c05.webp"
+   "cover": "covers/2ee70cd7c6198097bd18faf1ce9b1c05.webp",
+   "themes": [
+    {
+     "id": "6d2cd108ec02694eae45602417d74236",
+     "kind": "片頭曲",
+     "title": "TVアニメ『呪術廻戦』第3期「死滅回游 前編」ノンクレジットOPムービー／OPテーマ：King Gnu「AIZO」｜毎週木曜深夜0時26分（24時26分）～MBS/TBS系28局にて放送中!!",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=Xr032EhUDPw",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980bb8a79cb67639f2d11",
    "createdAt": "2026-01-20T06:34:28.045Z",
-   "updatedAt": "2026-08-10T01:27:54.342Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季+0",
    "episodes": 47,
    "zhuNote": "壞人真的是壞的很徹底，一改以往主角群絕對不會死的風格？第一季還好，之後就都蠻好看的",
@@ -2156,12 +3148,22 @@
    "premiere": "2020年10月",
    "zhuScore": 8,
    "title": "咒術迴戰",
-   "cover": "https://s.eslite.com/upload/product/o/2682161922001/20220420032802167023.jpg"
+   "cover": "https://s.eslite.com/upload/product/o/2682161922001/20220420032802167023.jpg",
+   "themes": [
+    {
+     "id": "f968711fb5c3d8cf0240f2764c29a773",
+     "kind": "片頭曲",
+     "title": "TVアニメ『呪術廻戦』ノンクレジットOPムービー／OPテーマ：Eve「廻廻奇譚」",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=v8bZVdTgXoY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980ddaff6df77e404a7be",
    "createdAt": "2026-01-20T06:34:07.084Z",
-   "updatedAt": "2026-08-10T01:27:50.289Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第2季",
    "zhuNote": "就 蠻好看的，一言難盡",
    "endDate": "2026-03-27",
@@ -2182,12 +3184,22 @@
    "premiere": "2026年1月",
    "zhuScore": 8,
    "title": "葬送的芙莉蓮-S2",
-   "cover": "covers/2ee70cd7c61980ddaff6df77e404a7be.webp"
+   "cover": "covers/2ee70cd7c61980ddaff6df77e404a7be.webp",
+   "themes": [
+    {
+     "id": "9061944a99b10c458ebbddddd20321b2",
+     "kind": "片頭曲",
+     "title": "『葬送のフリーレン』第2期ノンクレジットオープニング映像／OPテーマ：「lulu.」Mrs. GREEN APPLE／フリーレンOP",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=C0BG3B7aksU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "33b70cd7c6198092a82afe6f55f843b5",
    "createdAt": "2026-04-07T03:23:32.192Z",
-   "updatedAt": "2026-11-17T05:49:41.320Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "startDate": "2026-03-11",
    "zhuNote": "當下覺得非常好看，旦細想這所有劇情都是意圖使人哭泣而產生，尤其結尾很沒辦法接受",
@@ -2204,12 +3216,22 @@
    "premiere": "2025年12月",
    "zhuScore": 6.5,
    "title": "陽光女子合唱團",
-   "cover": "covers/33b70cd7c6198092a82afe6f55f843b5.webp"
+   "cover": "covers/33b70cd7c6198092a82afe6f55f843b5.webp",
+   "themes": [
+    {
+     "id": "32b34733386a0eba791f5e871c0ad79f",
+     "kind": "主題曲",
+     "title": "A-Lin《幸福在歌唱 Happiness Is Singing》Official Music Video - 電影《陽光女子合唱團》幸福版主題曲",
+     "artist": "A-Lin官方專屬頻道",
+     "url": "https://www.youtube.com/watch?v=jeRu6h4XbUU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198029b766ee32ced318b4",
    "createdAt": "2026-01-20T05:50:17.426Z",
-   "updatedAt": "2026-08-10T01:27:45.706Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全8季",
    "episodes": 170,
    "startDate": "2025-11-15",
@@ -2230,7 +3252,17 @@
    "premiere": "2016年4月",
    "zhuScore": 9,
    "title": "我的英雄學院",
-   "cover": "covers/2ee70cd7c6198029b766ee32ced318b4.webp"
+   "cover": "covers/2ee70cd7c6198029b766ee32ced318b4.webp",
+   "themes": [
+    {
+     "id": "80e9c61638cf0cd7e862af811f3311bb",
+     "kind": "片頭曲",
+     "title": "『僕のヒーローアカデミア』2期第2クールノンクレジットオープニング映像／OPテーマ：「空に歌えば」amazarashi／ヒロアカOP",
+     "artist": "TOHO animation チャンネル",
+     "url": "https://www.youtube.com/watch?v=l2j1qM7gx54",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198033a42ed43a862107df",
@@ -2259,7 +3291,7 @@
   {
    "id": "2ee70cd7c6198040aba7eb61f1e7d36c",
    "createdAt": "2026-01-20T13:15:32.717Z",
-   "updatedAt": "2026-11-17T03:32:33.299Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2部",
    "episodes": 2,
    "startDate": "2025-12-07",
@@ -2281,12 +3313,22 @@
    "premiere": "2016年3月",
    "zhuScore": 8,
    "title": "動物方城市",
-   "cover": "covers/2ee70cd7c6198040aba7eb61f1e7d36c.webp"
+   "cover": "covers/2ee70cd7c6198040aba7eb61f1e7d36c.webp",
+   "themes": [
+    {
+     "id": "f87069cedf026c4dffa6ac088aa08bbf",
+     "kind": "主題曲",
+     "title": "Shakira - Zoo (From \"Zootopia 2\") Official Music Video",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=Kw3935PH01E",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980389c31d6445ccbffb4",
    "createdAt": "2026-01-20T11:37:30.317Z",
-   "updatedAt": "2026-08-10T01:27:28.892Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 12,
    "zhuNote": "小孤獨超好笑，喜歡!每集都有不同畫風的幻想，好愛",
@@ -2306,12 +3348,22 @@
    "premiere": "2022年10月",
    "zhuScore": 9.5,
    "title": "孤獨搖滾",
-   "cover": "covers/2ee70cd7c61980389c31d6445ccbffb4.webp"
+   "cover": "covers/2ee70cd7c61980389c31d6445ccbffb4.webp",
+   "themes": [
+    {
+     "id": "cf997329c7a41cdf182cae61cf976f95",
+     "kind": "片頭曲",
+     "title": "TVアニメ「ぼっち・ざ・ろっく！」オープニング映像/「青春コンプレックス」#結束バンド",
+     "artist": "アニメ「ぼっち・ざ・ろっく！」公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=Yd8kUoB72xU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198090946ce2e61eb663e9",
    "createdAt": "2026-01-20T10:37:18.871Z",
-   "updatedAt": "2026-11-17T03:32:28.288Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2025-10-18",
@@ -2332,12 +3384,22 @@
    "premiere": "2025年9月",
    "zhuScore": 8,
    "title": "鏈鋸人-蕾潔篇",
-   "cover": "covers/2ee70cd7c6198090946ce2e61eb663e9.webp"
+   "cover": "covers/2ee70cd7c6198090946ce2e61eb663e9.webp",
+   "themes": [
+    {
+     "id": "c3e26fd42acedb8f23b9c496b0d6fca5",
+     "kind": "主題曲",
+     "title": "米津玄師  Kenshi Yonezu - IRIS OUT",
+     "artist": "Kenshi Yonezu  米津玄師",
+     "url": "https://www.youtube.com/watch?v=LmZD-TU96q4",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198068b552c1c1901b5900",
    "createdAt": "2026-01-20T09:31:56.305Z",
-   "updatedAt": "2026-08-10T01:27:28.892Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 12,
    "zhuNote": "感覺秋快死了，一直減少壽命QQ真紀真到底有多強",
@@ -2356,12 +3418,22 @@
    "premiere": "2022年10月",
    "zhuScore": 7.5,
    "title": "鏈鋸人",
-   "cover": "covers/2ee70cd7c6198068b552c1c1901b5900.webp"
+   "cover": "covers/2ee70cd7c6198068b552c1c1901b5900.webp",
+   "themes": [
+    {
+     "id": "01f2fc7fabae3640c73028c20919f526",
+     "kind": "片頭曲",
+     "title": "『チェンソーマン』ノンクレジットオープニング / CHAINSAW MAN  Opening│米津玄師 「KICK BACK」",
+     "artist": "MAPPA CHANNEL",
+     "url": "https://www.youtube.com/watch?v=dFlDRhvM4L0",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980508f33eb84094372b3",
    "createdAt": "2026-01-20T08:41:44.785Z",
-   "updatedAt": "2026-08-10T01:27:28.892Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "episodes": 49,
    "zhuNote": "好看!喜歡!喜歡認真努力的主角，也看的到他的脆弱，節奏剛好，不過一開始瑟瑟想法真的太多",
@@ -2381,12 +3453,22 @@
    "premiere": "2021年1月",
    "zhuScore": 8.5,
    "title": "無職轉生",
-   "cover": "covers/2ee70cd7c61980508f33eb84094372b3.webp"
+   "cover": "covers/2ee70cd7c61980508f33eb84094372b3.webp",
+   "themes": [
+    {
+     "id": "565653f1bdd6a0f038e6a38384341ead",
+     "kind": "片頭曲",
+     "title": "LONGMAN “spiral”(“Mushoku Tensei Ⅱ Jobless Reincarnation”Opening theme)",
+     "artist": "LONGMAN official YouTube channel",
+     "url": "https://www.youtube.com/watch?v=fE9trKOuT3Q",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980698d94c5c49f390d02",
    "createdAt": "2026-01-20T13:11:16.868Z",
-   "updatedAt": "2026-08-10T01:27:28.892Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "episodes": 24,
    "zhuNote": "喜歡高速婆婆",
@@ -2406,12 +3488,22 @@
    "premiere": "2024年10月",
    "zhuScore": 7,
    "title": "膽大黨",
-   "cover": "covers/2ee70cd7c61980698d94c5c49f390d02.webp"
+   "cover": "covers/2ee70cd7c61980698d94c5c49f390d02.webp",
+   "themes": [
+    {
+     "id": "dc2200bb02081c82d5d97795cfcba086",
+     "kind": "片頭曲",
+     "title": "DAN DA DAN | OP | \"Otonoke\" by Creepy Nuts",
+     "artist": "MBS Animation 公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=Nw_XzGZ35As",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619801f9233ec5c884acb05",
    "createdAt": "2026-01-20T08:41:21.832Z",
-   "updatedAt": "2026-08-10T01:27:28.892Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~3季",
    "episodes": 84,
    "zhuNote": "雷姆我老婆。前面有解謎感還不錯，但沒你幫我講解真的會少知道很多細節，可惜",
@@ -2432,12 +3524,22 @@
    "premiere": "2016年4月",
    "zhuScore": 8,
    "title": "Re:從零開始的異世界生活",
-   "cover": "covers/2ee70cd7c619801f9233ec5c884acb05.webp"
+   "cover": "covers/2ee70cd7c619801f9233ec5c884acb05.webp",
+   "themes": [
+    {
+     "id": "fc3f4e399aeb95b2a798b3c124e72a94",
+     "kind": "片尾曲",
+     "title": "【MV】 MYTH&ROID - STYX HELIX(OFFICIAL)",
+     "artist": "KADOKAWAanime",
+     "url": "https://www.youtube.com/watch?v=tIhL2KHVdgE",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980dca23ed85136ccb543",
    "createdAt": "2026-01-20T16:57:28.320Z",
-   "updatedAt": "2026-11-17T03:32:20.559Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1部",
    "episodes": 1,
    "startDate": "2025-08-17",
@@ -2458,12 +3560,22 @@
    "premiere": "2025年8月",
    "zhuScore": 9,
    "title": "鬼滅之刃-無限城",
-   "cover": "covers/2ee70cd7c61980dca23ed85136ccb543.webp"
+   "cover": "covers/2ee70cd7c61980dca23ed85136ccb543.webp",
+   "themes": [
+    {
+     "id": "40bc5aeeace5eeb0ebdda0ca19143a5c",
+     "kind": "主題曲",
+     "title": "Aimer「太陽が昇らない世界」Music Video（『劇場版「鬼滅の刃」無限城編 』第一章 猗窩座再来』 主題歌）",
+     "artist": "Aimer Official YouTube Channel",
+     "url": "https://www.youtube.com/watch?v=DJOf0XtVpkI",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198080b893c183866eadce",
    "createdAt": "2026-01-20T09:32:29.267Z",
-   "updatedAt": "2026-11-17T03:32:16.412Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 6,
    "startDate": "2025-08-16",
@@ -2484,12 +3596,22 @@
    "premiere": "2025年7月",
    "zhuScore": 7,
    "title": "章魚P的原罪",
-   "cover": "covers/2ee70cd7c6198080b893c183866eadce.webp"
+   "cover": "covers/2ee70cd7c6198080b893c183866eadce.webp",
+   "themes": [
+    {
+     "id": "7279d04b9fda9c03ff1c0038032e39bc",
+     "kind": "片頭曲",
+     "title": "ano「ハッピーラッキーチャッピー 」× アニメ『タコピーの原罪』Collaboration Music Video",
+     "artist": "ano official channel",
+     "url": "https://www.youtube.com/watch?v=s7FgdaGOw9s",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619801780a3cb0e122f0af9",
    "createdAt": "2026-01-20T12:19:56.657Z",
-   "updatedAt": "2026-11-17T03:32:11.551Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2025-07-11",
@@ -2509,12 +3631,22 @@
    "premiere": "2025年6月",
    "zhuScore": 7,
    "title": "F1",
-   "cover": "covers/2ee70cd7c619801780a3cb0e122f0af9.webp"
+   "cover": "covers/2ee70cd7c619801780a3cb0e122f0af9.webp",
+   "themes": [
+    {
+     "id": "f116d5e4249a3a8c169deeb0e582fe23",
+     "kind": "主題曲",
+     "title": "Formula 1 — Hans Zimmer (OST F1 Movie) | Live by Imperial Orchestra",
+     "artist": "Imperial Orchestra",
+     "url": "https://www.youtube.com/watch?v=YxzIwX5g_eY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ef70cd7c61980d7bfa2cb91208ef9e0",
    "createdAt": "2026-01-21T07:21:18.528Z",
-   "updatedAt": "2026-08-10T01:27:15.259Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全3季",
    "episodes": 22,
    "zhuNote": "第一季看到難受的不得已，第二季之後就不知道在幹嘛，只有萊納那段好看",
@@ -2534,12 +3666,22 @@
    "premiere": "2021年9月",
    "zhuScore": 5.5,
    "title": "魷魚遊戲",
-   "cover": "covers/2ef70cd7c61980d7bfa2cb91208ef9e0.webp"
+   "cover": "covers/2ef70cd7c61980d7bfa2cb91208ef9e0.webp",
+   "themes": [
+    {
+     "id": "48044960ca85f7d519a14f78e10182c1",
+     "kind": "主題曲",
+     "title": "Squid Game Theme",
+     "artist": "Plick Kick",
+     "url": "https://www.youtube.com/watch?v=YaZbrXAs5Wg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619805ab84ec0adb54b6488",
    "createdAt": "2026-01-20T08:59:58.305Z",
-   "updatedAt": "2026-08-10T01:27:11.205Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1季",
    "episodes": 64,
    "zhuNote": "0缺點除了愛德華的身高(沒拉)",
@@ -2559,12 +3701,22 @@
    "premiere": "2009年4月",
    "zhuScore": 10,
    "title": "鋼之鍊金術師FA",
-   "cover": "covers/2ee70cd7c619805ab84ec0adb54b6488.webp"
+   "cover": "covers/2ee70cd7c619805ab84ec0adb54b6488.webp",
+   "themes": [
+    {
+     "id": "27859ab4af8e3a27e305faadc70973d3",
+     "kind": "片頭曲",
+     "title": "『again』 - YUI",
+     "artist": "YUI OFFICIAL YouTube CHANNEL",
+     "url": "https://www.youtube.com/watch?v=S2IOrt-n2fc",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980caa0eadc0549722f56",
    "createdAt": "2026-01-20T17:04:07.257Z",
-   "updatedAt": "2026-08-10T01:27:08.731Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "episodes": 25,
    "zhuNote": "就是個爽片",
@@ -2583,7 +3735,17 @@
    "premiere": "2024年1月",
    "zhuScore": 6.5,
    "title": "我獨自升級",
-   "cover": "covers/2ee70cd7c61980caa0eadc0549722f56.webp"
+   "cover": "covers/2ee70cd7c61980caa0eadc0549722f56.webp",
+   "themes": [
+    {
+     "id": "8ca0d833e333bba8c1ecc04acbbe2361",
+     "kind": "片頭曲",
+     "title": "Solo Leveling Opening | \"LEveL\" by Hiroyuki Sawano [nZk] and TOMORROW X TOGETHER",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=XqD0oCHLIF8",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f570cd7c61980e29d35c4d98c600b90",
@@ -2613,7 +3775,7 @@
   {
    "id": "2ef70cd7c619806bbfa2fb911fe6a2a5",
    "createdAt": "2026-01-21T06:24:16.237Z",
-   "updatedAt": "2026-08-10T01:26:56.420Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全2季",
    "episodes": 18,
    "zhuNote": "畫風超美，每個畫面都在享受。無奈、心酸、令人痛苦的過程，大多選擇都讓人心痛",
@@ -2634,12 +3796,22 @@
    "premiere": "2021年10月",
    "zhuScore": 8.5,
    "title": "奧術",
-   "cover": "covers/2ef70cd7c619806bbfa2fb911fe6a2a5.webp"
+   "cover": "covers/2ef70cd7c619806bbfa2fb911fe6a2a5.webp",
+   "themes": [
+    {
+     "id": "f3175e1cb8af5903a795bba68d8e0a0b",
+     "kind": "主題曲",
+     "title": "Twenty One Pilots - “The Line” (from Arcane Season 2) [Official Music Video]",
+     "artist": "League of Legends",
+     "url": "https://www.youtube.com/watch?v=E2Rj2gQAyPA",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198066b587d6c5ea438922",
    "createdAt": "2026-01-20T12:33:30.659Z",
-   "updatedAt": "2026-08-10T01:26:52.387Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2季",
    "episodes": 24,
    "zhuNote": "其實是走心理治療的科幻片",
@@ -2659,7 +3831,17 @@
    "premiere": "2023年4月",
    "zhuScore": 7,
    "title": "我推的孩子",
-   "cover": "covers/2ee70cd7c6198066b587d6c5ea438922.webp"
+   "cover": "covers/2ee70cd7c6198066b587d6c5ea438922.webp",
+   "themes": [
+    {
+     "id": "cb6bc30f9dec1fea3d48692c5b130d56",
+     "kind": "片頭曲",
+     "title": "【OSHI NO KO】 Non-Credit Opening",
+     "artist": "TVアニメ【推しの子】公式チャンネル",
+     "url": "https://www.youtube.com/watch?v=PgBvV9ofjmA",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980b9a15ed30da7af5133",
@@ -2687,7 +3869,7 @@
   {
    "id": "2ee70cd7c6198083b824f6c52d9a3679",
    "createdAt": "2026-01-20T09:32:12.354Z",
-   "updatedAt": "2026-11-17T03:31:58.143Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2024-09-16",
@@ -2709,12 +3891,22 @@
    "premiere": "2024年8月",
    "zhuScore": 8.5,
    "title": "驀然回首",
-   "cover": "covers/2ee70cd7c6198083b824f6c52d9a3679.webp"
+   "cover": "covers/2ee70cd7c6198083b824f6c52d9a3679.webp",
+   "themes": [
+    {
+     "id": "2a6ab7361bf3481411a9edad22f53ae1",
+     "kind": "主題曲",
+     "title": "",
+     "artist": "",
+     "url": "https://www.youtube.com/watch?v=dnHpo1CVbLg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "30670cd7c61980c2849cce0ac2cc1491",
    "createdAt": "2026-02-13T12:05:46.421Z",
-   "updatedAt": "2026-08-10T01:26:34.622Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2024-07-05",
@@ -2734,12 +3926,22 @@
    "premiere": "2024年6月",
    "zhuScore": 7.5,
    "title": "腦筋急轉彎2",
-   "cover": "covers/30670cd7c61980c2849cce0ac2cc1491.webp"
+   "cover": "covers/30670cd7c61980c2849cce0ac2cc1491.webp",
+   "themes": [
+    {
+     "id": "3ff9b2503cea5a984478a1f27434776e",
+     "kind": "主題曲",
+     "title": "Inside Out 2 Song (feat. TheeOnlyJanessa)",
+     "artist": "BENJIxScarlett",
+     "url": "https://www.youtube.com/watch?v=B9BbpW-zTeQ",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198070a73dd72e85f7b2d2",
    "createdAt": "2026-01-20T13:11:29.705Z",
-   "updatedAt": "2026-08-10T01:26:42.931Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全4季",
    "episodes": 63,
    "zhuNote": "希望小隻彌豆子統一天下。善逸好吵。",
@@ -2759,12 +3961,22 @@
    "premiere": "2019年4月",
    "zhuScore": 8,
    "title": "鬼滅之刃",
-   "cover": "covers/2ee70cd7c6198070a73dd72e85f7b2d2.webp"
+   "cover": "covers/2ee70cd7c6198070a73dd72e85f7b2d2.webp",
+   "themes": [
+    {
+     "id": "610f0b49e62f35b809987c0613b7dd90",
+     "kind": "片頭曲",
+     "title": "LiSA『紅蓮華』-MUSiC CLiP-（テレビアニメ「鬼滅の刃」竈門炭治郎 立志編 オープニングテーマ）",
+     "artist": "LiSA Official YouTube",
+     "url": "https://www.youtube.com/watch?v=x1FV6IrjZCY",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198035a36bdda448e930f8",
    "createdAt": "2026-01-20T06:13:05.761Z",
-   "updatedAt": "2026-08-10T01:26:27.994Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1季",
    "episodes": 28,
    "zhuNote": "有機會可以再全部重看一次，日常中藏了很多細小的感觸",
@@ -2786,7 +3998,17 @@
    "premiere": "2023年9月",
    "zhuScore": 9,
    "title": "葬送的芙莉蓮",
-   "cover": "covers/2ee70cd7c6198035a36bdda448e930f8.webp"
+   "cover": "covers/2ee70cd7c6198035a36bdda448e930f8.webp",
+   "themes": [
+    {
+     "id": "1893d918ab2120bb89e90431e0722d88",
+     "kind": "片頭曲",
+     "title": "YOASOBI「勇者」 Official Music Video／TVアニメ『葬送のフリーレン』オープニングテーマ",
+     "artist": "YOASOBI",
+     "url": "https://www.youtube.com/watch?v=OIBODIPC_8Y",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980258abfc93dbbef6e10",
@@ -2839,7 +4061,7 @@
   {
    "id": "2ee70cd7c61980cb8db7cd33f2ed5649",
    "createdAt": "2026-01-20T09:26:54.784Z",
-   "updatedAt": "2026-08-10T01:26:12.558Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全4季",
    "episodes": 94,
    "zhuNote": "想重看又不想的第一名，令人難受但不得不讚嘆這部真的是神作",
@@ -2861,12 +4083,22 @@
    "premiere": "2013年4月",
    "zhuScore": 10,
    "title": "進擊的巨人",
-   "cover": "covers/2ee70cd7c61980cb8db7cd33f2ed5649.webp"
+   "cover": "covers/2ee70cd7c61980cb8db7cd33f2ed5649.webp",
+   "themes": [
+    {
+     "id": "59dc72ed248df537f6b14c09f6e6f64d",
+     "kind": "片頭曲",
+     "title": "Attack on Titan Opening 1 | Feuerroter Pfeil und Bogen",
+     "artist": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=8OkpRK2_gVs",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c61980e395aded66347cdfab",
    "createdAt": "2026-01-22T01:39:48.010Z",
-   "updatedAt": "2026-11-17T03:31:28.792Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2023-12-24",
@@ -2886,12 +4118,22 @@
    "premiere": "2023年12月",
    "zhuScore": 8,
    "title": "富都青年",
-   "cover": "covers/2f070cd7c61980e395aded66347cdfab.webp"
+   "cover": "covers/2f070cd7c61980e395aded66347cdfab.webp",
+   "themes": [
+    {
+     "id": "55fcd64b6a6dabff672de1d6acbd98b6",
+     "kind": "主題曲",
+     "title": "云镁鑫 | 千言萬語 (電影《富都青年 Abang Adik》) Official Lyrics Video【高音質 動態歌詞】",
+     "artist": "C-OST Melody 追劇聽",
+     "url": "https://www.youtube.com/watch?v=v-x_9-PZ3lM",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198087a7a4d9bc5d29d346",
    "createdAt": "2026-01-20T13:15:47.267Z",
-   "updatedAt": "2026-11-17T03:31:24.863Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2023-08-12",
@@ -2911,7 +4153,17 @@
    "premiere": "2023年7月",
    "zhuScore": 7.5,
    "title": "芭比",
-   "cover": "covers/2ee70cd7c6198087a7a4d9bc5d29d346.webp"
+   "cover": "covers/2ee70cd7c6198087a7a4d9bc5d29d346.webp",
+   "themes": [
+    {
+     "id": "307ac67563fdf84b7d7bccb2372e03df",
+     "kind": "主題曲",
+     "title": "Billie Eilish - What Was I Made For? (Official Music Video)",
+     "artist": "Billie Eilish",
+     "url": "https://www.youtube.com/watch?v=cW8VLC9nnTo",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c619808ebb2ad0549c3921e9",
@@ -2941,7 +4193,7 @@
   {
    "id": "2ee70cd7c619807d8e63c69ccd4bdc65",
    "createdAt": "2026-01-20T12:20:43.063Z",
-   "updatedAt": "2026-08-10T01:28:34.796Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "zhuNote": "歌好聽、節奏快，喜歡",
@@ -2960,7 +4212,17 @@
    "premiere": "2025年6月",
    "zhuScore": 9,
    "title": "K-POP獵魔女團",
-   "cover": "covers/2ee70cd7c619807d8e63c69ccd4bdc65.webp"
+   "cover": "covers/2ee70cd7c619807d8e63c69ccd4bdc65.webp",
+   "themes": [
+    {
+     "id": "ad7be17900bf072e1c98b6149701d141",
+     "kind": "主題曲",
+     "title": "“Golden” Official Lyric Video | KPop Demon Hunters | Sony Animation",
+     "artist": "Sony Pictures Animation",
+     "url": "https://www.youtube.com/watch?v=yebNIHKAC4A",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2f070cd7c6198017b039f7b014c3e048",
@@ -3034,7 +4296,7 @@
   {
    "id": "2ee70cd7c6198090bca2f7570fcac699",
    "createdAt": "2026-01-20T12:21:06.239Z",
-   "updatedAt": "2026-08-10T01:29:03.967Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "zhuNote": "歌很好聽，家人之間就該是互相支持與理解的關係，不該是壓力來源",
@@ -3054,7 +4316,17 @@
    "premiere": "2021年11月",
    "zhuScore": 9,
    "title": "魔法滿屋",
-   "cover": "covers/2ee70cd7c6198090bca2f7570fcac699.webp"
+   "cover": "covers/2ee70cd7c6198090bca2f7570fcac699.webp",
+   "themes": [
+    {
+     "id": "df9e027f7a49302901dd20f779cc6c21",
+     "kind": "主題曲",
+     "title": "We Don't Talk About Bruno (From \"Encanto\")",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=bvWRMAU6V-c",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c619806f8a8ce5a5689e068d",
@@ -3083,7 +4355,7 @@
   {
    "id": "2ee70cd7c6198082aa93e08a57c97be5",
    "createdAt": "2026-01-20T12:20:33.914Z",
-   "updatedAt": "2026-08-10T01:29:12.345Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "第1~2部",
    "episodes": 2,
    "zhuNote": "沒想到蜘蛛人可以玩出這種花樣，很有趣也很感人",
@@ -3102,12 +4374,22 @@
    "premiere": "2018年12月",
    "zhuScore": 8,
    "title": "蜘蛛人-新宇宙",
-   "cover": "covers/2ee70cd7c6198082aa93e08a57c97be5.webp"
+   "cover": "covers/2ee70cd7c6198082aa93e08a57c97be5.webp",
+   "themes": [
+    {
+     "id": "5f17e4f9884effa49f63ac820be9a9e9",
+     "kind": "主題曲",
+     "title": "Post Malone, Swae Lee - Sunflower (Spider-Man: Into the Spider-Verse)",
+     "artist": "Post Malone",
+     "url": "https://www.youtube.com/watch?v=ApXoWvfEYVU",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c6198064bbbcf6f78c6fef8f",
    "createdAt": "2026-01-20T12:21:00.435Z",
-   "updatedAt": "2026-10-13T02:23:21.991Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "zhuNote": "被人忘記才是真的死去，滿印象深刻的感觸",
@@ -3127,7 +4409,17 @@
    "premiere": "2017年10月",
    "zhuScore": 8.5,
    "title": "可可夜總會",
-   "cover": "covers/2ee70cd7c6198064bbbcf6f78c6fef8f.webp"
+   "cover": "covers/2ee70cd7c6198064bbbcf6f78c6fef8f.webp",
+   "themes": [
+    {
+     "id": "5cfdaeaa8544c41c15871960784ff5b4",
+     "kind": "主題曲",
+     "title": "Anthony Gonzalez, Ana Ofelia Murguía - Remember Me (Reunion) (From \"Coco\"/Sing-Along)",
+     "artist": "DisneyMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=A0azOIk0Kvg",
+     "start": 0
+    }
+   ]
   },
   {
    "id": "2ee70cd7c61980cb92c5ef39486b156a",
@@ -3155,7 +4447,7 @@
   {
    "id": "43c70cd7c619801fa232eb6f5106574a",
    "createdAt": "2026-12-20T08:51:28.971Z",
-   "updatedAt": "2026-12-21T02:32:03.798Z",
+   "updatedAt": "2026-12-21T09:22:14.510Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-20",
@@ -3172,7 +4464,17 @@
    "minutes": 150,
    "premiere": "2026年12月",
    "title": "復仇者聯盟-末日崛起",
-   "cover": "covers/43c70cd7c619801fa232eb6f5106574a.webp"
+   "cover": "covers/43c70cd7c619801fa232eb6f5106574a.webp",
+   "themes": [
+    {
+     "id": "dcd7891374f9ab3106e040167b74f54f",
+     "kind": "主題曲",
+     "title": "Avengers Doomsday | Official Theme | EPIC VERSION",
+     "artist": "Ayhan Music",
+     "url": "https://www.youtube.com/watch?v=xE2xV6m1q50",
+     "start": 0
+    }
+   ]
   }
  ],
  "deleted": {}
