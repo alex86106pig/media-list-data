@@ -21,7 +21,8 @@
     "合作"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/3840dc9a0398f9e8224be14d7c320bb53e22d169/library_capsule.jpg?t=1796860592",
-   "min": 229
+   "min": 229,
+   "noAch": true
   },
   "620": {
    "name": "Portal 2",
@@ -199,7 +200,8 @@
     "模擬"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/library_600x900.jpg?t=1794338497",
-   "min": 1378
+   "min": 1378,
+   "noAch": true
   },
   "201790": {
    "name": "Orcs Must Die! 2",
@@ -767,7 +769,8 @@
     "獨立"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280790/library_600x900.jpg?t=1730145664",
-   "min": 217
+   "min": 217,
+   "noAch": true
   },
   "282780": {
    "name": "Stick 'Em Up 2: Paper Adventures",
@@ -919,7 +922,8 @@
     "2D"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8ffd99537044cdc90b7d73b9266633360eea005a/library_capsule.jpg?t=1797535746",
-   "min": 128
+   "min": 128,
+   "noAch": true
   },
   "327690": {
    "name": "Gigantic",
@@ -941,7 +945,8 @@
     "大型多人"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/327690/portrait.png?t=1533049845",
-   "min": 569
+   "min": 569,
+   "noAch": true
   },
   "346110": {
    "name": "ARK: Survival Evolved",
@@ -1067,7 +1072,8 @@
     "探索"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/402710/library_600x900.jpg?t=1745496432",
-   "min": 196
+   "min": 196,
+   "noAch": true
   },
   "410110": {
    "name": "12 is Better Than 6",
@@ -1271,7 +1277,8 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg?t=1749680273",
-   "min": 7004
+   "min": 7004,
+   "noAch": true
   },
   "431960": {
    "name": "Wallpaper Engine：桌布引擎",
@@ -1917,7 +1924,8 @@
     "沙盒"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/764920/library_600x900.jpg?t=1666906233",
-   "min": 3432
+   "min": 3432,
+   "noAch": true
   },
   "837880": {
    "name": "停車行不行",
@@ -1965,7 +1973,8 @@
     "動作"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/840800/library_600x900.jpg?t=1768516990",
-   "min": 298
+   "min": 298,
+   "noAch": true
   },
   "843380": {
    "name": "Super Animal Royale",
@@ -2117,7 +2126,8 @@
     "單人"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/0c54016cffa331e93ce9af6ac2364d6ee45f881e/library_capsule.jpg?t=1792426633",
-   "min": 1405
+   "min": 1405,
+   "noAch": true
   },
   "910490": {
    "name": "Killsquad",
@@ -2633,7 +2643,8 @@
     "合作"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377580/library_600x900_tchinese.jpg?t=1746809881",
-   "min": 1145
+   "min": 1145,
+   "noAch": true
   },
   "1386650": {
    "name": "ZCREW",
@@ -2680,7 +2691,8 @@
     "免費遊玩"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/43ca731f79816ad94bfcd45287c2e0a22080dab7/library_capsule.jpg?t=1790716179",
-   "min": 304
+   "min": 304,
+   "noAch": true
   },
   "1425000": {
    "name": "無盡愛麗絲",
@@ -2791,7 +2803,8 @@
    "nameEn": "NARAKA: BLADEPOINT Playtest",
    "released": "2021-04-16",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584640/library_600x900.jpg?t=1618588662",
-   "min": 295
+   "min": 295,
+   "noAch": true
   },
   "1604030": {
    "name": "夜族崛起",
@@ -2954,7 +2967,8 @@
    "nameEn": "New World Playtest",
    "released": "2024-09-07",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724660/library_600x900.jpg?t=1725651064",
-   "min": 1222
+   "min": 1222,
+   "noAch": true
   },
   "1794680": {
    "name": "Vampire Survivors",
@@ -3080,7 +3094,8 @@
     "日系角色扮演"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/library_600x900_tchinese.jpg?t=1796036574",
-   "min": 1959
+   "min": 1959,
+   "noAch": true
   },
   "1974050": {
    "name": "火炬之光：無限",
@@ -3128,7 +3143,8 @@
     "奇幻"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/library_600x900.jpg?t=1791275491",
-   "min": 13646
+   "min": 13646,
+   "noAch": true
   },
   "2066020": {
    "name": "Soulstone Survivors",
@@ -3161,7 +3177,8 @@
    "nameEn": "The Outlast Trials Playtest",
    "released": "2022-10-28",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126550/library_600x900.jpg?t=1666964651",
-   "min": 123
+   "min": 123,
+   "noAch": true
   },
   "2246340": {
    "name": "Monster Hunter Wilds",
@@ -3365,7 +3382,8 @@
     "輕度 Rogue"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4522
+   "min": 4522,
+   "noAch": true
   },
   "2904000": {
    "name": "法術小隊",
@@ -3439,14 +3457,16 @@
     "基地建設"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/a33ca1d700b9b82884a9d908c4ed078ba3a9e2ed/library_capsule.jpg?t=1797858743",
-   "min": 241
+   "min": 241,
+   "noAch": true
   },
   "3065170": {
    "name": "Monster Hunter Wilds: Ascendance Beta test",
    "nameEn": "Monster Hunter Wilds: Ascendance Beta test",
    "released": "2026-12-11",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/98f73c3635471540b54b69ce386ff23a2ab8d6f4/library_capsule.jpg?t=1796956105",
-   "min": 154
+   "min": 154,
+   "noAch": true
   },
   "3178350": {
    "name": "無雙深淵",
@@ -3494,7 +3514,8 @@
     "自選冒險體驗"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/library_600x900.jpg?t=1797498226",
-   "min": 7961
+   "min": 7961,
+   "noAch": true
   },
   "3249650": {
    "name": "Little Fighter 2 Remastered",
@@ -3542,7 +3563,8 @@
     "奇幻"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275270/74c3fde7cc7a8453156afe6f48e2230fef38ab3b/library_600x900.jpg?t=1754569075",
-   "min": 1511
+   "min": 1511,
+   "noAch": true
   },
   "3405340": {
    "name": "Megabonk",
@@ -3616,7 +3638,8 @@
     "第三人稱視角"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/c0d2a64aed5f4e0e6f24b64c12cf872baf1a2929/library_capsule_tchinese.jpg?t=1797895525",
-   "min": 1830
+   "min": 1830,
+   "noAch": true
   },
   "3527290": {
    "name": "PEAK",
@@ -3664,7 +3687,8 @@
     "選擇導向"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/96058b4d100252262825720217d47a0a9841a97b/library_capsule_tchinese.jpg?t=1794966045",
-   "min": 3338
+   "min": 3338,
+   "noAch": true
   },
   "4001890": {
    "name": "How to Fish",
@@ -3764,7 +3788,8 @@
     "獨立"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/ac3c3c6d61e772101de5f95ac08b425e1b878ca8/library_capsule.jpg?t=1789464996",
-   "min": 1205
+   "min": 1205,
+   "noAch": true
   }
  },
  "library": [
@@ -4524,7 +4549,6 @@
    123
   ]
  ],
- "error": "private",
  "req": "f57b66cada6a",
- "syncedAt": "2026-12-22T09:11:32Z"
+ "syncedAt": "2026-12-22T09:17:30Z"
 }
