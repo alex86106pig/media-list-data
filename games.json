@@ -10,1662 +10,2703 @@
    "id": "steam-251570",
    "title": "7 Days to Die",
    "steam": 251570,
-   "steamFill": "7 Days to Die",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "沙盒"
+   ],
    "platform": "PC",
-   "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "status": "全成就",
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "7 Days to Die",
+   "developer": "The Fun Pimps",
+   "released": "2024-07-26"
   },
   {
    "id": "steam-582010",
    "title": "Monster Hunter: World",
    "steam": 582010,
-   "steamFill": "Monster Hunter: World",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "動作",
+    "角色扮演",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Monster Hunter: World",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2018-08-09"
   },
   {
    "id": "steam-1254120",
    "title": "Bless Unleashed",
    "steam": 1254120,
-   "steamFill": "Bless Unleashed",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "多人",
+    "動作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Bless Unleashed",
+   "developer": "VALOFE",
+   "released": "2021-08-06"
   },
   {
    "id": "steam-346110",
    "title": "ARK: Survival Evolved",
    "steam": 346110,
-   "steamFill": "ARK: Survival Evolved",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "冒險",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ARK: Survival Evolved",
+   "developer": "Studio Wildcard、Instinct Games、Efecto Studios",
+   "released": "2017-08-28"
   },
   {
    "id": "steam-1172470",
    "title": "《Apex 英雄》",
    "steam": 1172470,
-   "steamFill": "《Apex 英雄》",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "射擊",
+    "動作"
+   ],
    "platform": "PC",
-   "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "status": "全成就",
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Apex Legends™",
+   "developer": "Respawn",
+   "released": "2020-11-05"
   },
   {
    "id": "steam-632360",
    "title": "Risk of Rain 2",
    "steam": 632360,
-   "steamFill": "Risk of Rain 2",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "射擊",
+    "多人",
+    "合作",
+    "Roguelike",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Risk of Rain 2",
+   "developer": "Hopoo Games",
+   "released": "2020-08-11"
   },
   {
    "id": "steam-271590",
    "title": "Grand Theft Auto V 傳承版",
    "steam": 271590,
-   "steamFill": "Grand Theft Auto V 傳承版",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "多人",
+    "射擊",
+    "冒險",
+    "競速"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Grand Theft Auto V Legacy",
+   "developer": "Rockstar North",
+   "released": "2015-04-14"
   },
   {
    "id": "steam-230410",
    "title": "Warframe",
    "steam": 230410,
-   "steamFill": "Warframe",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "射擊",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Warframe",
+   "developer": "Digital Extremes",
+   "released": "2013-03-26"
   },
   {
    "id": "steam-105600",
    "title": "Terraria",
    "steam": 105600,
-   "steamFill": "Terraria",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "生存",
+    "多人",
+    "冒險",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Terraria",
+   "developer": "Re-Logic",
+   "released": "2011-05-17"
   },
   {
    "id": "steam-2016590",
    "title": "Dark and Darker",
    "steam": 2016590,
-   "steamFill": "Dark and Darker",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "角色扮演",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dark and Darker",
+   "developer": "IRONMACE",
+   "released": "2024-06-08"
   },
   {
    "id": "steam-431960",
    "title": "Wallpaper Engine：桌布引擎",
    "steam": 431960,
-   "steamFill": "Wallpaper Engine：桌布引擎",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "獨立",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Wallpaper Engine",
+   "developer": "Wallpaper Engine Team",
+   "released": "2018-11-17"
   },
   {
    "id": "steam-761890",
    "title": "阿爾比恩Online",
    "steam": 761890,
-   "steamFill": "阿爾比恩Online",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "角色扮演",
+    "多人",
+    "生存"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Albion Online",
+   "developer": "Sandbox Interactive GmbH",
+   "released": "2018-05-16"
   },
   {
    "id": "steam-1217060",
    "title": "槍火重生",
    "steam": 1217060,
-   "steamFill": "槍火重生",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "射擊",
+    "合作",
+    "多人",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Gunfire Reborn",
+   "developer": "Gunfire Reborn Studio",
+   "released": "2021-11-18"
   },
   {
    "id": "steam-211820",
    "title": "Starbound",
    "steam": 211820,
-   "steamFill": "Starbound",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "生存",
+    "冒險",
+    "合作",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Starbound",
+   "developer": "Chucklefish",
+   "released": "2016-07-23"
   },
   {
    "id": "steam-892970",
    "title": "Valheim",
    "steam": 892970,
-   "steamFill": "Valheim",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "合作",
+    "多人",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Valheim",
+   "developer": "Iron Gate AB",
+   "released": "2026-09-09"
   },
   {
    "id": "steam-418530",
    "title": "Spelunky 2",
    "steam": 418530,
-   "steamFill": "Spelunky 2",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "平台跳躍",
+    "合作",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Spelunky 2",
+   "developer": "Mossmouth、BlitWorks",
+   "released": "2020-09-29"
   },
   {
    "id": "steam-1446780",
    "title": "MONSTER HUNTER RISE",
    "steam": 1446780,
-   "steamFill": "MONSTER HUNTER RISE",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "合作",
+    "角色扮演",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "MONSTER HUNTER RISE",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2022-01-13"
   },
   {
    "id": "steam-3218230",
    "title": "上古世紀編年史",
    "steam": 3218230,
-   "steamFill": "上古世紀編年史",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "動作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ArcheAge Chronicles",
+   "developer": "XLGAMES",
+   "released": "2026-11-04"
   },
   {
    "id": "steam-1623730",
    "title": "Palworld / 幻獸帕魯",
    "steam": 1623730,
-   "steamFill": "Palworld / 幻獸帕魯",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "獨立",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Palworld",
+   "developer": "Pocketpair",
+   "released": "2026-07-10"
   },
   {
    "id": "steam-431730",
    "title": "Aseprite",
    "steam": 431730,
-   "steamFill": "Aseprite",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Aseprite",
+   "developer": "Igara Studio",
+   "released": "2016-02-22"
   },
   {
    "id": "steam-529180",
    "title": "Dark and Light",
    "steam": 529180,
-   "steamFill": "Dark and Light",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "角色扮演",
+    "沙盒",
+    "冒險",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dark and Light",
+   "developer": "Snail Games USA",
+   "released": "2017-07-21"
   },
   {
    "id": "steam-1245620",
    "title": "艾爾登法環",
    "steam": 1245620,
-   "steamFill": "艾爾登法環",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "類魂",
+    "角色扮演",
+    "多人",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ELDEN RING",
+   "developer": "FromSoftware, Inc.",
+   "released": "2022-02-25"
   },
   {
    "id": "steam-2357570",
    "title": "《鬥陣特攻®》",
    "steam": 2357570,
-   "steamFill": "《鬥陣特攻®》",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "射擊",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Overwatch®",
+   "developer": "Blizzard Entertainment, Inc.",
+   "released": "2023-08-11"
   },
   {
    "id": "steam-397540",
    "title": "邊緣禁地3",
    "steam": 397540,
-   "steamFill": "邊緣禁地3",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "多人",
+    "射擊",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Borderlands 3",
+   "developer": "Gearbox Software",
+   "released": "2020-03-13"
   },
   {
    "id": "steam-578080",
    "title": "PUBG: BATTLEGROUNDS",
    "steam": 578080,
-   "steamFill": "PUBG: BATTLEGROUNDS",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "射擊",
+    "多人",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "PUBG: BATTLEGROUNDS",
+   "developer": "PUBG Corporation",
+   "released": "2017-12-21"
   },
   {
    "id": "steam-219990",
    "title": "Grim Dawn",
    "steam": 219990,
-   "steamFill": "Grim Dawn",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "合作",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Grim Dawn",
+   "developer": "Crate Entertainment",
+   "released": "2016-02-26"
   },
   {
    "id": "steam-269210",
    "title": "Hero Siege",
    "steam": 269210,
-   "steamFill": "Hero Siege",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "多人",
+    "合作",
+    "Roguelike",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Hero Siege",
+   "developer": "Panic Art Studios Ltd",
+   "released": "2014-01-30"
   },
   {
    "id": "steam-1149460",
    "title": "翼星求生 ICARUS",
    "steam": 1149460,
-   "steamFill": "翼星求生 ICARUS",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ICARUS",
+   "developer": "RocketWerkz",
+   "released": "2021-12-04"
   },
   {
    "id": "steam-2868840",
    "title": "Slay the Spire 2",
    "steam": 2868840,
-   "steamFill": "Slay the Spire 2",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "卡牌",
+    "合作",
+    "策略",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Slay the Spire 2",
+   "developer": "Mega Crit",
+   "released": "2026-03-06"
   },
   {
    "id": "steam-552500",
    "title": "Warhammer: Vermintide 2",
    "steam": 552500,
-   "steamFill": "Warhammer: Vermintide 2",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Warhammer: Vermintide 2",
+   "developer": "Fatshark",
+   "released": "2018-03-09"
   },
   {
    "id": "steam-2246340",
    "title": "Monster Hunter Wilds",
    "steam": 2246340,
-   "steamFill": "Monster Hunter Wilds",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "多人",
+    "合作",
+    "角色扮演",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Monster Hunter Wilds",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2025-02-28"
   },
   {
    "id": "steam-1604030",
    "title": "夜族崛起",
    "steam": 1604030,
-   "steamFill": "夜族崛起",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "V Rising",
+   "developer": "Stunlock Studios",
+   "released": "2024-05-08"
   },
   {
    "id": "steam-275850",
    "title": "No Man's Sky 無人深空",
    "steam": 275850,
-   "steamFill": "No Man's Sky 無人深空",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "冒險",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "No Man's Sky",
+   "developer": "Hello Games",
+   "released": "2016-08-13"
   },
   {
    "id": "steam-1487390",
    "title": "ANVIL",
    "steam": 1487390,
-   "steamFill": "ANVIL",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "Roguelike",
+    "動作",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ANVIL",
+   "developer": "ACTION SQUARE",
+   "released": "2023-07-27"
   },
   {
    "id": "steam-4147820",
    "title": "你媽",
    "steam": 4147820,
-   "steamFill": "你媽",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "模擬",
+    "休閒",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Your Mom",
+   "developer": "Mom Game",
+   "released": "2025-12-26"
   },
   {
    "id": "steam-764920",
-   "title": "Fear the Night",
+   "title": "Fear the Night - 恐惧之夜",
    "steam": 764920,
-   "steamFill": "Fear the Night",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "冒險",
+    "動作",
+    "模擬",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Fear the Night - 恐惧之夜",
+   "developer": "Snail Games USA",
+   "released": "2019-07-18"
   },
   {
    "id": "steam-239350",
    "title": "Spelunky",
    "steam": 239350,
-   "steamFill": "Spelunky",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "平台跳躍",
+    "Roguelike",
+    "獨立",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Spelunky",
+   "developer": "Mossmouth",
+   "released": "2013-08-08"
   },
   {
    "id": "steam-3609080",
    "title": "星之救援者",
    "steam": 3609080,
-   "steamFill": "星之救援者",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "策略"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "StarSavior",
+   "developer": "Studiobside",
+   "released": "2025-12-11"
   },
   {
    "id": "steam-1974050",
    "title": "火炬之光：無限",
    "steam": 1974050,
-   "steamFill": "火炬之光：無限",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "多人",
+    "動作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Torchlight: Infinite",
+   "developer": "XD",
+   "released": "2023-05-10"
   },
   {
    "id": "steam-2436940",
    "title": "Sephiria",
    "steam": 2436940,
-   "steamFill": "Sephiria",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "合作",
+    "動作",
+    "角色扮演"
+   ],
    "platform": "PC",
-   "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "status": "全成就",
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Sephiria",
+   "developer": "TEAM HORAY",
+   "released": "2026-07-31"
   },
   {
    "id": "steam-1942280",
    "title": "Brotato",
    "steam": 1942280,
-   "steamFill": "Brotato",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "合作",
+    "多人",
+    "生存"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Brotato",
+   "developer": "Blobfish",
+   "released": "2023-06-23"
   },
   {
    "id": "steam-239140",
    "title": "Dying Light",
    "steam": 239140,
-   "steamFill": "Dying Light",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "恐怖",
+    "合作",
+    "生存",
+    "動作",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dying Light",
+   "developer": "Techland",
+   "released": "2015-01-27"
   },
   {
    "id": "steam-1928980",
    "title": "夜鶯傳說",
    "steam": 1928980,
-   "steamFill": "夜鶯傳說",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "冒險",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Nightingale",
+   "developer": "Inflexion Games",
+   "released": "2024-02-21"
   },
   {
    "id": "steam-1672970",
    "title": "Minecraft Dungeons",
    "steam": 1672970,
-   "steamFill": "Minecraft Dungeons",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "冒險",
+    "角色扮演",
+    "動作",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Minecraft Dungeons",
+   "developer": "Mojang Studios、‪Double Eleven",
+   "released": "2021-09-22"
   },
   {
    "id": "steam-440900",
    "title": "Conan Exiles Enhanced",
    "steam": 440900,
-   "steamFill": "Conan Exiles Enhanced",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "沙盒",
+    "角色扮演",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Conan Exiles Enhanced",
+   "developer": "Funcom、Inflexion Games",
+   "released": "2018-05-08"
   },
   {
    "id": "steam-593600",
    "title": "PixARK",
    "steam": 593600,
-   "steamFill": "PixARK",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "冒險",
+    "多人",
+    "沙盒",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "PixARK",
+   "developer": "Snail Games USA",
+   "released": "2019-05-31"
   },
   {
    "id": "steam-424370",
    "title": "Wolcen: Lords of Mayhem",
    "steam": 424370,
-   "steamFill": "Wolcen: Lords of Mayhem",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "動作",
+    "冒險",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Wolcen: Lords of Mayhem",
+   "developer": "WOLCEN Studio",
+   "released": "2020-02-14"
   },
   {
    "id": "steam-619820",
    "title": "鐵鎚守衛英雄傳2",
    "steam": 619820,
-   "steamFill": "鐵鎚守衛英雄傳2",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "動作",
+    "Roguelike",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Heroes of Hammerwatch II",
+   "developer": "Crackshell",
+   "released": "2025-01-15"
   },
   {
    "id": "steam-304050",
    "title": "Trove",
    "steam": 304050,
-   "steamFill": "Trove",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "多人",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Trove",
+   "developer": "gamigo US Inc.",
+   "released": "2015-07-10"
   },
   {
    "id": "steam-1621690",
    "title": "Core Keeper",
    "steam": 1621690,
-   "steamFill": "Core Keeper",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "沙盒",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Core Keeper",
+   "developer": "Pugstorm",
+   "released": "2024-08-27"
   },
   {
    "id": "steam-1169040",
    "title": "奈斯啟示錄 Necesse",
    "steam": 1169040,
-   "steamFill": "奈斯啟示錄 Necesse",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "沙盒",
+    "生存",
+    "冒險",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Necesse",
+   "developer": "Fair Games ApS",
+   "released": "2025-10-17"
   },
   {
    "id": "steam-2444750",
    "title": "夢之形",
    "steam": 2444750,
-   "steamFill": "夢之形",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "Roguelike",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Shape of Dreams",
+   "developer": "Lizard Smoothie",
+   "released": "2025-09-11"
   },
   {
    "id": "steam-1954420",
    "title": "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
    "steam": 1954420,
-   "steamFill": "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "休閒",
+    "卡牌",
+    "策略",
+    "恐怖"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "[Riichi City] × [Kaiji: Against All Rules] Collab Confirmed!",
+   "developer": "Formirai Co., Ltd.",
+   "released": "2022-09-08"
   },
   {
    "id": "steam-677120",
    "title": "Heroes of Hammerwatch",
    "steam": 677120,
-   "steamFill": "Heroes of Hammerwatch",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "合作",
+    "多人",
+    "角色扮演",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Heroes of Hammerwatch",
+   "developer": "Crackshell",
+   "released": "2018-03-02"
   },
   {
    "id": "steam-3513350",
    "title": "Wuthering Waves",
    "steam": 3513350,
-   "steamFill": "Wuthering Waves",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "劇情",
+    "角色扮演",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Wuthering Waves",
+   "developer": "KURO GAMES",
+   "released": "2025-04-29"
   },
   {
    "id": "steam-248820",
    "title": "Risk of Rain (2013)",
    "steam": 248820,
-   "steamFill": "Risk of Rain (2013)",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "獨立",
+    "平台跳躍",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Risk of Rain (2013)",
+   "developer": "Hopoo Games",
+   "released": "2013-11-09"
   },
   {
    "id": "steam-374320",
    "title": "DARK SOULS™ III",
    "steam": 374320,
-   "steamFill": "DARK SOULS™ III",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "類魂",
+    "角色扮演",
+    "劇情",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "DARK SOULS™ III",
+   "developer": "FromSoftware, Inc.",
+   "released": "2016-04-12"
   },
   {
    "id": "steam-3405340",
    "title": "Megabonk",
    "steam": 3405340,
-   "steamFill": "Megabonk",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "獨立",
+    "生存",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Megabonk",
+   "developer": "vedinad、Dani",
+   "released": "2025-09-19"
   },
   {
    "id": "steam-471550",
    "title": "Nine Parchments",
    "steam": 471550,
-   "steamFill": "Nine Parchments",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Nine Parchments",
+   "developer": "Frozenbyte",
+   "released": "2017-12-05"
   },
   {
    "id": "steam-881100",
    "title": "Noita",
    "steam": 881100,
-   "steamFill": "Noita",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "沙盒",
+    "獨立",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Noita",
+   "developer": "Nolla Games",
+   "released": "2020-10-16"
   },
   {
    "id": "steam-1337520",
    "title": "Risk of Rain Returns",
    "steam": 1337520,
-   "steamFill": "Risk of Rain Returns",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "動作",
+    "Roguelike"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Risk of Rain Returns",
+   "developer": "Hopoo Games",
+   "released": "2023-11-09"
   },
   {
    "id": "steam-363970",
    "title": "Clicker Heroes",
    "steam": 363970,
-   "steamFill": "Clicker Heroes",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "休閒",
+    "獨立",
+    "多人",
+    "策略",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Clicker Heroes",
+   "developer": "Playsaurus",
+   "released": "2015-05-14"
   },
   {
    "id": "steam-3275270",
    "title": "Shape of Dreams: Prologue",
    "steam": 3275270,
-   "steamFill": "Shape of Dreams: Prologue",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "Roguelike",
+    "合作",
+    "多人",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Shape of Dreams: Prologue",
+   "developer": "Lizard Smoothie",
+   "released": "2024-11-12"
   },
   {
    "id": "steam-548430",
    "title": "Deep Rock Galactic",
    "steam": 548430,
-   "steamFill": "Deep Rock Galactic",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "射擊",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Deep Rock Galactic",
+   "developer": "Ghost Ship Games",
+   "released": "2020-05-13"
   },
   {
    "id": "steam-236430",
    "title": "DARK SOULS™ II",
    "steam": 236430,
-   "steamFill": "DARK SOULS™ II",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "類魂",
+    "角色扮演",
+    "動作",
+    "冒險",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "DARK SOULS™ II",
+   "developer": "FromSoftware, Inc.",
+   "released": "2014-04-25"
   },
   {
    "id": "steam-239070",
    "title": "Hammerwatch",
    "steam": 239070,
-   "steamFill": "Hammerwatch",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "獨立",
+    "角色扮演",
+    "合作",
+    "動作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Hammerwatch",
+   "developer": "Crackshell",
+   "released": "2013-08-13"
   },
   {
    "id": "steam-899770",
    "title": "Last Epoch",
    "steam": 899770,
-   "steamFill": "Last Epoch",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "多人",
+    "動作",
+    "合作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Last Epoch",
+   "developer": "Eleventh Hour Games",
+   "released": "2024-02-22"
   },
   {
    "id": "steam-108600",
    "title": "Project Zomboid",
    "steam": 108600,
-   "steamFill": "Project Zomboid",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "沙盒",
+    "合作",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Project Zomboid",
+   "developer": "The Indie Stone",
+   "released": "2013-11-09"
   },
   {
    "id": "steam-1329410",
    "title": "雀魂麻將",
    "steam": 1329410,
-   "steamFill": "雀魂麻將",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "策略",
+    "多人",
+    "休閒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "雀魂麻將(MahjongSoul)",
+   "developer": "Catfood Studio",
+   "released": "2020-07-15"
   },
   {
    "id": "steam-1361210",
    "title": "戰鎚40K：黑潮",
    "steam": 1361210,
-   "steamFill": "戰鎚40K：黑潮",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "射擊",
+    "角色扮演",
+    "恐怖"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Warhammer 40,000: Darktide",
+   "developer": "Fatshark",
+   "released": "2022-12-01"
   },
   {
    "id": "steam-527230",
    "title": "For The King",
    "steam": 527230,
-   "steamFill": "For The King",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "合作",
+    "Roguelike",
+    "策略",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "For The King",
+   "developer": "IronOak Games",
+   "released": "2018-04-19"
   },
   {
    "id": "steam-1007040",
    "title": "EARTH DEFENSE FORCE 5",
    "steam": 1007040,
-   "steamFill": "EARTH DEFENSE FORCE 5",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "合作",
+    "射擊",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "EARTH DEFENSE FORCE 5",
+   "developer": "SANDLOT",
+   "released": "2019-07-11"
   },
   {
    "id": "steam-648800",
    "title": "Raft",
    "steam": 648800,
-   "steamFill": "Raft",
    "createdAt": "2026-12-22T09:10:59.757Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "冒險",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Raft",
+   "developer": "Redbeet Interactive",
+   "released": "2022-06-21"
   },
   {
    "id": "steam-1724660",
-   "title": "New World: Aeternum Open Beta",
+   "title": "New World Playtest",
    "steam": 1724660,
-   "steamFill": "New World: Aeternum Open Beta",
    "createdAt": "2026-12-22T09:10:59.757Z",
    "tags": [],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "New World Playtest",
+   "released": "2024-09-07"
   },
   {
    "id": "steam-4704690",
    "title": "MECCHA CHAMELEON",
    "steam": 4704690,
-   "steamFill": "MECCHA CHAMELEON",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "休閒",
+    "合作",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "MECCHA CHAMELEON",
+   "developer": "lemorion_1224",
+   "released": "2026-06-10"
   },
   {
    "id": "steam-437920",
    "title": "Tricky Towers",
    "steam": 437920,
-   "steamFill": "Tricky Towers",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "解謎",
+    "多人",
+    "休閒",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Tricky Towers",
+   "developer": "WeirdBeard",
+   "released": "2016-08-02"
   },
   {
    "id": "steam-94400",
    "title": "Nidhogg",
    "steam": 94400,
-   "steamFill": "Nidhogg",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Nidhogg",
+   "developer": "Messhof",
+   "released": "2014-01-14"
   },
   {
    "id": "steam-1377580",
    "title": "Soulworker (靈魂行者)",
    "steam": 1377580,
-   "steamFill": "Soulworker (靈魂行者)",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "動作",
+    "多人",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Soulworker",
+   "developer": "VALOFE",
+   "released": "2021-05-13"
   },
   {
    "id": "steam-1377380",
    "title": "Night of the Dead",
    "steam": 1377380,
-   "steamFill": "Night of the Dead",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "生存",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Night of the Dead",
+   "developer": "Jackto Studios",
+   "released": "2024-05-31"
   },
   {
    "id": "steam-1794680",
    "title": "Vampire Survivors",
    "steam": 1794680,
-   "steamFill": "Vampire Survivors",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "獨立",
+    "休閒",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Vampire Survivors",
+   "developer": "poncle",
+   "released": "2022-10-21"
   },
   {
    "id": "steam-2956680",
    "title": "落逃之地 LORT",
    "steam": 2956680,
-   "steamFill": "落逃之地 LORT",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "射擊",
+    "Roguelike"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "LORT",
+   "developer": "Big Distraction",
+   "released": "2026-01-21"
   },
   {
    "id": "steam-261180",
    "title": "Lethal League",
    "steam": 261180,
-   "steamFill": "Lethal League",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "獨立",
+    "多人",
+    "動作",
+    "運動"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Lethal League",
+   "developer": "Team Reptile",
+   "released": "2014-08-28"
   },
   {
    "id": "steam-201790",
    "title": "Orcs Must Die! 2",
    "steam": 201790,
-   "steamFill": "Orcs Must Die! 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "動作",
+    "策略",
+    "獨立",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Orcs Must Die! 2",
+   "developer": "Robot Entertainment",
+   "released": "2012-07-31"
   },
   {
    "id": "steam-843380",
    "title": "Super Animal Royale",
    "steam": 843380,
-   "steamFill": "Super Animal Royale",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Super Animal Royale",
+   "developer": "Pixile",
+   "released": "2021-08-27"
   },
   {
    "id": "steam-837880",
    "title": "停車行不行",
    "steam": 837880,
-   "steamFill": "停車行不行",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "競速"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "You Suck at Parking® - Complete Edition",
+   "developer": "Happy Volcano",
+   "released": "2022-09-14"
   },
   {
    "id": "steam-3178350",
    "title": "無雙深淵",
    "steam": 3178350,
-   "steamFill": "無雙深淵",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "Roguelike",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "WARRIORS: Abyss",
+   "developer": "KOEI TECMO GAMES CO., LTD.",
+   "released": "2025-02-13"
   },
   {
    "id": "steam-1679220",
    "title": "傳送地下城",
    "steam": 1679220,
-   "steamFill": "傳送地下城",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "多人",
+    "射擊",
+    "平台跳躍"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Portal Dungeon",
+   "developer": "Dusk Dog Studio",
+   "released": "2023-07-26"
   },
   {
    "id": "steam-2351560",
    "title": "零號計劃2：天啟派對",
    "steam": 2351560,
-   "steamFill": "零號計劃2：天啟派對",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "休閒",
+    "合作",
+    "Roguelike"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Apocalypse Party",
+   "developer": "Breaker Games",
+   "released": "2023-12-01"
   },
   {
    "id": "steam-315460",
    "title": "Dig or Die",
    "steam": 315460,
-   "steamFill": "Dig or Die",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "沙盒",
+    "獨立",
+    "策略",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dig or Die",
+   "developer": "Gaddy Games",
+   "released": "2018-07-10"
   },
   {
    "id": "steam-858820",
    "title": "Tribes of Midgard",
    "steam": 858820,
-   "steamFill": "Tribes of Midgard",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "角色扮演",
+    "生存",
+    "Roguelike"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Tribes of Midgard",
+   "developer": "Norsfell",
+   "released": "2021-07-28"
   },
   {
    "id": "steam-2904000",
    "title": "法術小隊",
    "steam": 2904000,
-   "steamFill": "法術小隊",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "Roguelike",
+    "多人",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "The Spell Brigade",
+   "developer": "Bolt Blaster Games",
+   "released": "2026-04-29"
   },
   {
    "id": "steam-4001890",
    "title": "How to Fish",
    "steam": 4001890,
-   "steamFill": "How to Fish",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "獨立",
+    "射擊",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "How to Fish",
+   "developer": "Dazed Games",
+   "released": "2026-08-20"
   },
   {
    "id": "steam-747200",
    "title": "開普勒斯",
    "steam": 747200,
-   "steamFill": "開普勒斯",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "冒險",
+    "生存",
+    "休閒",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Keplerth",
+   "developer": "TARO",
+   "released": "2022-05-24"
   },
   {
    "id": "steam-1171690",
    "title": "Wayfinder",
    "steam": 1171690,
-   "steamFill": "Wayfinder",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "合作",
+    "動作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Wayfinder",
+   "developer": "Airship Syndicate",
+   "released": "2024-10-22"
   },
   {
    "id": "steam-1307550",
    "title": "Craftopia / 始世樂土",
    "steam": 1307550,
-   "steamFill": "Craftopia / 始世樂土",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "沙盒",
+    "角色扮演",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Craftopia",
+   "developer": "Pocketpair",
+   "released": "2020-09-04"
   },
   {
    "id": "steam-899440",
    "title": "GOD EATER 3",
    "steam": 899440,
-   "steamFill": "GOD EATER 3",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "多人",
+    "合作",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "GOD EATER 3",
+   "developer": "BANDAI NAMCO Studios Inc.",
+   "released": "2019-02-08"
   },
   {
    "id": "steam-1386650",
-   "title": "Zcrew",
+   "title": "ZCREW",
    "steam": 1386650,
-   "steamFill": "Zcrew",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "冒險",
+    "Roguelike",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "ZCREW",
+   "developer": "Emotion Studio",
+   "released": "2022-09-12"
   },
   {
    "id": "steam-553850",
    "title": "HELLDIVERS™ 2",
    "steam": 553850,
-   "steamFill": "HELLDIVERS™ 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "射擊",
+    "多人",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "HELLDIVERS™ 2",
+   "developer": "Arrowhead Game Studios",
+   "released": "2024-02-08"
   },
   {
    "id": "steam-413150",
    "title": "Stardew Valley",
    "steam": 413150,
-   "steamFill": "Stardew Valley",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "角色扮演",
+    "模擬",
+    "沙盒",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Stardew Valley",
+   "developer": "ConcernedApe",
+   "released": "2016-02-27"
   },
   {
    "id": "steam-646570",
    "title": "Slay the Spire",
    "steam": 646570,
-   "steamFill": "Slay the Spire",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "卡牌",
+    "Roguelike",
+    "策略",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Slay the Spire",
+   "developer": "Mega Crit",
+   "released": "2019-01-23"
   },
   {
    "id": "steam-1868140",
    "title": "潛水員戴夫 DAVE THE DIVER",
    "steam": 1868140,
-   "steamFill": "潛水員戴夫 DAVE THE DIVER",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "休閒",
+    "冒險",
+    "角色扮演",
+    "模擬"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "DAVE THE DIVER",
+   "developer": "MINTROCKET",
+   "released": "2023-06-28"
   },
   {
    "id": "steam-327690",
    "title": "Gigantic",
    "steam": 327690,
-   "steamFill": "Gigantic",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "動作",
+    "策略",
+    "射擊",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Gigantic",
+   "developer": "Motiga Inc.",
+   "released": "2017-07-20"
   },
   {
    "id": "steam-699130",
    "title": "World War Z",
    "steam": 699130,
-   "steamFill": "World War Z",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "動作",
+    "射擊",
+    "恐怖"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "World War Z",
+   "developer": "Saber Interactive Inc",
+   "released": "2021-09-21"
   },
   {
    "id": "steam-1425000",
    "title": "無盡愛麗絲",
    "steam": 1425000,
-   "steamFill": "無盡愛麗絲",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "獨立",
+    "射擊",
+    "合作",
+    "動作",
+    "Roguelike"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Endless Alice",
+   "developer": "HowlingRain、台灣響雨互娛、響雨@OSAKA",
+   "released": "2025-01-16"
   },
   {
    "id": "steam-3527290",
    "title": "PEAK",
    "steam": 3527290,
-   "steamFill": "PEAK",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "PEAK",
+   "developer": "Team PEAK",
+   "released": "2025-06-17"
   },
   {
    "id": "steam-304930",
    "title": "Unturned",
    "steam": 304930,
-   "steamFill": "Unturned",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "沙盒",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Unturned",
+   "developer": "Smartly Dressed Games",
+   "released": "2017-07-08"
   },
   {
    "id": "steam-232090",
    "title": "Killing Floor 2",
    "steam": 232090,
-   "steamFill": "Killing Floor 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "射擊",
+    "恐怖",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Killing Floor 2",
+   "developer": "Tripwire Interactive",
+   "released": "2016-11-18"
   },
   {
    "id": "steam-620",
    "title": "Portal 2",
    "steam": 620,
-   "steamFill": "Portal 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "平台跳躍",
+    "解謎",
+    "劇情",
+    "合作",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Portal 2",
+   "developer": "Valve",
+   "released": "2011-04-19"
   },
   {
    "id": "steam-427520",
    "title": "Factorio",
    "steam": 427520,
-   "steamFill": "Factorio",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "策略",
+    "多人",
+    "生存",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Factorio",
+   "developer": "Wube Software LTD.",
+   "released": "2020-08-14"
   },
   {
    "id": "steam-730",
    "title": "Counter-Strike 2",
    "steam": 730,
-   "steamFill": "Counter-Strike 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "射擊",
+    "多人",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
-   "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "status": "全成就",
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Counter-Strike 2",
+   "developer": "Valve",
+   "released": "2012-08-22"
   },
   {
    "id": "steam-4227400",
    "title": "聖火守望者：共築防線",
    "steam": 4227400,
-   "steamFill": "聖火守望者：共築防線",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "合作",
+    "獨立",
+    "生存",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Sineus Arena Survivors",
+   "developer": "Sineus Games",
+   "released": "2026-06-23"
   },
   {
    "id": "steam-257750",
    "title": "Bloody Trapland",
    "steam": 257750,
-   "steamFill": "Bloody Trapland",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "多人",
+    "平台跳躍",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Bloody Trapland",
+   "developer": "2Play",
+   "released": "2013-11-18"
   },
   {
    "id": "steam-422110",
    "title": "Wand Wars",
    "steam": 422110,
-   "steamFill": "Wand Wars",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "運動",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Wand Wars",
+   "developer": "Moonradish Inc.",
+   "released": "2016-04-13"
   },
   {
    "id": "steam-1167450",
    "title": "DAEMON X MACHINA",
    "steam": 1167450,
-   "steamFill": "DAEMON X MACHINA",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "多人",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "DAEMON X MACHINA",
+   "developer": "Marvelous Inc.",
+   "released": "2020-02-14"
   },
   {
    "id": "steam-563560",
    "title": "Alien Swarm: Reactive Drop",
    "steam": 563560,
-   "steamFill": "Alien Swarm: Reactive Drop",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "射擊"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Alien Swarm: Reactive Drop",
+   "developer": "Reactive Drop Team",
+   "released": "2017-04-21"
   },
   {
    "id": "steam-410110",
    "title": "12 is Better Than 6",
    "steam": 410110,
-   "steamFill": "12 is Better Than 6",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "射擊",
+    "獨立",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "12 is Better Than 6",
+   "developer": "Ink Stains Games",
+   "released": "2015-11-21"
   },
   {
    "id": "steam-1422450",
    "title": "Deadlock",
    "steam": 1422450,
-   "steamFill": "Deadlock",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "射擊",
+    "多人",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Deadlock",
+   "developer": "Valve"
   },
   {
    "id": "steam-671510",
-   "title": "Desolate",
+   "title": "DESOLATE",
    "steam": 671510,
-   "steamFill": "Desolate",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "恐怖",
+    "冒險",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "DESOLATE",
+   "developer": "Nearga",
+   "released": "2019-01-18"
   },
   {
    "id": "steam-840800",
    "title": "Outlaws of the Old West",
    "steam": 840800,
-   "steamFill": "Outlaws of the Old West",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "獨立",
+    "冒險",
+    "策略"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Outlaws of the Old West",
+   "developer": "Virtual Basement LLC",
+   "released": "2019-03-13"
   },
   {
    "id": "steam-2066020",
    "title": "Soulstone Survivors",
    "steam": 2066020,
-   "steamFill": "Soulstone Survivors",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "角色扮演",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Soulstone Survivors",
+   "developer": "Game Smithing Limited",
+   "released": "2025-06-18"
   },
   {
    "id": "steam-1035510",
    "title": "Ultimate Zombie Defense",
    "steam": 1035510,
-   "steamFill": "Ultimate Zombie Defense",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "休閒",
+    "合作",
+    "生存",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Ultimate Zombie Defense",
+   "developer": "Terror Dog Studio",
+   "released": "2020-12-08"
   },
   {
    "id": "steam-1584640",
    "title": "NARAKA: BLADEPOINT Playtest",
    "steam": 1584640,
-   "steamFill": "NARAKA: BLADEPOINT Playtest",
    "createdAt": "2026-12-22T09:10:59.758Z",
    "tags": [],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "NARAKA: BLADEPOINT Playtest",
+   "released": "2021-04-16"
   },
   {
    "id": "steam-1172620",
-   "title": "Sea of Thieves",
+   "title": "Sea of Thieves: 2026 Edition",
    "steam": 1172620,
-   "steamFill": "Sea of Thieves",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "冒險",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Sea of Thieves: 2026 Edition",
+   "developer": "Rare Ltd",
+   "released": "2020-06-03"
   },
   {
    "id": "steam-3249650",
    "title": "Little Fighter 2 Remastered",
    "steam": 3249650,
-   "steamFill": "Little Fighter 2 Remastered",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Little Fighter 2 Remastered",
+   "developer": "Little Fighter Co Pty Ltd、Marti Wong",
+   "released": "2025-07-18"
   },
   {
    "id": "steam-1582170",
    "title": "《躲避球特攻隊》試玩版",
    "steam": 1582170,
-   "steamFill": "《躲避球特攻隊》試玩版",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "運動",
+    "冒險",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Knockout City™ Trial",
+   "developer": "Velan Studios",
+   "released": "2021-05-21"
   },
   {
    "id": "steam-3041230",
    "title": "Windrose",
    "steam": 3041230,
-   "steamFill": "Windrose",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "生存"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Windrose",
+   "developer": "Kraken Express",
+   "released": "2026-04-14"
   },
   {
    "id": "steam-250900",
    "title": "The Binding of Isaac: Rebirth",
    "steam": 250900,
-   "steamFill": "The Binding of Isaac: Rebirth",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "獨立",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "The Binding of Isaac: Rebirth",
+   "developer": "Nicalis, Inc.、Edmund McMillen",
+   "released": "2014-11-05"
   },
   {
    "id": "steam-570",
    "title": "Dota 2",
    "steam": 570,
-   "steamFill": "Dota 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "策略",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dota 2",
+   "developer": "Valve",
+   "released": "2013-07-10"
   },
   {
    "id": "steam-434650",
-   "title": "Lost Castle",
+   "title": "Lost Castle / 失落城堡",
    "steam": 434650,
-   "steamFill": "Lost Castle",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Lost Castle / 失落城堡",
+   "developer": "Hunter Studio",
+   "released": "2016-09-01"
   },
   {
    "id": "steam-224260",
    "title": "No More Room in Hell",
    "steam": 224260,
-   "steamFill": "No More Room in Hell",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "生存",
+    "恐怖",
+    "合作",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "No More Room in Hell",
+   "developer": "No More Room in Hell Team",
+   "released": "2013-10-31"
   },
   {
    "id": "steam-280790",
    "title": "Creativerse",
    "steam": 280790,
-   "steamFill": "Creativerse",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "生存",
+    "冒險",
+    "多人",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Creativerse",
+   "developer": "Playful Corp.",
+   "released": "2017-05-09"
   },
   {
    "id": "steam-2767030",
    "title": "漫威爭鋒",
    "steam": 2767030,
-   "steamFill": "漫威爭鋒",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "射擊",
+    "動作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Marvel Rivals",
+   "developer": "NetEase Games",
+   "released": "2024-12-06"
   },
   {
    "id": "steam-3478870",
    "title": "GeoGuessr Steam Edition",
    "steam": 3478870,
-   "steamFill": "GeoGuessr Steam Edition",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "策略",
+    "多人",
+    "動作",
+    "合作",
+    "解謎"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "GeoGuessr Steam Edition",
+   "developer": "GeoGuessr",
+   "released": "2025-05-08"
   },
   {
    "id": "steam-402710",
    "title": "Osiris: New Dawn",
    "steam": 402710,
-   "steamFill": "Osiris: New Dawn",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "恐怖",
+    "生存",
+    "多人",
+    "冒險",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Osiris: New Dawn",
+   "developer": "Fenix Fire Entertainment",
+   "released": "2023-01-19"
   },
   {
    "id": "steam-236110",
    "title": "Dungeon Defenders II",
    "steam": 236110,
-   "steamFill": "Dungeon Defenders II",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "合作",
+    "生存",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Dungeon Defenders II",
+   "developer": "Chromatic Games",
+   "released": "2017-06-20"
   },
   {
    "id": "steam-431240",
    "title": "Golf With Your Friends",
    "steam": 431240,
-   "steamFill": "Golf With Your Friends",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "休閒",
+    "運動",
+    "獨立",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Golf With Your Friends",
+   "developer": "Blacklight Interactive、Team17",
+   "released": "2020-05-20"
   },
   {
    "id": "steam-35700",
-   "title": "Trine",
+   "title": "Trine Enchanted Edition",
    "steam": 35700,
-   "steamFill": "Trine",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "冒險",
+    "平台跳躍",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Trine Enchanted Edition",
+   "developer": "Frozenbyte",
+   "released": "2009-07-03"
   },
   {
    "id": "steam-1657090",
-   "title": "MiniRoyale",
+   "title": "Mini Royale",
    "steam": 1657090,
-   "steamFill": "MiniRoyale",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "射擊",
+    "動作",
+    "冒險",
+    "生存"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Mini Royale",
+   "developer": "IndigoBlue",
+   "released": "2025-03-28"
   },
   {
    "id": "steam-437900",
    "title": "Party Jousting",
    "steam": 437900,
-   "steamFill": "Party Jousting",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "運動",
+    "休閒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Party Jousting",
+   "developer": "vikingfabian",
+   "released": "2016-03-02"
   },
   {
    "id": "steam-247080",
    "title": "Crypt of the NecroDancer",
    "steam": 247080,
-   "steamFill": "Crypt of the NecroDancer",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "音樂",
+    "Roguelike",
+    "獨立",
+    "合作",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Crypt of the NecroDancer",
+   "developer": "Brace Yourself Games",
+   "released": "2015-04-24"
   },
   {
    "id": "steam-321800",
    "title": "Icewind Dale: Enhanced Edition",
    "steam": 321800,
-   "steamFill": "Icewind Dale: Enhanced Edition",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "冒險",
+    "合作",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Icewind Dale: Enhanced Edition",
+   "developer": "Beamdog",
+   "released": "2014-10-30"
   },
   {
    "id": "steam-1056640",
    "title": "Phantasy Star Online 2 New Genesis",
    "steam": 1056640,
-   "steamFill": "Phantasy Star Online 2 New Genesis",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "角色扮演",
+    "動作",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Phantasy Star Online 2 New Genesis",
+   "developer": "SEGA",
+   "released": "2020-08-05"
   },
   {
    "id": "steam-247240",
    "title": "Volgarr the Viking",
    "steam": 247240,
-   "steamFill": "Volgarr the Viking",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "平台跳躍",
+    "動作",
+    "獨立",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Volgarr the Viking",
+   "developer": "Crazy Viking Studios",
+   "released": "2013-09-14"
   },
   {
    "id": "steam-4000",
    "title": "Garry's Mod",
    "steam": 4000,
-   "steamFill": "Garry's Mod",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "沙盒",
+    "多人",
+    "休閒",
+    "射擊",
+    "模擬"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Garry's Mod",
+   "developer": "Facepunch Studios",
+   "released": "2006-11-30"
   },
   {
    "id": "steam-3065170",
    "title": "Monster Hunter Wilds: Ascendance Beta test",
    "steam": 3065170,
-   "steamFill": "Monster Hunter Wilds: Ascendance Beta test",
    "createdAt": "2026-12-22T09:10:59.758Z",
    "tags": [],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Monster Hunter Wilds: Ascendance Beta test",
+   "released": "2026-12-11"
   },
   {
    "id": "steam-910490",
    "title": "Killsquad",
    "steam": 910490,
-   "steamFill": "Killsquad",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "合作",
+    "角色扮演",
+    "獨立",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Killsquad",
+   "developer": "Novarama",
+   "released": "2021-10-21"
   },
   {
    "id": "steam-282780",
-   "title": "Stick 'Em Up 2",
+   "title": "Stick 'Em Up 2: Paper Adventures",
    "steam": 282780,
-   "steamFill": "Stick 'Em Up 2",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "動作",
+    "冒險",
+    "獨立",
+    "平台跳躍",
+    "合作"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Stick 'Em Up 2: Paper Adventures",
+   "developer": "Never Don't Play",
+   "released": "2015-07-28"
   },
   {
    "id": "steam-322330",
    "title": "饑荒聯機版",
    "steam": 322330,
-   "steamFill": "饑荒聯機版",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "生存",
+    "多人",
+    "合作",
+    "冒險",
+    "沙盒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Don't Starve Together",
+   "developer": "Klei Entertainment",
+   "released": "2016-04-22"
   },
   {
    "id": "steam-943370",
    "title": "Bravery and Greed",
    "steam": 943370,
-   "steamFill": "Bravery and Greed",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "多人",
+    "Roguelike",
+    "動作",
+    "角色扮演"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Bravery and Greed",
+   "developer": "Rekka Games",
+   "released": "2022-11-16"
   },
   {
    "id": "steam-2796010",
    "title": "小動物餐吧",
    "steam": 2796010,
-   "steamFill": "小動物餐吧",
    "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "動作",
+    "獨立",
+    "多人"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "Party Club",
+   "developer": "Lucid11 Interactive",
+   "released": "2025-03-17"
   },
   {
    "id": "steam-2126550",
-   "title": "The Outlast Trials Closed Beta",
+   "title": "The Outlast Trials Playtest",
    "steam": 2126550,
-   "steamFill": "The Outlast Trials Closed Beta",
    "createdAt": "2026-12-22T09:10:59.758Z",
    "tags": [],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:10:59.758Z"
+   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "nameEn": "The Outlast Trials Playtest",
+   "released": "2022-10-28"
   }
  ],
  "deleted": {}
