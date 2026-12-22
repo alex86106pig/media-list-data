@@ -22,7 +22,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/3840dc9a0398f9e8224be14d7c320bb53e22d169/library_capsule.jpg?t=1796860592",
    "min": 229,
-   "noAch": true
+   "noAch": true,
+   "first": "2014-10-10",
+   "last": "2014-10-15"
   },
   "620": {
    "name": "Portal 2",
@@ -48,7 +50,9 @@
    "ach": [
     8,
     51
-   ]
+   ],
+   "first": "2023-06-08",
+   "last": "2023-11-18"
   },
   "730": {
    "name": "Counter-Strike 2",
@@ -74,7 +78,9 @@
    "ach": [
     1,
     1
-   ]
+   ],
+   "first": "2020-01-11",
+   "last": "2023-10-14"
   },
   "4000": {
    "name": "Garry's Mod",
@@ -100,7 +106,9 @@
    "ach": [
     3,
     29
-   ]
+   ],
+   "first": "2014-10-18",
+   "last": "2017-02-16"
   },
   "35700": {
    "name": "Trine Enchanted Edition",
@@ -126,7 +134,9 @@
    "ach": [
     3,
     33
-   ]
+   ],
+   "first": "2016-03-22",
+   "last": "2016-11-28"
   },
   "94400": {
    "name": "Nidhogg",
@@ -152,7 +162,9 @@
    "ach": [
     6,
     12
-   ]
+   ],
+   "first": "2016-12-25",
+   "last": "2018-09-23"
   },
   "105600": {
    "name": "Terraria",
@@ -178,7 +190,9 @@
    "ach": [
     82,
     137
-   ]
+   ],
+   "first": "2014-08-05",
+   "last": "2020-08-08"
   },
   "108600": {
    "name": "Project Zomboid",
@@ -201,7 +215,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/library_600x900.jpg?t=1794338497",
    "min": 1378,
-   "noAch": true
+   "noAch": true,
+   "first": "2022-04-02",
+   "last": "2023-03-09"
   },
   "201790": {
    "name": "Orcs Must Die! 2",
@@ -227,7 +243,9 @@
    "ach": [
     15,
     27
-   ]
+   ],
+   "first": "2017-04-06",
+   "last": "2017-09-26"
   },
   "211820": {
    "name": "Starbound",
@@ -253,7 +271,9 @@
    "ach": [
     30,
     51
-   ]
+   ],
+   "first": "2014-01-31",
+   "last": "2019-06-26"
   },
   "219990": {
    "name": "Grim Dawn",
@@ -279,7 +299,9 @@
    "ach": [
     63,
     234
-   ]
+   ],
+   "first": "2021-04-25",
+   "last": "2021-05-21"
   },
   "224260": {
    "name": "No More Room in Hell",
@@ -305,7 +327,9 @@
    "ach": [
     0,
     115
-   ]
+   ],
+   "first": "2013-12-07",
+   "last": "2013-12-14"
   },
   "230410": {
    "name": "Warframe",
@@ -331,7 +355,9 @@
    "ach": [
     153,
     193
-   ]
+   ],
+   "first": "2016-10-01",
+   "last": "2024-11-03"
   },
   "232090": {
    "name": "Killing Floor 2",
@@ -357,7 +383,9 @@
    "ach": [
     25,
     307
-   ]
+   ],
+   "first": "2020-10-25",
+   "last": "2020-10-30"
   },
   "236110": {
    "name": "Dungeon Defenders II",
@@ -383,7 +411,9 @@
    "ach": [
     2,
     18
-   ]
+   ],
+   "first": "2017-10-28",
+   "last": "2017-10-28"
   },
   "236430": {
    "name": "DARK SOULS™ II",
@@ -409,7 +439,9 @@
    "ach": [
     6,
     38
-   ]
+   ],
+   "first": "2016-12-17",
+   "last": "2017-06-23"
   },
   "239070": {
    "name": "Hammerwatch",
@@ -435,7 +467,9 @@
    "ach": [
     12,
     38
-   ]
+   ],
+   "first": "2016-10-23",
+   "last": "2018-10-10"
   },
   "239140": {
    "name": "Dying Light",
@@ -461,7 +495,9 @@
    "ach": [
     37,
     78
-   ]
+   ],
+   "first": "2020-06-09",
+   "last": "2021-12-05"
   },
   "239350": {
    "name": "Spelunky",
@@ -487,7 +523,9 @@
    "ach": [
     11,
     20
-   ]
+   ],
+   "first": "2017-11-30",
+   "last": "2020-06-19"
   },
   "247080": {
    "name": "Crypt of the NecroDancer",
@@ -513,7 +551,9 @@
    "ach": [
     0,
     61
-   ]
+   ],
+   "first": "2016-11-20",
+   "last": "2017-09-26"
   },
   "247240": {
    "name": "Volgarr the Viking",
@@ -539,7 +579,9 @@
    "ach": [
     5,
     20
-   ]
+   ],
+   "first": "2016-06-26",
+   "last": "2018-04-04"
   },
   "248820": {
    "name": "Risk of Rain (2013)",
@@ -565,7 +607,9 @@
    "ach": [
     12,
     15
-   ]
+   ],
+   "first": "2017-02-11",
+   "last": "2017-09-26"
   },
   "250900": {
    "name": "The Binding of Isaac: Rebirth",
@@ -591,7 +635,9 @@
    "ach": [
     15,
     641
-   ]
+   ],
+   "first": "2017-06-19",
+   "last": "2026-09-19"
   },
   "251570": {
    "name": "7 Days to Die",
@@ -617,7 +663,9 @@
    "ach": [
     43,
     43
-   ]
+   ],
+   "first": "2017-02-26",
+   "last": "2025-09-07"
   },
   "257750": {
    "name": "Bloody Trapland",
@@ -643,7 +691,9 @@
    "ach": [
     8,
     29
-   ]
+   ],
+   "first": "2015-09-29",
+   "last": "2018-09-23"
   },
   "261180": {
    "name": "Lethal League",
@@ -669,7 +719,9 @@
    "ach": [
     8,
     23
-   ]
+   ],
+   "first": "2014-11-13",
+   "last": "2025-04-03"
   },
   "269210": {
    "name": "Hero Siege",
@@ -695,7 +747,9 @@
    "ach": [
     38,
     135
-   ]
+   ],
+   "first": "2022-05-27",
+   "last": "2022-07-16"
   },
   "271590": {
    "name": "Grand Theft Auto V 傳承版",
@@ -721,7 +775,9 @@
    "ach": [
     19,
     77
-   ]
+   ],
+   "first": "2019-08-05",
+   "last": "2026-11-28"
   },
   "275850": {
    "name": "No Man's Sky 無人深空",
@@ -747,7 +803,9 @@
    "ach": [
     17,
     27
-   ]
+   ],
+   "first": "2023-02-28",
+   "last": "2023-03-27"
   },
   "280790": {
    "name": "Creativerse",
@@ -770,7 +828,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280790/library_600x900.jpg?t=1730145664",
    "min": 217,
-   "noAch": true
+   "noAch": true,
+   "first": "2016-05-26",
+   "last": "2016-06-05"
   },
   "282780": {
    "name": "Stick 'Em Up 2: Paper Adventures",
@@ -796,7 +856,9 @@
    "ach": [
     1,
     12
-   ]
+   ],
+   "first": "2016-06-26",
+   "last": "2017-06-16"
   },
   "304050": {
    "name": "Trove",
@@ -822,7 +884,9 @@
    "ach": [
     0,
     19
-   ]
+   ],
+   "first": "2015-08-08",
+   "last": "2016-09-19"
   },
   "304930": {
    "name": "Unturned",
@@ -848,7 +912,9 @@
    "ach": [
     4,
     95
-   ]
+   ],
+   "first": "2014-07-15",
+   "last": "2021-04-10"
   },
   "315460": {
    "name": "Dig or Die",
@@ -874,7 +940,9 @@
    "ach": [
     0,
     18
-   ]
+   ],
+   "first": "2020-10-19",
+   "last": "2020-11-01"
   },
   "321800": {
    "name": "Icewind Dale: Enhanced Edition",
@@ -900,7 +968,9 @@
    "ach": [
     0,
     50
-   ]
+   ],
+   "first": "2022-11-27",
+   "last": "2022-11-28"
   },
   "322330": {
    "name": "饑荒聯機版",
@@ -923,7 +993,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8ffd99537044cdc90b7d73b9266633360eea005a/library_capsule.jpg?t=1797535746",
    "min": 128,
-   "noAch": true
+   "noAch": true,
+   "first": "2018-06-28",
+   "last": "2018-06-28"
   },
   "327690": {
    "name": "Gigantic",
@@ -946,7 +1018,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/327690/portrait.png?t=1533049845",
    "min": 569,
-   "noAch": true
+   "noAch": true,
+   "first": "2017-09-16",
+   "last": "2017-09-21"
   },
   "346110": {
    "name": "ARK: Survival Evolved",
@@ -972,7 +1046,9 @@
    "ach": [
     7,
     32
-   ]
+   ],
+   "first": "2017-06-03",
+   "last": "2024-07-30"
   },
   "363970": {
    "name": "Clicker Heroes",
@@ -998,7 +1074,9 @@
    "ach": [
     21,
     111
-   ]
+   ],
+   "first": "2015-09-13",
+   "last": "2016-06-05"
   },
   "374320": {
    "name": "DARK SOULS™ III",
@@ -1024,7 +1102,9 @@
    "ach": [
     10,
     43
-   ]
+   ],
+   "first": "2016-12-17",
+   "last": "2020-11-22"
   },
   "397540": {
    "name": "邊緣禁地3",
@@ -1050,7 +1130,9 @@
    "ach": [
     43,
     81
-   ]
+   ],
+   "first": "2023-11-26",
+   "last": "2023-12-21"
   },
   "402710": {
    "name": "Osiris: New Dawn",
@@ -1073,7 +1155,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/402710/library_600x900.jpg?t=1745496432",
    "min": 196,
-   "noAch": true
+   "noAch": true,
+   "first": "2020-12-27",
+   "last": "2020-12-27"
   },
   "410110": {
    "name": "12 is Better Than 6",
@@ -1099,7 +1183,9 @@
    "ach": [
     33,
     46
-   ]
+   ],
+   "first": "2017-03-19",
+   "last": "2017-06-16"
   },
   "413150": {
    "name": "Stardew Valley",
@@ -1125,7 +1211,9 @@
    "ach": [
     6,
     49
-   ]
+   ],
+   "first": "2020-07-07",
+   "last": "2020-07-10"
   },
   "418530": {
    "name": "Spelunky 2",
@@ -1151,7 +1239,9 @@
    "ach": [
     18,
     32
-   ]
+   ],
+   "first": "2021-10-09",
+   "last": "2026-04-11"
   },
   "422110": {
    "name": "Wand Wars",
@@ -1177,7 +1267,9 @@
    "ach": [
     12,
     28
-   ]
+   ],
+   "first": "2017-06-19",
+   "last": "2018-09-23"
   },
   "424370": {
    "name": "Wolcen: Lords of Mayhem",
@@ -1203,7 +1295,9 @@
    "ach": [
     26,
     64
-   ]
+   ],
+   "first": "2020-11-22",
+   "last": "2020-12-13"
   },
   "427520": {
    "name": "Factorio",
@@ -1229,7 +1323,9 @@
    "ach": [
     6,
     88
-   ]
+   ],
+   "first": "2026-05-07",
+   "last": "2026-05-13"
   },
   "431240": {
    "name": "Golf With Your Friends",
@@ -1255,7 +1351,9 @@
    "ach": [
     8,
     83
-   ]
+   ],
+   "first": "2026-01-15",
+   "last": "2026-01-26"
   },
   "431730": {
    "name": "Aseprite",
@@ -1278,7 +1376,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg?t=1749680273",
    "min": 7004,
-   "noAch": true
+   "noAch": true,
+   "first": "2018-12-24",
+   "last": "2020-05-12"
   },
   "431960": {
    "name": "Wallpaper Engine：桌布引擎",
@@ -1304,7 +1404,9 @@
    "ach": [
     5,
     17
-   ]
+   ],
+   "first": "2018-12-17",
+   "last": "2025-06-01"
   },
   "434650": {
    "name": "Lost Castle / 失落城堡",
@@ -1330,7 +1432,9 @@
    "ach": [
     30,
     98
-   ]
+   ],
+   "first": "2020-11-07",
+   "last": "2020-11-08"
   },
   "437900": {
    "name": "Party Jousting",
@@ -1356,7 +1460,9 @@
    "ach": [
     0,
     18
-   ]
+   ],
+   "first": "2016-03-17",
+   "last": "2017-03-23"
   },
   "437920": {
    "name": "Tricky Towers",
@@ -1382,7 +1488,9 @@
    "ach": [
     7,
     29
-   ]
+   ],
+   "first": "2017-03-01",
+   "last": "2023-01-02"
   },
   "440900": {
    "name": "Conan Exiles Enhanced",
@@ -1408,7 +1516,9 @@
    "ach": [
     16,
     36
-   ]
+   ],
+   "first": "2019-05-13",
+   "last": "2025-03-01"
   },
   "471550": {
    "name": "Nine Parchments",
@@ -1434,7 +1544,9 @@
    "ach": [
     36,
     54
-   ]
+   ],
+   "first": "2018-08-29",
+   "last": "2019-01-31"
   },
   "527230": {
    "name": "For The King",
@@ -1460,7 +1572,9 @@
    "ach": [
     33,
     78
-   ]
+   ],
+   "first": "2025-09-28",
+   "last": "2025-10-08"
   },
   "529180": {
    "name": "Dark and Light",
@@ -1486,7 +1600,9 @@
    "ach": [
     0,
     29
-   ]
+   ],
+   "first": "2020-01-26",
+   "last": "2020-02-14"
   },
   "548430": {
    "name": "Deep Rock Galactic",
@@ -1512,7 +1628,9 @@
    "ach": [
     14,
     69
-   ]
+   ],
+   "first": "2020-09-23",
+   "last": "2020-10-02"
   },
   "552500": {
    "name": "Warhammer: Vermintide 2",
@@ -1538,7 +1656,9 @@
    "ach": [
     18,
     26
-   ]
+   ],
+   "first": "2020-08-29",
+   "last": "2025-10-22"
   },
   "553850": {
    "name": "HELLDIVERS™ 2",
@@ -1564,7 +1684,9 @@
    "ach": [
     14,
     38
-   ]
+   ],
+   "first": "2024-02-18",
+   "last": "2024-03-01"
   },
   "563560": {
    "name": "Alien Swarm: Reactive Drop",
@@ -1590,7 +1712,9 @@
    "ach": [
     22,
     198
-   ]
+   ],
+   "first": "2018-08-02",
+   "last": "2021-09-18"
   },
   "578080": {
    "name": "PUBG: BATTLEGROUNDS",
@@ -1616,7 +1740,9 @@
    "ach": [
     17,
     37
-   ]
+   ],
+   "first": "2018-01-03",
+   "last": "2025-05-28"
   },
   "582010": {
    "name": "Monster Hunter: World",
@@ -1642,7 +1768,9 @@
    "ach": [
     73,
     100
-   ]
+   ],
+   "first": "2020-02-15",
+   "last": "2021-05-07"
   },
   "593600": {
    "name": "PixARK",
@@ -1668,7 +1796,9 @@
    "ach": [
     4,
     51
-   ]
+   ],
+   "first": "2018-04-04",
+   "last": "2018-04-19"
   },
   "619820": {
    "name": "鐵鎚守衛英雄傳2",
@@ -1694,7 +1824,9 @@
    "ach": [
     11,
     45
-   ]
+   ],
+   "first": "2025-01-26",
+   "last": "2026-04-27"
   },
   "632360": {
    "name": "Risk of Rain 2",
@@ -1720,7 +1852,9 @@
    "ach": [
     135,
     205
-   ]
+   ],
+   "first": "2019-12-21",
+   "last": "2026-10-24"
   },
   "646570": {
    "name": "Slay the Spire",
@@ -1746,7 +1880,9 @@
    "ach": [
     13,
     46
-   ]
+   ],
+   "first": "2025-01-19",
+   "last": "2025-02-24"
   },
   "648800": {
    "name": "Raft",
@@ -1772,7 +1908,9 @@
    "ach": [
     28,
     104
-   ]
+   ],
+   "first": "2020-07-06",
+   "last": "2021-11-21"
   },
   "671510": {
    "name": "DESOLATE",
@@ -1798,7 +1936,9 @@
    "ach": [
     17,
     72
-   ]
+   ],
+   "first": "2020-11-08",
+   "last": "2020-11-08"
   },
   "677120": {
    "name": "Heroes of Hammerwatch",
@@ -1824,7 +1964,9 @@
    "ach": [
     21,
     114
-   ]
+   ],
+   "first": "2019-06-27",
+   "last": "2020-11-16"
   },
   "699130": {
    "name": "World War Z",
@@ -1850,7 +1992,9 @@
    "ach": [
     8,
     35
-   ]
+   ],
+   "first": "2022-12-04",
+   "last": "2022-12-15"
   },
   "747200": {
    "name": "開普勒斯",
@@ -1876,7 +2020,9 @@
    "ach": [
     17,
     59
-   ]
+   ],
+   "first": "2026-05-17",
+   "last": "2026-05-31"
   },
   "761890": {
    "name": "阿爾比恩Online",
@@ -1902,7 +2048,9 @@
    "ach": [
     62,
     154
-   ]
+   ],
+   "first": "2023-06-29",
+   "last": "2023-08-26"
   },
   "764920": {
    "name": "Fear the Night - 恐惧之夜",
@@ -1925,7 +2073,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/764920/library_600x900.jpg?t=1666906233",
    "min": 3432,
-   "noAch": true
+   "noAch": true,
+   "first": "2022-02-12",
+   "last": "2022-03-20"
   },
   "837880": {
    "name": "停車行不行",
@@ -1951,7 +2101,9 @@
    "ach": [
     17,
     25
-   ]
+   ],
+   "first": "2024-06-10",
+   "last": "2024-06-14"
   },
   "840800": {
    "name": "Outlaws of the Old West",
@@ -1974,7 +2126,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/840800/library_600x900.jpg?t=1768516990",
    "min": 298,
-   "noAch": true
+   "noAch": true,
+   "first": "2020-12-27",
+   "last": "2020-12-28"
   },
   "843380": {
    "name": "Super Animal Royale",
@@ -2000,7 +2154,9 @@
    "ach": [
     0,
     13
-   ]
+   ],
+   "first": "2020-12-26",
+   "last": "2021-04-16"
   },
   "858820": {
    "name": "Tribes of Midgard",
@@ -2026,7 +2182,9 @@
    "ach": [
     17,
     26
-   ]
+   ],
+   "first": "2021-12-05",
+   "last": "2022-02-18"
   },
   "881100": {
    "name": "Noita",
@@ -2052,7 +2210,9 @@
    "ach": [
     1,
     14
-   ]
+   ],
+   "first": "2025-10-08",
+   "last": "2025-10-16"
   },
   "892970": {
    "name": "Valheim",
@@ -2078,7 +2238,9 @@
    "ach": [
     0,
     53
-   ]
+   ],
+   "first": "2021-02-26",
+   "last": "2026-05-17"
   },
   "899440": {
    "name": "GOD EATER 3",
@@ -2104,7 +2266,9 @@
    "ach": [
     15,
     32
-   ]
+   ],
+   "first": "2023-01-06",
+   "last": "2023-01-15"
   },
   "899770": {
    "name": "Last Epoch",
@@ -2127,7 +2291,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/0c54016cffa331e93ce9af6ac2364d6ee45f881e/library_capsule.jpg?t=1792426633",
    "min": 1405,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-03-29",
+   "last": "2026-04-11"
   },
   "910490": {
    "name": "Killsquad",
@@ -2153,7 +2319,9 @@
    "ach": [
     6,
     156
-   ]
+   ],
+   "first": "2022-02-18",
+   "last": "2022-05-09"
   },
   "943370": {
    "name": "Bravery and Greed",
@@ -2179,7 +2347,9 @@
    "ach": [
     6,
     50
-   ]
+   ],
+   "first": "2023-05-19",
+   "last": "2023-05-20"
   },
   "1007040": {
    "name": "EARTH DEFENSE FORCE 5",
@@ -2205,7 +2375,9 @@
    "ach": [
     3,
     39
-   ]
+   ],
+   "first": "2023-10-15",
+   "last": "2024-05-19"
   },
   "1035510": {
    "name": "Ultimate Zombie Defense",
@@ -2231,7 +2403,9 @@
    "ach": [
     10,
     12
-   ]
+   ],
+   "first": "2021-12-27",
+   "last": "2021-12-31"
   },
   "1056640": {
    "name": "Phantasy Star Online 2 New Genesis",
@@ -2257,7 +2431,9 @@
    "ach": [
     1,
     45
-   ]
+   ],
+   "first": "2021-09-25",
+   "last": "2021-09-25"
   },
   "1149460": {
    "name": "翼星求生 ICARUS",
@@ -2283,7 +2459,9 @@
    "ach": [
     23,
     171
-   ]
+   ],
+   "first": "2025-12-21",
+   "last": "2026-01-11"
   },
   "1167450": {
    "name": "DAEMON X MACHINA",
@@ -2309,7 +2487,9 @@
    "ach": [
     5,
     61
-   ]
+   ],
+   "first": "2025-05-07",
+   "last": "2025-05-11"
   },
   "1169040": {
    "name": "奈斯啟示錄 Necesse",
@@ -2335,7 +2515,9 @@
    "ach": [
     28,
     51
-   ]
+   ],
+   "first": "2021-12-26",
+   "last": "2025-11-04"
   },
   "1171690": {
    "name": "Wayfinder",
@@ -2361,7 +2543,9 @@
    "ach": [
     18,
     49
-   ]
+   ],
+   "first": "2026-08-23",
+   "last": "2026-08-24"
   },
   "1172470": {
    "name": "《Apex 英雄》",
@@ -2387,7 +2571,9 @@
    "ach": [
     12,
     12
-   ]
+   ],
+   "first": "2021-05-12",
+   "last": "2026-03-19"
   },
   "1172620": {
    "name": "Sea of Thieves: 2026 Edition",
@@ -2413,7 +2599,9 @@
    "ach": [
     14,
     293
-   ]
+   ],
+   "first": "2021-12-31",
+   "last": "2022-01-08"
   },
   "1217060": {
    "name": "槍火重生",
@@ -2439,7 +2627,9 @@
    "ach": [
     102,
     141
-   ]
+   ],
+   "first": "2020-08-10",
+   "last": "2026-09-27"
   },
   "1245620": {
    "name": "艾爾登法環",
@@ -2465,7 +2655,9 @@
    "ach": [
     23,
     42
-   ]
+   ],
+   "first": "2022-02-27",
+   "last": "2024-04-27"
   },
   "1254120": {
    "name": "Bless Unleashed",
@@ -2491,7 +2683,9 @@
    "ach": [
     30,
     43
-   ]
+   ],
+   "first": "2021-08-07",
+   "last": "2021-11-15"
   },
   "1307550": {
    "name": "Craftopia / 始世樂土",
@@ -2517,7 +2711,9 @@
    "ach": [
     0,
     50
-   ]
+   ],
+   "first": "2020-09-19",
+   "last": "2020-10-01"
   },
   "1329410": {
    "name": "雀魂麻將",
@@ -2543,7 +2739,9 @@
    "ach": [
     0,
     28
-   ]
+   ],
+   "first": "2023-05-14",
+   "last": "2024-02-24"
   },
   "1337520": {
    "name": "Risk of Rain Returns",
@@ -2569,7 +2767,9 @@
    "ach": [
     73,
     155
-   ]
+   ],
+   "first": "2024-01-01",
+   "last": "2024-01-11"
   },
   "1361210": {
    "name": "戰鎚40K：黑潮",
@@ -2595,7 +2795,9 @@
    "ach": [
     11,
     36
-   ]
+   ],
+   "first": "2025-04-03",
+   "last": "2025-04-17"
   },
   "1377380": {
    "name": "Night of the Dead",
@@ -2621,7 +2823,9 @@
    "ach": [
     27,
     80
-   ]
+   ],
+   "first": "2022-01-31",
+   "last": "2022-02-06"
   },
   "1377580": {
    "name": "Soulworker (靈魂行者)",
@@ -2644,7 +2848,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377580/library_600x900_tchinese.jpg?t=1746809881",
    "min": 1145,
-   "noAch": true
+   "noAch": true,
+   "first": "2020-11-15",
+   "last": "2020-11-22"
   },
   "1386650": {
    "name": "ZCREW",
@@ -2670,7 +2876,9 @@
    "ach": [
     10,
     27
-   ]
+   ],
+   "first": "2021-12-22",
+   "last": "2022-01-01"
   },
   "1422450": {
    "name": "Deadlock",
@@ -2692,7 +2900,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/43ca731f79816ad94bfcd45287c2e0a22080dab7/library_capsule.jpg?t=1790716179",
    "min": 304,
-   "noAch": true
+   "noAch": true,
+   "first": "2024-09-17",
+   "last": "2024-09-22"
   },
   "1425000": {
    "name": "無盡愛麗絲",
@@ -2718,7 +2928,9 @@
    "ach": [
     27,
     54
-   ]
+   ],
+   "first": "2025-09-06",
+   "last": "2025-09-08"
   },
   "1446780": {
    "name": "MONSTER HUNTER RISE",
@@ -2744,7 +2956,9 @@
    "ach": [
     28,
     100
-   ]
+   ],
+   "first": "2022-07-03",
+   "last": "2024-03-23"
   },
   "1487390": {
    "name": "ANVIL",
@@ -2770,7 +2984,9 @@
    "ach": [
     8,
     61
-   ]
+   ],
+   "first": "2022-08-06",
+   "last": "2023-11-22"
   },
   "1582170": {
    "name": "《躲避球特攻隊》試玩版",
@@ -2796,7 +3012,9 @@
    "ach": [
     1,
     50
-   ]
+   ],
+   "first": "2021-05-24",
+   "last": "2021-10-18"
   },
   "1584640": {
    "name": "NARAKA: BLADEPOINT Playtest",
@@ -2804,7 +3022,9 @@
    "released": "2021-04-16",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584640/library_600x900.jpg?t=1618588662",
    "min": 295,
-   "noAch": true
+   "noAch": true,
+   "first": "2021-04-24",
+   "last": "2021-04-24"
   },
   "1604030": {
    "name": "夜族崛起",
@@ -2830,7 +3050,9 @@
    "ach": [
     44,
     49
-   ]
+   ],
+   "first": "2022-05-26",
+   "last": "2026-06-06"
   },
   "1621690": {
    "name": "Core Keeper",
@@ -2856,7 +3078,9 @@
    "ach": [
     24,
     59
-   ]
+   ],
+   "first": "2023-10-21",
+   "last": "2024-09-30"
   },
   "1623730": {
    "name": "Palworld / 幻獸帕魯",
@@ -2882,7 +3106,9 @@
    "ach": [
     54,
     84
-   ]
+   ],
+   "first": "2024-01-24",
+   "last": "2026-07-31"
   },
   "1657090": {
    "name": "Mini Royale",
@@ -2908,7 +3134,9 @@
    "ach": [
     5,
     31
-   ]
+   ],
+   "first": "2025-04-22",
+   "last": "2025-04-27"
   },
   "1672970": {
    "name": "Minecraft Dungeons",
@@ -2934,7 +3162,9 @@
    "ach": [
     44,
     104
-   ]
+   ],
+   "first": "2022-01-28",
+   "last": "2026-10-13"
   },
   "1679220": {
    "name": "傳送地下城",
@@ -2960,7 +3190,9 @@
    "ach": [
     65,
     148
-   ]
+   ],
+   "first": "2022-12-31",
+   "last": "2023-01-02"
   },
   "1724660": {
    "name": "New World Playtest",
@@ -2968,7 +3200,9 @@
    "released": "2024-09-07",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724660/library_600x900.jpg?t=1725651064",
    "min": 1222,
-   "noAch": true
+   "noAch": true,
+   "first": "2021-09-10",
+   "last": "2021-09-12"
   },
   "1794680": {
    "name": "Vampire Survivors",
@@ -2994,7 +3228,9 @@
    "ach": [
     58,
     501
-   ]
+   ],
+   "first": "2022-02-12",
+   "last": "2022-06-09"
   },
   "1868140": {
    "name": "潛水員戴夫 DAVE THE DIVER",
@@ -3020,7 +3256,9 @@
    "ach": [
     15,
     56
-   ]
+   ],
+   "first": "2026-07-05",
+   "last": "2026-08-01"
   },
   "1928980": {
    "name": "夜鶯傳說",
@@ -3046,7 +3284,9 @@
    "ach": [
     19,
     28
-   ]
+   ],
+   "first": "2026-02-26",
+   "last": "2026-04-08"
   },
   "1942280": {
    "name": "Brotato",
@@ -3072,7 +3312,9 @@
    "ach": [
     87,
     200
-   ]
+   ],
+   "first": "2024-10-29",
+   "last": "2026-01-25"
   },
   "1954420": {
    "name": "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
@@ -3095,7 +3337,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/library_600x900_tchinese.jpg?t=1796036574",
    "min": 1959,
-   "noAch": true
+   "noAch": true,
+   "first": "2023-10-10",
+   "last": "2026-08-03"
   },
   "1974050": {
    "name": "火炬之光：無限",
@@ -3121,7 +3365,9 @@
    "ach": [
     0,
     43
-   ]
+   ],
+   "first": "2022-10-17",
+   "last": "2022-11-13"
   },
   "2016590": {
    "name": "Dark and Darker",
@@ -3144,7 +3390,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/library_600x900.jpg?t=1791275491",
    "min": 13646,
-   "noAch": true
+   "noAch": true,
+   "first": "2024-06-18",
+   "last": "2026-09-19"
   },
   "2066020": {
    "name": "Soulstone Survivors",
@@ -3170,7 +3418,9 @@
    "ach": [
     36,
     483
-   ]
+   ],
+   "first": "2026-06-28",
+   "last": "2026-07-13"
   },
   "2126550": {
    "name": "The Outlast Trials Playtest",
@@ -3178,7 +3428,9 @@
    "released": "2022-10-28",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126550/library_600x900.jpg?t=1666964651",
    "min": 123,
-   "noAch": true
+   "noAch": true,
+   "first": "2022-11-01",
+   "last": "2022-11-02"
   },
   "2246340": {
    "name": "Monster Hunter Wilds",
@@ -3204,7 +3456,9 @@
    "ach": [
     35,
     50
-   ]
+   ],
+   "first": "2025-03-02",
+   "last": "2025-05-24"
   },
   "2351560": {
    "name": "零號計劃2：天啟派對",
@@ -3230,7 +3484,9 @@
    "ach": [
     26,
     44
-   ]
+   ],
+   "first": "2024-06-02",
+   "last": "2024-06-08"
   },
   "2357570": {
    "name": "《鬥陣特攻®》",
@@ -3256,7 +3512,9 @@
    "ach": [
     82,
     164
-   ]
+   ],
+   "first": "2024-04-14",
+   "last": "2026-11-02"
   },
   "2436940": {
    "name": "Sephiria",
@@ -3282,7 +3540,9 @@
    "ach": [
     27,
     27
-   ]
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-17"
   },
   "2444750": {
    "name": "夢之形",
@@ -3308,7 +3568,9 @@
    "ach": [
     58,
     93
-   ]
+   ],
+   "first": "2025-09-12",
+   "last": "2026-09-12"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3334,7 +3596,9 @@
    "ach": [
     4,
     49
-   ]
+   ],
+   "first": "2025-02-17",
+   "last": "2025-03-01"
   },
   "2796010": {
    "name": "小動物餐吧",
@@ -3360,7 +3624,9 @@
    "ach": [
     3,
     14
-   ]
+   ],
+   "first": "2025-04-29",
+   "last": "2025-05-03"
   },
   "2868840": {
    "name": "Slay the Spire 2",
@@ -3383,7 +3649,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
    "min": 4522,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-03-06",
+   "last": "2026-12-12"
   },
   "2904000": {
    "name": "法術小隊",
@@ -3409,7 +3677,9 @@
    "ach": [
     65,
     128
-   ]
+   ],
+   "first": "2025-04-21",
+   "last": "2026-10-14"
   },
   "2956680": {
    "name": "落逃之地 LORT",
@@ -3435,7 +3705,9 @@
    "ach": [
     48,
     88
-   ]
+   ],
+   "first": "2026-02-02",
+   "last": "2026-09-01"
   },
   "3041230": {
    "name": "Windrose",
@@ -3458,7 +3730,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/a33ca1d700b9b82884a9d908c4ed078ba3a9e2ed/library_capsule.jpg?t=1797858743",
    "min": 241,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-04-23",
+   "last": "2026-05-05"
   },
   "3065170": {
    "name": "Monster Hunter Wilds: Ascendance Beta test",
@@ -3466,7 +3740,9 @@
    "released": "2026-12-11",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/98f73c3635471540b54b69ce386ff23a2ab8d6f4/library_capsule.jpg?t=1796956105",
    "min": 154,
-   "noAch": true
+   "noAch": true,
+   "first": "2024-11-01",
+   "last": "2025-02-16"
   },
   "3178350": {
    "name": "無雙深淵",
@@ -3492,7 +3768,9 @@
    "ach": [
     29,
     35
-   ]
+   ],
+   "first": "2026-01-05",
+   "last": "2026-01-15"
   },
   "3218230": {
    "name": "上古世紀編年史",
@@ -3515,7 +3793,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/library_600x900.jpg?t=1797498226",
    "min": 7961,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-11-08",
+   "last": "2026-12-10"
   },
   "3249650": {
    "name": "Little Fighter 2 Remastered",
@@ -3541,7 +3821,9 @@
    "ach": [
     4,
     83
-   ]
+   ],
+   "first": "2025-07-18",
+   "last": "2025-07-22"
   },
   "3275270": {
    "name": "Shape of Dreams: Prologue",
@@ -3564,7 +3846,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275270/74c3fde7cc7a8453156afe6f48e2230fef38ab3b/library_600x900.jpg?t=1754569075",
    "min": 1511,
-   "noAch": true
+   "noAch": true,
+   "first": "2025-01-05",
+   "last": "2025-01-18"
   },
   "3405340": {
    "name": "Megabonk",
@@ -3590,7 +3874,9 @@
    "ach": [
     104,
     139
-   ]
+   ],
+   "first": "2025-09-27",
+   "last": "2026-09-05"
   },
   "3478870": {
    "name": "GeoGuessr Steam Edition",
@@ -3616,7 +3902,9 @@
    "ach": [
     3,
     45
-   ]
+   ],
+   "first": "2026-03-27",
+   "last": "2026-04-01"
   },
   "3513350": {
    "name": "Wuthering Waves",
@@ -3639,7 +3927,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/c0d2a64aed5f4e0e6f24b64c12cf872baf1a2929/library_capsule_tchinese.jpg?t=1797895525",
    "min": 1830,
-   "noAch": true
+   "noAch": true,
+   "first": "2025-04-29",
+   "last": "2026-06-19"
   },
   "3527290": {
    "name": "PEAK",
@@ -3665,7 +3955,9 @@
    "ach": [
     7,
     64
-   ]
+   ],
+   "first": "2025-06-23",
+   "last": "2025-07-26"
   },
   "3609080": {
    "name": "星之救援者",
@@ -3688,7 +3980,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/96058b4d100252262825720217d47a0a9841a97b/library_capsule_tchinese.jpg?t=1794966045",
    "min": 3338,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-03-20",
+   "last": "2026-03-29"
   },
   "4001890": {
    "name": "How to Fish",
@@ -3714,7 +4008,9 @@
    "ach": [
     23,
     31
-   ]
+   ],
+   "first": "2026-10-04",
+   "last": "2026-10-08"
   },
   "4147820": {
    "name": "你媽",
@@ -3740,7 +4036,9 @@
    "ach": [
     12,
     20
-   ]
+   ],
+   "first": "2026-01-07",
+   "last": "2026-09-05"
   },
   "4227400": {
    "name": "聖火守望者：共築防線",
@@ -3766,7 +4064,9 @@
    "ach": [
     38,
     139
-   ]
+   ],
+   "first": "2026-06-28",
+   "last": "2026-07-07"
   },
   "4704690": {
    "name": "MECCHA CHAMELEON",
@@ -3789,7 +4089,9 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/ac3c3c6d61e772101de5f95ac08b425e1b878ca8/library_capsule.jpg?t=1789464996",
    "min": 1205,
-   "noAch": true
+   "noAch": true,
+   "first": "2026-06-19",
+   "last": "2026-07-21"
   }
  },
  "library": [
@@ -4549,6 +4851,6 @@
    123
   ]
  ],
- "req": "f57b66cada6a",
- "syncedAt": "2026-12-22T09:17:30Z"
+ "req": "0dca3ff496c3",
+ "syncedAt": "2026-12-22T09:21:34Z"
 }
