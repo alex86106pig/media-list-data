@@ -11,6 +11,35 @@
     "玩過",
     "已破關",
     "全成就"
+   ],
+   "platform": [
+    "PC",
+    "手機",
+    "家機"
+   ],
+   "tags": [
+    "動作",
+    "角色扮演",
+    "冒險",
+    "射擊",
+    "策略",
+    "模擬",
+    "解謎",
+    "平台跳躍",
+    "類魂",
+    "Roguelike",
+    "沙盒",
+    "生存",
+    "恐怖",
+    "劇情",
+    "獨立",
+    "多人",
+    "合作",
+    "運動",
+    "競速",
+    "音樂",
+    "卡牌",
+    "休閒"
    ]
   },
   "optionColors": {
@@ -20,11 +49,44 @@
     "玩過": "green",
     "遊玩中": "yellow",
     "想玩": "blue"
+   },
+   "platform": {
+    "家機": "red",
+    "手機": "green",
+    "PC": "blue"
+   },
+   "tags": {
+    "休閒": "pink",
+    "卡牌": "brown",
+    "音樂": "brown",
+    "競速": "yellow",
+    "運動": "pink",
+    "合作": "orange",
+    "多人": "green",
+    "獨立": "pink",
+    "劇情": "purple",
+    "恐怖": "purple",
+    "生存": "blue",
+    "沙盒": "brown",
+    "Roguelike": "orange",
+    "類魂": "orange",
+    "平台跳躍": "gray",
+    "解謎": "brown",
+    "模擬": "brown",
+    "策略": "green",
+    "射擊": "orange",
+    "冒險": "pink",
+    "角色扮演": "blue",
+    "動作": "brown"
    }
   },
   "optionAlias": {
-   "status": {}
-  }
+   "status": {},
+   "platform": {},
+   "tags": {}
+  },
+  "steamDates": true,
+  "steamMinHours": 2
  },
  "items": [
   {
