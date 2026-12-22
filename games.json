@@ -2809,45 +2809,72 @@
    "id": "steam-2420510",
    "title": "HoloCure - Save the Fans!",
    "steam": 2420510,
-   "steamFill": "HoloCure - Save the Fans!",
    "createdAt": "2026-12-22T09:29:56.684Z",
-   "tags": [],
+   "tags": [
+    "Roguelike",
+    "動作",
+    "休閒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:29:56.684Z"
+   "updatedAt": "2026-12-22T09:30:39.154Z",
+   "nameEn": "HoloCure - Save the Fans!",
+   "developer": "KayAnimate",
+   "released": "2023-08-17"
   },
   {
    "id": "steam-2694490",
    "title": "Path of Exile 2",
    "steam": 2694490,
-   "steamFill": "Path of Exile 2",
    "createdAt": "2026-12-22T09:29:56.684Z",
-   "tags": [],
+   "tags": [
+    "角色扮演",
+    "類魂",
+    "動作",
+    "多人",
+    "冒險"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:29:56.684Z"
+   "updatedAt": "2026-12-22T09:30:39.154Z",
+   "nameEn": "Path of Exile 2",
+   "developer": "Grinding Gear Games",
+   "released": "2026-12-12"
   },
   {
    "id": "steam-3380760",
    "title": "2024: Mosaic Retrospective",
    "steam": 3380760,
-   "steamFill": "2024: Mosaic Retrospective",
    "createdAt": "2026-12-22T09:29:56.684Z",
-   "tags": [],
+   "tags": [
+    "解謎",
+    "休閒"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:29:56.684Z"
+   "updatedAt": "2026-12-22T09:30:39.154Z",
+   "nameEn": "2024: Mosaic Retrospective",
+   "developer": "Mark Ffrench",
+   "released": "2024-12-30"
   },
   {
    "id": "steam-252610",
    "title": "Death Road to Canada",
    "steam": 252610,
-   "steamFill": "Death Road to Canada",
    "createdAt": "2026-12-22T09:29:56.684Z",
-   "tags": [],
+   "tags": [
+    "合作",
+    "生存",
+    "Roguelike",
+    "動作",
+    "獨立"
+   ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:29:56.684Z"
+   "updatedAt": "2026-12-22T09:30:39.154Z",
+   "nameEn": "Death Road to Canada",
+   "developer": "Rocketcat Games、Madgarden",
+   "released": "2016-07-22"
   }
  ],
  "deleted": {}
