@@ -47,10 +47,10 @@ def load(name, default):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
 
 
-def store_items(appids, lang):
+def store_items(appids, lang, country='TW'):
     out = {}
     for i in range(0, len(appids), 50):
-        q = {'ids': [{'appid': a} for a in appids[i:i + 50]], 'context': {'language': lang, 'country_code': 'TW'},
+        q = {'ids': [{'appid': a} for a in appids[i:i + 50]], 'context': {'language': lang, 'country_code': country},
              'data_request': {'include_assets': True, 'include_basic_info': True, 'include_release': True, 'include_tag_count': 12}}
         code, d = get('IStoreBrowseService/GetItems/v1', input_json=json.dumps(q))
         if code != 200: raise Fail('network')
@@ -59,9 +59,17 @@ def store_items(appids, lang):
     return out
 
 
+def store_everywhere(appids, language):
+    """台灣商店沒上架的（例如只有國際版的遊戲）改查美國商店"""
+    out = store_items(appids, language)
+    miss = [a for a in appids if not out.get(a, {}).get('visible')]
+    if miss: out.update({a: it for a, it in store_items(miss, language, 'US').items() if it.get('visible')})
+    return out
+
+
 def metadata(appids):
     """中文名稱、英文名稱、開發商、發售日、類型標籤、直式封面；不需要金鑰"""
-    zh, en = store_items(appids, 'tchinese'), store_items(appids, 'english')
+    zh, en = store_everywhere(appids, 'tchinese'), store_everywhere(appids, 'english')
     code, d = get('IStoreService/GetTagList/v1', language='tchinese')
     names = {t['tagid']: t['name'] for t in d.get('response', {}).get('tags', [])} if code == 200 else {}
     out = {}
@@ -102,19 +110,25 @@ def day(t):
     return datetime.fromtimestamp(t, timezone(timedelta(hours=8))).strftime('%Y-%m-%d') if t and t > 86400 else None
 
 
-def play_dates(mine):
-    """{appid: (第一次, 最近一次)}，台灣時間、只到日期。第一次遊玩只有金鑰本人查得到，抓不到就留空"""
-    first = {}
-    try:
-        code, d = get('IPlayerService/ClientGetLastPlayedTimes/v1', key=KEY)
-        if code == 200: first = {g['appid']: g for g in d.get('response', {}).get('games', [])}
-    except Fail: pass
-    out = {}
-    for a, g in mine.items():
-        last, f = g.get('rtime_last_played', 0), first.get(a, {})
-        # 最近一次對不上，代表金鑰和 STEAM_ID 不是同一個帳號
-        out[a] = (day(f.get('first_playtime')) if f.get('last_playtime') == last else None, day(last))
-    return out
+def play_log(mine):
+    """Steam 用戶端的遊玩紀錄：有第一次遊玩日期，也有台灣商店沒上架、不在 GetOwnedGames 裡的遊戲。
+    非正式介面，抓不到就回空的；內容是金鑰本人的，和 STEAM_ID 不是同一個帳號就不用"""
+    try: code, d = get('IPlayerService/ClientGetLastPlayedTimes/v1', key=KEY)
+    except Fail: return {}
+    log = {g['appid']: g for g in d.get('response', {}).get('games', [])} if code == 200 else {}
+    both = [a for a in log if mine.get(a, {}).get('rtime_last_played')]
+    same = sum(1 for a in both if log[a].get('last_playtime') == mine[a]['rtime_last_played'])
+    return log if both and same * 2 > len(both) else {}
+
+
+def add_unlisted(mine, log, appids, least):
+    """把 GetOwnedGames 漏掉的遊戲補進 mine；工具、試玩版等不是遊戲的不算"""
+    extra = [a for a, g in log.items() if a not in mine and (a in appids or g.get('playtime_forever', 0) >= least)]
+    items = store_everywhere(extra, 'tchinese') if extra else {}
+    for a in extra:
+        it = items.get(a, {})
+        if a in appids or (it.get('type') == 0 and it.get('name')):
+            mine[a] = {'appid': a, 'name': it.get('name'), 'playtime_forever': log[a].get('playtime_forever', 0), 'rtime_last_played': log[a].get('last_playtime', 0)}
 
 
 def has_achievements(appid):
@@ -161,10 +175,14 @@ def main():
         if not KEY or not SID: raise Fail('no-key')
         sid = steam_id()
         mine = owned(sid)
+        log = play_log(mine)
+        try: add_unlisted(mine, log, appids, least)
+        except Fail as e: errors.append(e.code)
         for a in appids:
             if a in mine: games[a]['min'] = mine[a].get('playtime_forever', 0)
         if dates:
-            for a, (f, l) in play_dates({a: mine[a] for a in appids if a in mine}).items():
+            for a in appids:
+                f, l = day(log.get(a, {}).get('first_playtime')), day(mine.get(a, {}).get('rtime_last_played'))
                 if f: games[a]['first'] = f
                 if l: games[a]['last'] = l
         if show_library:
