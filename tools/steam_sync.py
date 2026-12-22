@@ -3,7 +3,8 @@
 這個 repo 是公開的，所以：
 - 金鑰、SteamID、排除清單只從環境變數（GitHub Secrets）讀，不寫進檔案，也不印出來
 - 不存最後遊玩時間和近兩週時數
-- 遊戲庫清單只有在網頁設定打開（games.json 的 settings.steamLibrary）時才輸出，並扣掉 STEAM_EXCLUDE
+- 遊戲庫清單只有在網頁設定打開（games.json 的 settings.steamLibrary）時才輸出，
+  只列玩過 settings.steamMinHours（預設 2）小時以上的，並扣掉 STEAM_EXCLUDE
 """
 import json, os, re, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -124,7 +125,9 @@ def main():
     except Fail as e: errors.append(e.code)
 
     show_library = bool(db.get('settings', {}).get('steamLibrary'))
-    if show_library and old.get('library'): out['library'] = [x for x in old['library'] if x[0] not in EXCLUDE]
+    hours = db.get('settings', {}).get('steamMinHours', 2)
+    least = (hours if isinstance(hours, (int, float)) else 2) * 60
+    if show_library and old.get('library'): out['library'] = [x for x in old['library'] if x[0] not in EXCLUDE and x[2] >= least]
     try:
         if not KEY or not SID: raise Fail('no-key')
         sid = steam_id()
@@ -132,7 +135,8 @@ def main():
         for a in appids:
             if a in mine: games[a]['min'] = mine[a].get('playtime_forever', 0)
         if show_library:
-            lib = [[a, g.get('name') or str(a), g.get('playtime_forever', 0)] for a, g in mine.items() if a not in EXCLUDE]
+            lib = [[a, g.get('name') or str(a), g.get('playtime_forever', 0)] for a, g in mine.items()
+                   if a not in EXCLUDE and g.get('playtime_forever', 0) >= least]
             out['library'] = sorted(lib, key=lambda x: (-x[2], x[1]))
 
         def one(a):
