@@ -111,6 +111,18 @@
       "dir": -1
      }
     ]
+   },
+   "board": {
+    "sort": [
+     {
+      "key": "hours",
+      "dir": -1
+     },
+     {
+      "key": "updatedAt",
+      "dir": -1
+     }
+    ]
    }
   }
  },
