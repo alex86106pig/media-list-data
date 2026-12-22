@@ -1,5 +1,763 @@
 {
  "version": 1,
  "games": {},
- "syncedAt": "2026-12-22T08:49:41Z"
+ "library": [
+  [
+   251570,
+   "7 Days to Die",
+   40116
+  ],
+  [
+   582010,
+   "Monster Hunter: World",
+   36548
+  ],
+  [
+   1254120,
+   "Bless Unleashed",
+   23998
+  ],
+  [
+   346110,
+   "ARK: Survival Evolved",
+   23483
+  ],
+  [
+   1172470,
+   "《Apex 英雄》",
+   23102
+  ],
+  [
+   632360,
+   "Risk of Rain 2",
+   22226
+  ],
+  [
+   271590,
+   "Grand Theft Auto V 傳承版",
+   21006
+  ],
+  [
+   230410,
+   "Warframe",
+   20212
+  ],
+  [
+   105600,
+   "Terraria",
+   19439
+  ],
+  [
+   2016590,
+   "Dark and Darker",
+   13646
+  ],
+  [
+   431960,
+   "Wallpaper Engine：桌布引擎",
+   13453
+  ],
+  [
+   761890,
+   "阿爾比恩Online",
+   12873
+  ],
+  [
+   1217060,
+   "槍火重生",
+   11941
+  ],
+  [
+   211820,
+   "Starbound",
+   8771
+  ],
+  [
+   892970,
+   "Valheim",
+   8283
+  ],
+  [
+   418530,
+   "Spelunky 2",
+   8117
+  ],
+  [
+   1446780,
+   "MONSTER HUNTER RISE",
+   8029
+  ],
+  [
+   3218230,
+   "上古世紀編年史",
+   7961
+  ],
+  [
+   1623730,
+   "Palworld / 幻獸帕魯",
+   7908
+  ],
+  [
+   431730,
+   "Aseprite",
+   7004
+  ],
+  [
+   529180,
+   "Dark and Light",
+   6364
+  ],
+  [
+   1245620,
+   "艾爾登法環",
+   6167
+  ],
+  [
+   2357570,
+   "《鬥陣特攻®》",
+   6046
+  ],
+  [
+   397540,
+   "邊緣禁地3",
+   5519
+  ],
+  [
+   578080,
+   "PUBG: BATTLEGROUNDS",
+   5498
+  ],
+  [
+   219990,
+   "Grim Dawn",
+   5332
+  ],
+  [
+   269210,
+   "Hero Siege",
+   4920
+  ],
+  [
+   1149460,
+   "翼星求生 ICARUS",
+   4635
+  ],
+  [
+   2868840,
+   "Slay the Spire 2",
+   4522
+  ],
+  [
+   552500,
+   "Warhammer: Vermintide 2",
+   4447
+  ],
+  [
+   2246340,
+   "Monster Hunter Wilds",
+   4368
+  ],
+  [
+   1604030,
+   "夜族崛起",
+   4284
+  ],
+  [
+   275850,
+   "No Man's Sky 無人深空",
+   3991
+  ],
+  [
+   1487390,
+   "ANVIL",
+   3536
+  ],
+  [
+   4147820,
+   "你媽",
+   3444
+  ],
+  [
+   764920,
+   "Fear the Night",
+   3432
+  ],
+  [
+   239350,
+   "Spelunky",
+   3416
+  ],
+  [
+   3609080,
+   "星之救援者",
+   3338
+  ],
+  [
+   1974050,
+   "火炬之光：無限",
+   3063
+  ],
+  [
+   2436940,
+   "Sephiria",
+   3044
+  ],
+  [
+   1942280,
+   "Brotato",
+   2956
+  ],
+  [
+   239140,
+   "Dying Light",
+   2877
+  ],
+  [
+   1928980,
+   "夜鶯傳說",
+   2804
+  ],
+  [
+   1672970,
+   "Minecraft Dungeons",
+   2744
+  ],
+  [
+   440900,
+   "Conan Exiles Enhanced",
+   2628
+  ],
+  [
+   593600,
+   "PixARK",
+   2533
+  ],
+  [
+   424370,
+   "Wolcen: Lords of Mayhem",
+   2439
+  ],
+  [
+   619820,
+   "鐵鎚守衛英雄傳2",
+   2268
+  ],
+  [
+   304050,
+   "Trove",
+   2182
+  ],
+  [
+   1621690,
+   "Core Keeper",
+   2165
+  ],
+  [
+   1169040,
+   "奈斯啟示錄 Necesse",
+   2052
+  ],
+  [
+   2444750,
+   "夢之形",
+   1981
+  ],
+  [
+   1954420,
+   "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
+   1959
+  ],
+  [
+   677120,
+   "Heroes of Hammerwatch",
+   1948
+  ],
+  [
+   3513350,
+   "Wuthering Waves",
+   1830
+  ],
+  [
+   248820,
+   "Risk of Rain (2013)",
+   1724
+  ],
+  [
+   374320,
+   "DARK SOULS™ III",
+   1660
+  ],
+  [
+   3405340,
+   "Megabonk",
+   1651
+  ],
+  [
+   471550,
+   "Nine Parchments",
+   1650
+  ],
+  [
+   881100,
+   "Noita",
+   1582
+  ],
+  [
+   1337520,
+   "Risk of Rain Returns",
+   1568
+  ],
+  [
+   363970,
+   "Clicker Heroes",
+   1565
+  ],
+  [
+   3275270,
+   "Shape of Dreams: Prologue",
+   1511
+  ],
+  [
+   548430,
+   "Deep Rock Galactic",
+   1494
+  ],
+  [
+   236430,
+   "DARK SOULS™ II",
+   1457
+  ],
+  [
+   239070,
+   "Hammerwatch",
+   1409
+  ],
+  [
+   899770,
+   "Last Epoch",
+   1405
+  ],
+  [
+   108600,
+   "Project Zomboid",
+   1378
+  ],
+  [
+   1329410,
+   "雀魂麻將",
+   1350
+  ],
+  [
+   1361210,
+   "戰鎚40K：黑潮",
+   1339
+  ],
+  [
+   527230,
+   "For The King",
+   1329
+  ],
+  [
+   1007040,
+   "EARTH DEFENSE FORCE 5",
+   1237
+  ],
+  [
+   648800,
+   "Raft",
+   1226
+  ],
+  [
+   1724660,
+   "New World: Aeternum Open Beta",
+   1222
+  ],
+  [
+   4704690,
+   "MECCHA CHAMELEON",
+   1205
+  ],
+  [
+   437920,
+   "Tricky Towers",
+   1190
+  ],
+  [
+   94400,
+   "Nidhogg",
+   1149
+  ],
+  [
+   1377580,
+   "Soulworker (靈魂行者)",
+   1145
+  ],
+  [
+   1377380,
+   "Night of the Dead",
+   1089
+  ],
+  [
+   1794680,
+   "Vampire Survivors",
+   1087
+  ],
+  [
+   2956680,
+   "落逃之地 LORT",
+   1081
+  ],
+  [
+   261180,
+   "Lethal League",
+   1061
+  ],
+  [
+   201790,
+   "Orcs Must Die! 2",
+   1041
+  ],
+  [
+   843380,
+   "Super Animal Royale",
+   1020
+  ],
+  [
+   837880,
+   "停車行不行",
+   1010
+  ],
+  [
+   3178350,
+   "無雙深淵",
+   987
+  ],
+  [
+   1679220,
+   "傳送地下城",
+   939
+  ],
+  [
+   2351560,
+   "零號計劃2：天啟派對",
+   927
+  ],
+  [
+   315460,
+   "Dig or Die",
+   851
+  ],
+  [
+   858820,
+   "Tribes of Midgard",
+   847
+  ],
+  [
+   2904000,
+   "法術小隊",
+   823
+  ],
+  [
+   4001890,
+   "How to Fish",
+   814
+  ],
+  [
+   747200,
+   "開普勒斯",
+   749
+  ],
+  [
+   1171690,
+   "Wayfinder",
+   745
+  ],
+  [
+   1307550,
+   "Craftopia / 始世樂土",
+   733
+  ],
+  [
+   899440,
+   "GOD EATER 3",
+   698
+  ],
+  [
+   1386650,
+   "Zcrew",
+   632
+  ],
+  [
+   553850,
+   "HELLDIVERS™ 2",
+   628
+  ],
+  [
+   413150,
+   "Stardew Valley",
+   597
+  ],
+  [
+   646570,
+   "Slay the Spire",
+   594
+  ],
+  [
+   1868140,
+   "潛水員戴夫 DAVE THE DIVER",
+   586
+  ],
+  [
+   327690,
+   "Gigantic",
+   569
+  ],
+  [
+   699130,
+   "World War Z",
+   551
+  ],
+  [
+   1425000,
+   "無盡愛麗絲",
+   506
+  ],
+  [
+   3527290,
+   "PEAK",
+   497
+  ],
+  [
+   304930,
+   "Unturned",
+   495
+  ],
+  [
+   232090,
+   "Killing Floor 2",
+   448
+  ],
+  [
+   620,
+   "Portal 2",
+   403
+  ],
+  [
+   427520,
+   "Factorio",
+   401
+  ],
+  [
+   730,
+   "Counter-Strike 2",
+   383
+  ],
+  [
+   4227400,
+   "聖火守望者：共築防線",
+   379
+  ],
+  [
+   257750,
+   "Bloody Trapland",
+   371
+  ],
+  [
+   422110,
+   "Wand Wars",
+   361
+  ],
+  [
+   1167450,
+   "DAEMON X MACHINA",
+   351
+  ],
+  [
+   563560,
+   "Alien Swarm: Reactive Drop",
+   347
+  ],
+  [
+   410110,
+   "12 is Better Than 6",
+   307
+  ],
+  [
+   1422450,
+   "Deadlock",
+   304
+  ],
+  [
+   671510,
+   "Desolate",
+   304
+  ],
+  [
+   840800,
+   "Outlaws of the Old West",
+   298
+  ],
+  [
+   2066020,
+   "Soulstone Survivors",
+   298
+  ],
+  [
+   1035510,
+   "Ultimate Zombie Defense",
+   298
+  ],
+  [
+   1584640,
+   "NARAKA: BLADEPOINT Playtest",
+   295
+  ],
+  [
+   1172620,
+   "Sea of Thieves",
+   291
+  ],
+  [
+   3249650,
+   "Little Fighter 2 Remastered",
+   247
+  ],
+  [
+   1582170,
+   "《躲避球特攻隊》試玩版",
+   242
+  ],
+  [
+   3041230,
+   "Windrose",
+   241
+  ],
+  [
+   250900,
+   "The Binding of Isaac: Rebirth",
+   240
+  ],
+  [
+   570,
+   "Dota 2",
+   229
+  ],
+  [
+   434650,
+   "Lost Castle",
+   226
+  ],
+  [
+   224260,
+   "No More Room in Hell",
+   224
+  ],
+  [
+   280790,
+   "Creativerse",
+   217
+  ],
+  [
+   2767030,
+   "漫威爭鋒",
+   210
+  ],
+  [
+   3478870,
+   "GeoGuessr Steam Edition",
+   209
+  ],
+  [
+   402710,
+   "Osiris: New Dawn",
+   196
+  ],
+  [
+   236110,
+   "Dungeon Defenders II",
+   193
+  ],
+  [
+   431240,
+   "Golf With Your Friends",
+   193
+  ],
+  [
+   35700,
+   "Trine",
+   188
+  ],
+  [
+   1657090,
+   "MiniRoyale",
+   183
+  ],
+  [
+   437900,
+   "Party Jousting",
+   181
+  ],
+  [
+   247080,
+   "Crypt of the NecroDancer",
+   174
+  ],
+  [
+   321800,
+   "Icewind Dale: Enhanced Edition",
+   169
+  ],
+  [
+   1056640,
+   "Phantasy Star Online 2 New Genesis",
+   168
+  ],
+  [
+   247240,
+   "Volgarr the Viking",
+   164
+  ],
+  [
+   4000,
+   "Garry's Mod",
+   161
+  ],
+  [
+   3065170,
+   "Monster Hunter Wilds: Ascendance Beta test",
+   154
+  ],
+  [
+   910490,
+   "Killsquad",
+   143
+  ],
+  [
+   282780,
+   "Stick 'Em Up 2",
+   129
+  ],
+  [
+   322330,
+   "饑荒聯機版",
+   128
+  ],
+  [
+   943370,
+   "Bravery and Greed",
+   127
+  ],
+  [
+   2796010,
+   "小動物餐吧",
+   127
+  ],
+  [
+   2126550,
+   "The Outlast Trials Closed Beta",
+   123
+  ]
+ ],
+ "req": "6afa8414a3b9",
+ "syncedAt": "2026-12-22T09:10:22Z"
 }
