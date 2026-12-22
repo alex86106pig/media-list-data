@@ -99,6 +99,18 @@
       "dir": -1
      }
     ]
+   },
+   "gallery": {
+    "sort": [
+     {
+      "key": "endDate",
+      "dir": -1
+     },
+     {
+      "key": "updatedAt",
+      "dir": -1
+     }
+    ]
    }
   }
  },
