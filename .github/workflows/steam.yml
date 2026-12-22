@@ -1,0 +1,39 @@
+# 抓 Steam 的遊玩時數與成就，寫進 steam.json 給網頁讀
+# 觸發：每 6 小時、網頁按「立即更新」（會寫 steam-request.json）、或在 Actions 頁手動執行
+name: Steam 同步
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths: [steam-request.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: steam
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 tools/steam_sync.py
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+          STEAM_ID: ${{ secrets.STEAM_ID }}
+          STEAM_EXCLUDE: ${{ secrets.STEAM_EXCLUDE }}
+      - name: 有變動才存
+        run: |
+          git add steam.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Steam 同步'
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 2))
+          done
+          exit 1
