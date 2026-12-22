@@ -1,6 +1,3772 @@
 {
  "version": 1,
- "games": {},
+ "games": {
+  "570": {
+   "name": "Dota 2",
+   "nameEn": "Dota 2",
+   "developer": "Valve",
+   "released": "2013-07-10",
+   "tags": [
+    "免費遊玩",
+    "多人線上戰術競技",
+    "多人",
+    "策略",
+    "電競",
+    "團隊導向",
+    "競技",
+    "動作",
+    "線上合作",
+    "玩家對戰",
+    "低容錯",
+    "合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/3840dc9a0398f9e8224be14d7c320bb53e22d169/library_capsule.jpg?t=1796860592",
+   "min": 229
+  },
+  "620": {
+   "name": "Portal 2",
+   "nameEn": "Portal 2",
+   "developer": "Valve",
+   "released": "2011-04-19",
+   "tags": [
+    "單人",
+    "平台",
+    "解謎",
+    "第一人稱視角",
+    "黑色幽默",
+    "劇情豐富",
+    "平台解謎",
+    "搞笑",
+    "女主人翁",
+    "3D 平台",
+    "合作",
+    "動作冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg?t=1790187113",
+   "min": 403,
+   "ach": [
+    8,
+    51
+   ]
+  },
+  "730": {
+   "name": "Counter-Strike 2",
+   "nameEn": "Counter-Strike 2",
+   "developer": "Valve",
+   "released": "2012-08-22",
+   "tags": [
+    "第一人稱射擊",
+    "射擊",
+    "多人",
+    "競技",
+    "動作",
+    "團隊導向",
+    "電競",
+    "戰術",
+    "第一人稱視角",
+    "玩家對戰",
+    "線上合作",
+    "合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg?t=1793054556",
+   "min": 383,
+   "ach": [
+    1,
+    1
+   ]
+  },
+  "4000": {
+   "name": "Garry's Mod",
+   "nameEn": "Garry's Mod",
+   "developer": "Facepunch Studios",
+   "released": "2006-11-30",
+   "tags": [
+    "沙盒",
+    "可製作模組",
+    "多人",
+    "物理",
+    "建造",
+    "搞笑",
+    "休閒",
+    "第一人稱視角",
+    "單人",
+    "第一人稱射擊",
+    "模擬",
+    "歡樂"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/library_600x900.jpg?t=1796661749",
+   "min": 161,
+   "ach": [
+    3,
+    29
+   ]
+  },
+  "35700": {
+   "name": "Trine Enchanted Edition",
+   "nameEn": "Trine Enchanted Edition",
+   "developer": "Frozenbyte",
+   "released": "2009-07-03",
+   "tags": [
+    "平台解謎",
+    "動作冒險",
+    "2D 平台",
+    "奇幻",
+    "物理",
+    "單機合作",
+    "色彩鮮艷",
+    "魔法",
+    "合作戰役",
+    "闔家",
+    "合作",
+    "線上合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35700/library_600x900.jpg?t=1793622545",
+   "min": 188,
+   "ach": [
+    3,
+    33
+   ]
+  },
+  "94400": {
+   "name": "Nidhogg",
+   "nameEn": "Nidhogg",
+   "developer": "Messhof",
+   "released": "2014-01-14",
+   "tags": [
+    "2D 格鬥",
+    "劍術",
+    "單機多人",
+    "玩家對戰",
+    "像素風格",
+    "格鬥",
+    "快節奏",
+    "極簡主義",
+    "競技",
+    "派對遊戲",
+    "多人",
+    "街機"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/94400/library_600x900.jpg?t=1797538080",
+   "min": 1149,
+   "ach": [
+    6,
+    12
+   ]
+  },
+  "105600": {
+   "name": "Terraria",
+   "nameEn": "Terraria",
+   "developer": "Re-Logic",
+   "released": "2011-05-17",
+   "tags": [
+    "開放世界生存工藝",
+    "沙盒",
+    "生存",
+    "多人",
+    "2D",
+    "像素風格",
+    "冒險",
+    "工藝",
+    "建造",
+    "探索",
+    "合作",
+    "開放世界"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg?t=1792530636",
+   "min": 19439,
+   "ach": [
+    82,
+    137
+   ]
+  },
+  "108600": {
+   "name": "Project Zomboid",
+   "nameEn": "Project Zomboid",
+   "developer": "The Indie Stone",
+   "released": "2013-11-09",
+   "tags": [
+    "生存",
+    "喪屍",
+    "開放世界",
+    "多人",
+    "開放世界生存工藝",
+    "沙盒",
+    "末日之後",
+    "合作",
+    "工藝",
+    "建造",
+    "獨立",
+    "模擬"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/library_600x900.jpg?t=1794338497",
+   "min": 1378
+  },
+  "201790": {
+   "name": "Orcs Must Die! 2",
+   "nameEn": "Orcs Must Die! 2",
+   "developer": "Robot Entertainment",
+   "released": "2012-07-31",
+   "tags": [
+    "塔防",
+    "合作",
+    "動作",
+    "策略",
+    "線上合作",
+    "獨立",
+    "第三人稱視角",
+    "多人",
+    "角色扮演",
+    "第三人稱射擊",
+    "冒險",
+    "歡樂"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201790/library_600x900.jpg?t=1725042613",
+   "min": 1041,
+   "ach": [
+    15,
+    27
+   ]
+  },
+  "211820": {
+   "name": "Starbound",
+   "nameEn": "Starbound",
+   "developer": "Chucklefish",
+   "released": "2016-07-23",
+   "tags": [
+    "開放世界生存工藝",
+    "沙盒",
+    "生存",
+    "太空",
+    "冒險",
+    "工藝",
+    "像素風格",
+    "線上合作",
+    "多人",
+    "開放世界",
+    "探索",
+    "放鬆"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/211820/library_600x900.jpg?t=1782391980",
+   "min": 8771,
+   "ach": [
+    30,
+    51
+   ]
+  },
+  "219990": {
+   "name": "Grim Dawn",
+   "nameEn": "Grim Dawn",
+   "developer": "Crate Entertainment",
+   "released": "2016-02-26",
+   "tags": [
+    "動作角色扮演",
+    "砍殺",
+    "打寶",
+    "等角視角",
+    "黑暗奇幻",
+    "角色扮演",
+    "迷宮探索",
+    "合作",
+    "單人",
+    "自訂角色",
+    "黑暗",
+    "多人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/library_600x900.jpg?t=1791567021",
+   "min": 5332,
+   "ach": [
+    63,
+    234
+   ]
+  },
+  "224260": {
+   "name": "No More Room in Hell",
+   "nameEn": "No More Room in Hell",
+   "developer": "No More Room in Hell Team",
+   "released": "2013-10-31",
+   "tags": [
+    "免費遊玩",
+    "喪屍",
+    "多人",
+    "生存",
+    "恐怖",
+    "合作",
+    "線上合作",
+    "動作",
+    "第一人稱射擊",
+    "第一人稱視角",
+    "生存恐怖",
+    "射擊"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224260/library_600x900.jpg?t=1696263772",
+   "min": 224,
+   "ach": [
+    0,
+    115
+   ]
+  },
+  "230410": {
+   "name": "Warframe",
+   "nameEn": "Warframe",
+   "developer": "Digital Extremes",
+   "released": "2013-03-26",
+   "tags": [
+    "免費遊玩",
+    "刷寶射擊",
+    "動作角色扮演",
+    "第三人稱射擊",
+    "動作",
+    "角色扮演",
+    "第三人稱視角",
+    "大型多人",
+    "線上合作",
+    "自訂角色",
+    "合作",
+    "玩家合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/6b78d938c935aad3d5b0fc32df0b113d2d454fa6/library_capsule.jpg?t=1796961151",
+   "min": 20212,
+   "ach": [
+    153,
+    193
+   ]
+  },
+  "232090": {
+   "name": "Killing Floor 2",
+   "nameEn": "Killing Floor 2",
+   "developer": "Tripwire Interactive",
+   "released": "2016-11-18",
+   "tags": [
+    "鮮血",
+    "喪屍",
+    "多人",
+    "線上合作",
+    "第一人稱射擊",
+    "末日之後",
+    "砍殺",
+    "射擊",
+    "恐怖",
+    "動作",
+    "生存",
+    "可製作模組"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
+   "min": 448,
+   "ach": [
+    25,
+    307
+   ]
+  },
+  "236110": {
+   "name": "Dungeon Defenders II",
+   "nameEn": "Dungeon Defenders II",
+   "developer": "Chromatic Games",
+   "released": "2017-06-20",
+   "tags": [
+    "多人",
+    "線上合作",
+    "合作戰役",
+    "塔防",
+    "單人",
+    "策略角色扮演",
+    "生存",
+    "動作角色扮演",
+    "建造",
+    "第三人稱視角",
+    "自訂角色",
+    "戰術"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236110/library_600x900.jpg?t=1749075763",
+   "min": 193,
+   "ach": [
+    2,
+    18
+   ]
+  },
+  "236430": {
+   "name": "DARK SOULS™ II",
+   "nameEn": "DARK SOULS™ II",
+   "developer": "FromSoftware, Inc.",
+   "released": "2014-04-25",
+   "tags": [
+    "類魂",
+    "角色扮演",
+    "低容錯",
+    "黑暗奇幻",
+    "動作角色扮演",
+    "動作",
+    "冒險",
+    "探索",
+    "氛圍",
+    "合作",
+    "多人",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236430/library_600x900.jpg?t=1726158600",
+   "min": 1457,
+   "ach": [
+    6,
+    38
+   ]
+  },
+  "239070": {
+   "name": "Hammerwatch",
+   "nameEn": "Hammerwatch",
+   "developer": "Crackshell",
+   "released": "2013-08-13",
+   "tags": [
+    "迷宮探索",
+    "獨立",
+    "角色扮演",
+    "合作",
+    "像素風格",
+    "動作",
+    "單機合作",
+    "線上合作",
+    "冒險",
+    "砍殺",
+    "復古",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239070/060670453eef41b52578f527a2a7b1619006bca6/library_capsule.jpg?t=1775655744",
+   "min": 1409,
+   "ach": [
+    12,
+    38
+   ]
+  },
+  "239140": {
+   "name": "Dying Light",
+   "nameEn": "Dying Light",
+   "developer": "Techland",
+   "released": "2015-01-27",
+   "tags": [
+    "喪屍",
+    "生存恐怖",
+    "恐怖",
+    "線上合作",
+    "開放世界",
+    "跑酷",
+    "第一人稱視角",
+    "生存",
+    "鮮血",
+    "開放世界生存工藝",
+    "動作",
+    "第一人稱射擊"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/b962a5213054357b157b0fe45bf9db41b5739886/library_600x900.jpg?t=1793627304",
+   "min": 2877,
+   "ach": [
+    37,
+    78
+   ]
+  },
+  "239350": {
+   "name": "Spelunky",
+   "nameEn": "Spelunky",
+   "developer": "Mossmouth",
+   "released": "2013-08-08",
+   "tags": [
+    "平台",
+    "類 Rogue",
+    "動作類 Rogue",
+    "獨立",
+    "低容錯",
+    "2D",
+    "單機合作",
+    "值得重玩",
+    "程序生成",
+    "街機",
+    "易上癮",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/library_600x900.jpg?t=1632912566",
+   "min": 3416,
+   "ach": [
+    11,
+    20
+   ]
+  },
+  "247080": {
+   "name": "Crypt of the NecroDancer",
+   "nameEn": "Crypt of the NecroDancer",
+   "developer": "Brace Yourself Games",
+   "released": "2015-04-24",
+   "tags": [
+    "節奏",
+    "類 Rogue",
+    "好評原聲帶",
+    "像素風格",
+    "迷宮探索",
+    "獨立",
+    "低容錯",
+    "女主人翁",
+    "音樂",
+    "單機合作",
+    "角色扮演",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1796342161",
+   "min": 174,
+   "ach": [
+    0,
+    61
+   ]
+  },
+  "247240": {
+   "name": "Volgarr the Viking",
+   "nameEn": "Volgarr the Viking",
+   "developer": "Crazy Viking Studios",
+   "released": "2013-09-14",
+   "tags": [
+    "平台",
+    "低容錯",
+    "動作",
+    "獨立",
+    "復古",
+    "2D",
+    "冒險",
+    "單人",
+    "街機",
+    "老式",
+    "維京",
+    "像素風格"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247240/library_600x900.jpg?t=1797794259",
+   "min": 164,
+   "ach": [
+    5,
+    20
+   ]
+  },
+  "248820": {
+   "name": "Risk of Rain (2013)",
+   "nameEn": "Risk of Rain (2013)",
+   "developer": "Hopoo Games",
+   "released": "2013-11-09",
+   "tags": [
+    "動作類 Rogue",
+    "類 Rogue",
+    "獨立",
+    "平台",
+    "動作",
+    "像素風格",
+    "好評原聲帶",
+    "線上合作",
+    "低容錯",
+    "永久死亡",
+    "合作",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248820/library_600x900.jpg?t=1782157778",
+   "min": 1724,
+   "ach": [
+    12,
+    15
+   ]
+  },
+  "250900": {
+   "name": "The Binding of Isaac: Rebirth",
+   "nameEn": "The Binding of Isaac: Rebirth",
+   "developer": "Nicalis, Inc.、Edmund McMillen",
+   "released": "2014-11-05",
+   "tags": [
+    "動作類 Rogue",
+    "類 Rogue",
+    "獨立",
+    "值得重玩",
+    "低容錯",
+    "像素風格",
+    "迷宮探索",
+    "好評原聲帶",
+    "單人",
+    "黑暗",
+    "2D",
+    "單機合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900.jpg?t=1731977365",
+   "min": 240,
+   "ach": [
+    15,
+    641
+   ]
+  },
+  "251570": {
+   "name": "7 Days to Die",
+   "nameEn": "7 Days to Die",
+   "developer": "The Fun Pimps",
+   "released": "2024-07-26",
+   "tags": [
+    "生存",
+    "喪屍",
+    "多人",
+    "開放世界",
+    "開放世界生存工藝",
+    "基地建設",
+    "末日之後",
+    "線上合作",
+    "立體像素",
+    "建造",
+    "探索",
+    "沙盒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/library_600x900.jpg?t=1797530681",
+   "min": 40116,
+   "ach": [
+    43,
+    43
+   ]
+  },
+  "257750": {
+   "name": "Bloody Trapland",
+   "nameEn": "Bloody Trapland",
+   "developer": "2Play",
+   "released": "2013-11-18",
+   "tags": [
+    "單機合作",
+    "線上合作",
+    "單人",
+    "多人",
+    "單機多人",
+    "精確平台",
+    "冒險",
+    "低容錯",
+    "2D 平台",
+    "合作戰役",
+    "控制器",
+    "平台"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257750/portrait.png?t=1722447074",
+   "min": 371,
+   "ach": [
+    8,
+    29
+   ]
+  },
+  "261180": {
+   "name": "Lethal League",
+   "nameEn": "Lethal League",
+   "developer": "Team Reptile",
+   "released": "2014-08-28",
+   "tags": [
+    "格鬥",
+    "單機多人",
+    "獨立",
+    "2D 格鬥",
+    "多人",
+    "好評原聲帶",
+    "動作",
+    "運動",
+    "2D",
+    "四人單機",
+    "街機",
+    "競技"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261180/library_600x900.jpg?t=1785851899",
+   "min": 1061,
+   "ach": [
+    8,
+    23
+   ]
+  },
+  "269210": {
+   "name": "Hero Siege",
+   "nameEn": "Hero Siege",
+   "developer": "Panic Art Studios Ltd",
+   "released": "2014-01-30",
+   "tags": [
+    "動作角色扮演",
+    "像素風格",
+    "砍殺",
+    "動作類 Rogue",
+    "角色扮演",
+    "多人",
+    "合作",
+    "類 Rogue",
+    "動作",
+    "俯視視角",
+    "獨立",
+    "冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269210/93b2a590e1e7c23b33ca912ee03881cb7c3e2275/library_capsule.jpg?t=1787306700",
+   "min": 4920,
+   "ach": [
+    38,
+    135
+   ]
+  },
+  "271590": {
+   "name": "Grand Theft Auto V 傳承版",
+   "nameEn": "Grand Theft Auto V Legacy",
+   "developer": "Rockstar North",
+   "released": "2015-04-14",
+   "tags": [
+    "開放世界",
+    "動作",
+    "多人",
+    "犯罪",
+    "汽機車模擬",
+    "第三人稱視角",
+    "第一人稱視角",
+    "射擊",
+    "冒險",
+    "單人",
+    "第三人稱射擊",
+    "競速"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900.jpg?t=1765387725",
+   "min": 21006,
+   "ach": [
+    19,
+    77
+   ]
+  },
+  "275850": {
+   "name": "No Man's Sky 無人深空",
+   "nameEn": "No Man's Sky",
+   "developer": "Hello Games",
+   "released": "2016-08-13",
+   "tags": [
+    "開放世界",
+    "太空",
+    "開放世界生存工藝",
+    "探索",
+    "科幻",
+    "生存",
+    "多人",
+    "程序生成",
+    "冒險",
+    "沙盒",
+    "第一人稱視角",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/b85980117803113cff0ac2d963b5610dc1c8b94e/library_capsule_tchinese.jpg?t=1795617043",
+   "min": 3991,
+   "ach": [
+    17,
+    27
+   ]
+  },
+  "280790": {
+   "name": "Creativerse",
+   "nameEn": "Creativerse",
+   "developer": "Playful Corp.",
+   "released": "2017-05-09",
+   "tags": [
+    "探索",
+    "沙盒",
+    "立體像素",
+    "建造",
+    "工藝",
+    "生存",
+    "冒險",
+    "開放世界生存工藝",
+    "第一人稱視角",
+    "多人",
+    "奇幻",
+    "獨立"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280790/library_600x900.jpg?t=1730145664",
+   "min": 217
+  },
+  "282780": {
+   "name": "Stick 'Em Up 2: Paper Adventures",
+   "nameEn": "Stick 'Em Up 2: Paper Adventures",
+   "developer": "Never Don't Play",
+   "released": "2015-07-28",
+   "tags": [
+    "動作",
+    "冒險",
+    "獨立",
+    "橫向捲軸",
+    "平台",
+    "合作",
+    "單機合作",
+    "四人單機",
+    "單機多人",
+    "多人",
+    "2D",
+    "控制器"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282780/library_600x900.jpg?t=1796588920",
+   "min": 129,
+   "ach": [
+    1,
+    12
+   ]
+  },
+  "304050": {
+   "name": "Trove",
+   "nameEn": "Trove",
+   "developer": "gamigo US Inc.",
+   "released": "2015-07-10",
+   "tags": [
+    "免費遊玩",
+    "MMORPG",
+    "立體像素",
+    "沙盒",
+    "開放世界",
+    "像素風格",
+    "程序生成",
+    "奇幻",
+    "多人",
+    "角色扮演",
+    "工藝",
+    "建造"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304050/cb9cc7bc4619e2e7357dbe0f99cc3398d7d101b3/library_capsule.jpg?t=1788509356",
+   "min": 2182,
+   "ach": [
+    0,
+    19
+   ]
+  },
+  "304930": {
+   "name": "Unturned",
+   "nameEn": "Unturned",
+   "developer": "Smartly Dressed Games",
+   "released": "2017-07-08",
+   "tags": [
+    "免費遊玩",
+    "生存",
+    "喪屍",
+    "多人",
+    "開放世界",
+    "合作",
+    "沙盒",
+    "工藝",
+    "射擊",
+    "末日之後",
+    "冒險",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304930/dd10c2c5dde22c3044c3cf1dcc17df8739e83dff/library_capsule.jpg?t=1783436894",
+   "min": 495,
+   "ach": [
+    4,
+    95
+   ]
+  },
+  "315460": {
+   "name": "Dig or Die",
+   "nameEn": "Dig or Die",
+   "developer": "Gaddy Games",
+   "released": "2018-07-10",
+   "tags": [
+    "生存",
+    "開放世界生存工藝",
+    "沙盒",
+    "工藝",
+    "2D",
+    "開放世界",
+    "塔防",
+    "獨立",
+    "策略",
+    "動作",
+    "多人",
+    "建造"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/315460/library_600x900.jpg?t=1748360285",
+   "min": 851,
+   "ach": [
+    0,
+    18
+   ]
+  },
+  "321800": {
+   "name": "Icewind Dale: Enhanced Edition",
+   "nameEn": "Icewind Dale: Enhanced Edition",
+   "developer": "Beamdog",
+   "released": "2014-10-30",
+   "tags": [
+    "角色扮演",
+    "電腦角色扮演",
+    "奇幻",
+    "團隊角色扮演",
+    "冒險",
+    "自訂角色",
+    "單人",
+    "桌上遊戲",
+    "迷宮探索",
+    "合作",
+    "多人",
+    "魔法"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/321800/6924e2f86884a4c5e6bd58a8d129401112978e40/library_capsule.jpg?t=1793820684",
+   "min": 169,
+   "ach": [
+    0,
+    50
+   ]
+  },
+  "322330": {
+   "name": "饑荒聯機版",
+   "nameEn": "Don't Starve Together",
+   "developer": "Klei Entertainment",
+   "released": "2016-04-22",
+   "tags": [
+    "生存",
+    "開放世界生存工藝",
+    "多人",
+    "合作",
+    "開放世界",
+    "冒險",
+    "工藝",
+    "線上合作",
+    "沙盒",
+    "低容錯",
+    "獨立",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8ffd99537044cdc90b7d73b9266633360eea005a/library_capsule.jpg?t=1797535746",
+   "min": 128
+  },
+  "327690": {
+   "name": "Gigantic",
+   "nameEn": "Gigantic",
+   "developer": "Motiga Inc.",
+   "released": "2017-07-20",
+   "tags": [
+    "免費遊玩",
+    "多人",
+    "多人線上戰術競技",
+    "動作",
+    "策略",
+    "第三人稱射擊",
+    "玩家對戰",
+    "第三人稱視角",
+    "合作",
+    "奇幻",
+    "射擊",
+    "大型多人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/327690/portrait.png?t=1533049845",
+   "min": 569
+  },
+  "346110": {
+   "name": "ARK: Survival Evolved",
+   "nameEn": "ARK: Survival Evolved",
+   "developer": "Studio Wildcard、Instinct Games、Efecto Studios",
+   "released": "2017-08-28",
+   "tags": [
+    "開放世界生存工藝",
+    "生存",
+    "多人",
+    "開放世界",
+    "恐龍",
+    "工藝",
+    "建造",
+    "冒險",
+    "基地建設",
+    "合作",
+    "動作",
+    "沙盒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/library_600x900.jpg?t=1793226330",
+   "min": 23483,
+   "ach": [
+    7,
+    32
+   ]
+  },
+  "363970": {
+   "name": "Clicker Heroes",
+   "nameEn": "Clicker Heroes",
+   "developer": "Playsaurus",
+   "released": "2015-05-14",
+   "tags": [
+    "遞增",
+    "放置",
+    "休閒",
+    "2D",
+    "免費遊玩",
+    "管理",
+    "獨立",
+    "搞笑",
+    "多人",
+    "策略",
+    "角色扮演",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363970/2934730b28a41fa39df100736f58521117d71cb9/library_600x900.jpg?t=1793915311",
+   "min": 1565,
+   "ach": [
+    21,
+    111
+   ]
+  },
+  "374320": {
+   "name": "DARK SOULS™ III",
+   "nameEn": "DARK SOULS™ III",
+   "developer": "FromSoftware, Inc.",
+   "released": "2016-04-12",
+   "tags": [
+    "類魂",
+    "黑暗奇幻",
+    "低容錯",
+    "角色扮演",
+    "氛圍",
+    "故事架構豐富",
+    "第三人稱視角",
+    "探索",
+    "劇情豐富",
+    "動作角色扮演",
+    "合作",
+    "好評原聲帶"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900.jpg?t=1748630784",
+   "min": 1660,
+   "ach": [
+    10,
+    43
+   ]
+  },
+  "397540": {
+   "name": "邊緣禁地3",
+   "nameEn": "Borderlands 3",
+   "developer": "Gearbox Software",
+   "released": "2020-03-13",
+   "tags": [
+    "角色扮演",
+    "刷寶射擊",
+    "多人",
+    "第一人稱射擊",
+    "線上合作",
+    "打寶",
+    "開放世界",
+    "合作",
+    "動作",
+    "射擊",
+    "單人",
+    "合作戰役"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/library_600x900.jpg?t=1795638441",
+   "min": 5519,
+   "ach": [
+    43,
+    81
+   ]
+  },
+  "402710": {
+   "name": "Osiris: New Dawn",
+   "nameEn": "Osiris: New Dawn",
+   "developer": "Fenix Fire Entertainment",
+   "released": "2023-01-19",
+   "tags": [
+    "開放世界生存工藝",
+    "恐怖",
+    "生存",
+    "太空",
+    "開放世界",
+    "多人",
+    "科幻",
+    "建造",
+    "冒險",
+    "工藝",
+    "沙盒",
+    "探索"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/402710/library_600x900.jpg?t=1745496432",
+   "min": 196
+  },
+  "410110": {
+   "name": "12 is Better Than 6",
+   "nameEn": "12 is Better Than 6",
+   "developer": "Ink Stains Games",
+   "released": "2015-11-21",
+   "tags": [
+    "動作",
+    "射擊",
+    "西部",
+    "俯視視角射擊",
+    "單人",
+    "獨立",
+    "手繪",
+    "鮮血",
+    "2D",
+    "暴力",
+    "氛圍",
+    "冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410110/library_600x900.jpg?t=1770219342",
+   "min": 307,
+   "ach": [
+    33,
+    46
+   ]
+  },
+  "413150": {
+   "name": "Stardew Valley",
+   "nameEn": "Stardew Valley",
+   "developer": "ConcernedApe",
+   "released": "2016-02-27",
+   "tags": [
+    "農場模擬",
+    "像素風格",
+    "多人",
+    "生活模擬",
+    "放鬆",
+    "角色扮演",
+    "模擬",
+    "農業",
+    "沙盒",
+    "工藝",
+    "獨立",
+    "建造"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg?t=1786554168",
+   "min": 597,
+   "ach": [
+    6,
+    49
+   ]
+  },
+  "418530": {
+   "name": "Spelunky 2",
+   "nameEn": "Spelunky 2",
+   "developer": "Mossmouth、BlitWorks",
+   "released": "2020-09-29",
+   "tags": [
+    "平台",
+    "2D 平台",
+    "低容錯",
+    "線上合作",
+    "永久死亡",
+    "合作",
+    "值得重玩",
+    "獨立",
+    "程序生成",
+    "單機合作",
+    "四人單機",
+    "玩家對戰"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418530/library_600x900.jpg?t=1663719294",
+   "min": 8117,
+   "ach": [
+    18,
+    32
+   ]
+  },
+  "422110": {
+   "name": "Wand Wars",
+   "nameEn": "Wand Wars",
+   "developer": "Moonradish Inc.",
+   "released": "2016-04-13",
+   "tags": [
+    "運動",
+    "玩家對戰",
+    "彈幕",
+    "合作",
+    "競技",
+    "四人單機",
+    "街機",
+    "低容錯",
+    "格鬥",
+    "即時",
+    "2D",
+    "可愛"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/422110/library_600x900.jpg?t=1667248117",
+   "min": 361,
+   "ach": [
+    12,
+    28
+   ]
+  },
+  "424370": {
+   "name": "Wolcen: Lords of Mayhem",
+   "nameEn": "Wolcen: Lords of Mayhem",
+   "developer": "WOLCEN Studio",
+   "released": "2020-02-14",
+   "tags": [
+    "動作角色扮演",
+    "砍殺",
+    "等角視角",
+    "單人",
+    "角色扮演",
+    "打寶",
+    "動作",
+    "冒險",
+    "獨立",
+    "黑暗奇幻",
+    "自訂角色",
+    "迷宮探索"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424370/771b15727558f97a21347db2069162f78599132e/library_600x900.jpg?t=1773238074",
+   "min": 2439,
+   "ach": [
+    26,
+    64
+   ]
+  },
+  "427520": {
+   "name": "Factorio",
+   "nameEn": "Factorio",
+   "developer": "Wube Software LTD.",
+   "released": "2020-08-14",
+   "tags": [
+    "自動化",
+    "基地建設",
+    "資源管理",
+    "沙盒",
+    "工藝",
+    "策略",
+    "多人",
+    "生存",
+    "管理",
+    "開放世界",
+    "建造",
+    "合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/library_600x900.jpg?t=1792752343",
+   "min": 401,
+   "ach": [
+    6,
+    88
+   ]
+  },
+  "431240": {
+   "name": "Golf With Your Friends",
+   "nameEn": "Golf With Your Friends",
+   "developer": "Blacklight Interactive、Team17",
+   "released": "2020-05-20",
+   "tags": [
+    "多人",
+    "休閒",
+    "迷你高爾夫",
+    "運動",
+    "高爾夫球",
+    "獨立",
+    "搞笑",
+    "闔家",
+    "合作",
+    "單人",
+    "物理",
+    "單機多人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/library_600x900.jpg?t=1797606430",
+   "min": 193,
+   "ach": [
+    8,
+    83
+   ]
+  },
+  "431730": {
+   "name": "Aseprite",
+   "nameEn": "Aseprite",
+   "developer": "Igara Studio",
+   "released": "2016-02-22",
+   "tags": [
+    "像素風格",
+    "設計及繪圖",
+    "動畫和模型製作",
+    "軟體",
+    "遊戲開發",
+    "工具",
+    "2D",
+    "獨立",
+    "復古",
+    "可愛",
+    "單人",
+    "低容錯"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg?t=1749680273",
+   "min": 7004
+  },
+  "431960": {
+   "name": "Wallpaper Engine：桌布引擎",
+   "nameEn": "Wallpaper Engine",
+   "developer": "Wallpaper Engine Team",
+   "released": "2018-11-17",
+   "tags": [
+    "工具",
+    "日本動畫",
+    "軟體",
+    "設計及繪圖",
+    "動畫和模型製作",
+    "第一人稱視角",
+    "獨立",
+    "可愛",
+    "網路梗",
+    "動作",
+    "單人",
+    "搞笑"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900.jpg?t=1796771493",
+   "min": 13453,
+   "ach": [
+    5,
+    17
+   ]
+  },
+  "434650": {
+   "name": "Lost Castle / 失落城堡",
+   "nameEn": "Lost Castle / 失落城堡",
+   "developer": "Hunter Studio",
+   "released": "2016-09-01",
+   "tags": [
+    "四人單機",
+    "動作類 Rogue",
+    "帶狀捲軸動作",
+    "橫向捲軸",
+    "迷宮探索",
+    "砍殺",
+    "輕度 Rogue",
+    "多人",
+    "類 Rogue",
+    "玩家對戰",
+    "玩家合作",
+    "低容錯"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/434650/library_600x900.jpg?t=1759298493",
+   "min": 226,
+   "ach": [
+    30,
+    98
+   ]
+  },
+  "437900": {
+   "name": "Party Jousting",
+   "nameEn": "Party Jousting",
+   "developer": "vikingfabian",
+   "released": "2016-03-02",
+   "tags": [
+    "派對遊戲",
+    "運動",
+    "休閒",
+    "搞笑",
+    "單機多人",
+    "四人單機",
+    "玩家對戰",
+    "迷你高爾夫",
+    "2D",
+    "像素風格",
+    "派對",
+    "控制器"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/437900/library_600x900.jpg?t=1790827082",
+   "min": 181,
+   "ach": [
+    0,
+    18
+   ]
+  },
+  "437920": {
+   "name": "Tricky Towers",
+   "nameEn": "Tricky Towers",
+   "developer": "WeirdBeard",
+   "released": "2016-08-02",
+   "tags": [
+    "派對遊戲",
+    "解謎",
+    "多人",
+    "物理",
+    "休閒",
+    "建造",
+    "搞笑",
+    "闔家",
+    "單機多人",
+    "街機",
+    "四人單機",
+    "單機合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/437920/library_600x900.jpg?t=1764332173",
+   "min": 1190,
+   "ach": [
+    7,
+    29
+   ]
+  },
+  "440900": {
+   "name": "Conan Exiles Enhanced",
+   "nameEn": "Conan Exiles Enhanced",
+   "developer": "Funcom、Inflexion Games",
+   "released": "2018-05-08",
+   "tags": [
+    "生存",
+    "開放世界",
+    "裸露",
+    "建造",
+    "開放世界生存工藝",
+    "工藝",
+    "多人",
+    "沙盒",
+    "角色扮演",
+    "大型多人",
+    "冒險",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/7b2e5b564d767892759df72555a943332ef69071/library_capsule.jpg?t=1797531075",
+   "min": 2628,
+   "ach": [
+    16,
+    36
+   ]
+  },
+  "471550": {
+   "name": "Nine Parchments",
+   "nameEn": "Nine Parchments",
+   "developer": "Frozenbyte",
+   "released": "2017-12-05",
+   "tags": [
+    "動作角色扮演",
+    "俯視視角射擊",
+    "四人單機",
+    "魔法",
+    "等角視角",
+    "單機合作",
+    "動作",
+    "合作",
+    "奇幻",
+    "線上合作",
+    "合作戰役",
+    "色彩鮮艷"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/471550/library_600x900.jpg?t=1793614614",
+   "min": 1650,
+   "ach": [
+    36,
+    54
+   ]
+  },
+  "527230": {
+   "name": "For The King",
+   "nameEn": "For The King",
+   "developer": "IronOak Games",
+   "released": "2018-04-19",
+   "tags": [
+    "角色扮演",
+    "線上合作",
+    "回合制",
+    "類 Rogue",
+    "策略",
+    "多人",
+    "開放世界",
+    "合作",
+    "回合制戰鬥",
+    "桌上遊戲",
+    "冒險",
+    "輕度 Rogue"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/527230/library_600x900.jpg?t=1793907567",
+   "min": 1329,
+   "ach": [
+    33,
+    78
+   ]
+  },
+  "529180": {
+   "name": "Dark and Light",
+   "nameEn": "Dark and Light",
+   "developer": "Snail Games USA",
+   "released": "2017-07-21",
+   "tags": [
+    "開放世界",
+    "生存",
+    "大型多人",
+    "角色扮演",
+    "沙盒",
+    "奇幻",
+    "冒險",
+    "魔法",
+    "MMORPG",
+    "搶先體驗",
+    "開放世界生存工藝",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529180/library_600x900.jpg?t=1666906165",
+   "min": 6364,
+   "ach": [
+    0,
+    29
+   ]
+  },
+  "548430": {
+   "name": "Deep Rock Galactic",
+   "nameEn": "Deep Rock Galactic",
+   "developer": "Ghost Ship Games",
+   "released": "2020-05-13",
+   "tags": [
+    "矮人",
+    "合作",
+    "玩家合作",
+    "第一人稱射擊",
+    "程序生成",
+    "職業導向",
+    "射擊",
+    "探索",
+    "第一人稱視角",
+    "打寶",
+    "科幻",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900.jpg?t=1797509141",
+   "min": 1494,
+   "ach": [
+    14,
+    69
+   ]
+  },
+  "552500": {
+   "name": "Warhammer: Vermintide 2",
+   "nameEn": "Warhammer: Vermintide 2",
+   "developer": "Fatshark",
+   "released": "2018-03-09",
+   "tags": [
+    "合作",
+    "黑暗奇幻",
+    "砍殺",
+    "多人",
+    "線上合作",
+    "矮人",
+    "鮮血",
+    "玩家合作",
+    "第一人稱視角",
+    "奇幻",
+    "角色扮演",
+    "精靈"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule.jpg?t=1796740737",
+   "min": 4447,
+   "ach": [
+    18,
+    26
+   ]
+  },
+  "553850": {
+   "name": "HELLDIVERS™ 2",
+   "nameEn": "HELLDIVERS™ 2",
+   "developer": "Arrowhead Game Studios",
+   "released": "2024-02-08",
+   "tags": [
+    "線上合作",
+    "玩家合作",
+    "第三人稱射擊",
+    "多人",
+    "射擊",
+    "動作",
+    "合作",
+    "科幻",
+    "撤離射擊",
+    "資本主義",
+    "太空",
+    "第三人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/b29212104dab8e8c4d6f8468312e77153721c326/library_capsule_tchinese.jpg?t=1796723888",
+   "min": 628,
+   "ach": [
+    14,
+    38
+   ]
+  },
+  "563560": {
+   "name": "Alien Swarm: Reactive Drop",
+   "nameEn": "Alien Swarm: Reactive Drop",
+   "developer": "Reactive Drop Team",
+   "released": "2017-04-21",
+   "tags": [
+    "雙搖桿射擊",
+    "玩家合作",
+    "合作",
+    "俯視視角射擊",
+    "職業導向",
+    "第三人稱射擊",
+    "外星人",
+    "關卡編輯",
+    "駭客",
+    "玩家對戰",
+    "射擊",
+    "第三人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/563560/library_600x900.jpg?t=1784424220",
+   "min": 347,
+   "ach": [
+    22,
+    198
+   ]
+  },
+  "578080": {
+   "name": "PUBG: BATTLEGROUNDS",
+   "nameEn": "PUBG: BATTLEGROUNDS",
+   "developer": "PUBG Corporation",
+   "released": "2017-12-21",
+   "tags": [
+    "生存",
+    "射擊",
+    "大逃殺",
+    "多人",
+    "第一人稱射擊",
+    "玩家對戰",
+    "第三人稱射擊",
+    "動作",
+    "線上合作",
+    "戰術",
+    "合作",
+    "第一人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/36a1a274b3a7870e475ea1e110e58db8a0803c41/library_600x900.jpg?t=1796284799",
+   "min": 5498,
+   "ach": [
+    17,
+    37
+   ]
+  },
+  "582010": {
+   "name": "Monster Hunter: World",
+   "nameEn": "Monster Hunter: World",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2018-08-09",
+   "tags": [
+    "合作",
+    "多人",
+    "動作",
+    "開放世界",
+    "角色扮演",
+    "自訂角色",
+    "第三人稱視角",
+    "冒險",
+    "奇幻",
+    "低容錯",
+    "動作角色扮演",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900.jpg?t=1791439347",
+   "min": 36548,
+   "ach": [
+    73,
+    100
+   ]
+  },
+  "593600": {
+   "name": "PixARK",
+   "nameEn": "PixARK",
+   "developer": "Snail Games USA",
+   "released": "2019-05-31",
+   "tags": [
+    "生存",
+    "開放世界",
+    "冒險",
+    "多人",
+    "大型多人",
+    "恐龍",
+    "沙盒",
+    "像素風格",
+    "動作",
+    "角色扮演",
+    "建造",
+    "休閒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593600/library_600x900.jpg?t=1787790345",
+   "min": 2533,
+   "ach": [
+    4,
+    51
+   ]
+  },
+  "619820": {
+   "name": "鐵鎚守衛英雄傳2",
+   "nameEn": "Heroes of Hammerwatch II",
+   "developer": "Crackshell",
+   "released": "2025-01-15",
+   "tags": [
+    "角色扮演",
+    "動作類 Rogue",
+    "動作角色扮演",
+    "迷宮探索",
+    "動作",
+    "類 Rogue",
+    "輕度 Rogue",
+    "像素風格",
+    "冒險",
+    "程序生成",
+    "砍殺",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619820/87dcc6236e5cec1770f4c5144f796b36d05a66b2/library_capsule.jpg?t=1791199342",
+   "min": 2268,
+   "ach": [
+    11,
+    45
+   ]
+  },
+  "632360": {
+   "name": "Risk of Rain 2",
+   "nameEn": "Risk of Rain 2",
+   "developer": "Hopoo Games",
+   "released": "2020-08-11",
+   "tags": [
+    "第三人稱射擊",
+    "動作類 Rogue",
+    "多人",
+    "合作",
+    "類 Rogue",
+    "輕度 Rogue",
+    "動作",
+    "刷寶射擊",
+    "打寶",
+    "線上合作",
+    "射擊",
+    "好評原聲帶"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/library_600x900.jpg?t=1791475448",
+   "min": 22226,
+   "ach": [
+    135,
+    205
+   ]
+  },
+  "646570": {
+   "name": "Slay the Spire",
+   "nameEn": "Slay the Spire",
+   "developer": "Mega Crit",
+   "released": "2019-01-23",
+   "tags": [
+    "類 Rogue 牌組製作",
+    "卡牌遊戲",
+    "卡牌對戰",
+    "類 Rogue",
+    "牌組製作",
+    "回合制",
+    "策略",
+    "單人",
+    "輕度 Rogue",
+    "值得重玩",
+    "獨立",
+    "低容錯"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/library_600x900.jpg?t=1774015376",
+   "min": 594,
+   "ach": [
+    13,
+    46
+   ]
+  },
+  "648800": {
+   "name": "Raft",
+   "nameEn": "Raft",
+   "developer": "Redbeet Interactive",
+   "released": "2022-06-21",
+   "tags": [
+    "生存",
+    "多人",
+    "開放世界生存工藝",
+    "合作",
+    "工藝",
+    "開放世界",
+    "建造",
+    "基地建設",
+    "線上合作",
+    "冒險",
+    "沙盒",
+    "第一人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/library_600x900.jpg?t=1727184011",
+   "min": 1226,
+   "ach": [
+    28,
+    104
+   ]
+  },
+  "671510": {
+   "name": "DESOLATE",
+   "nameEn": "DESOLATE",
+   "developer": "Nearga",
+   "released": "2019-01-18",
+   "tags": [
+    "生存",
+    "開放世界",
+    "恐怖",
+    "喪屍",
+    "第一人稱視角",
+    "冒險",
+    "動作",
+    "鮮血",
+    "氛圍",
+    "單人",
+    "潛行",
+    "生存恐怖"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/library_600x900.jpg?t=1672159128",
+   "min": 304,
+   "ach": [
+    17,
+    72
+   ]
+  },
+  "677120": {
+   "name": "Heroes of Hammerwatch",
+   "nameEn": "Heroes of Hammerwatch",
+   "developer": "Crackshell",
+   "released": "2018-03-02",
+   "tags": [
+    "輕度 Rogue",
+    "動作類 Rogue",
+    "合作",
+    "像素風格",
+    "多人",
+    "迷宮探索",
+    "角色扮演",
+    "線上合作",
+    "獨立",
+    "動作",
+    "冒險",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677120/library_600x900.jpg?t=1754576797",
+   "min": 1948,
+   "ach": [
+    21,
+    114
+   ]
+  },
+  "699130": {
+   "name": "World War Z",
+   "nameEn": "World War Z",
+   "developer": "Saber Interactive Inc",
+   "released": "2021-09-21",
+   "tags": [
+    "喪屍",
+    "多人",
+    "線上合作",
+    "合作",
+    "單人",
+    "動作",
+    "射擊",
+    "第三人稱射擊",
+    "玩家合作",
+    "生存恐怖",
+    "第一人稱射擊",
+    "末日之後"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/e8450fa65fb3a8cd27ed35f4edcaa2757e08bd7c/library_600x900.jpg?t=1794590968",
+   "min": 551,
+   "ach": [
+    8,
+    35
+   ]
+  },
+  "747200": {
+   "name": "開普勒斯",
+   "nameEn": "Keplerth",
+   "developer": "TARO",
+   "released": "2022-05-24",
+   "tags": [
+    "沙盒",
+    "探索",
+    "冒險",
+    "生存",
+    "開放世界",
+    "建造",
+    "科幻",
+    "休閒",
+    "角色扮演",
+    "多人",
+    "獨立",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/747200/library_600x900_tchinese.jpg?t=1753436087",
+   "min": 749,
+   "ach": [
+    17,
+    59
+   ]
+  },
+  "761890": {
+   "name": "阿爾比恩Online",
+   "nameEn": "Albion Online",
+   "developer": "Sandbox Interactive GmbH",
+   "released": "2018-05-16",
+   "tags": [
+    "MMORPG",
+    "免費遊玩",
+    "開放世界",
+    "大型多人",
+    "沙盒",
+    "角色扮演",
+    "多人",
+    "工藝",
+    "玩家對戰",
+    "生存",
+    "打寶",
+    "玩家合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761890/d82e7a0aa9770af438236a1e53c5c936d832bdc7/library_capsule.jpg?t=1788194761",
+   "min": 12873,
+   "ach": [
+    62,
+    154
+   ]
+  },
+  "764920": {
+   "name": "Fear the Night - 恐惧之夜",
+   "nameEn": "Fear the Night - 恐惧之夜",
+   "developer": "Snail Games USA",
+   "released": "2019-07-18",
+   "tags": [
+    "大型多人",
+    "喪屍",
+    "開放世界",
+    "生存",
+    "工藝",
+    "冒險",
+    "動作",
+    "模擬",
+    "角色扮演",
+    "鮮血",
+    "暴力",
+    "沙盒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/764920/library_600x900.jpg?t=1666906233",
+   "min": 3432
+  },
+  "837880": {
+   "name": "停車行不行",
+   "nameEn": "You Suck at Parking® - Complete Edition",
+   "developer": "Happy Volcano",
+   "released": "2022-09-14",
+   "tags": [
+    "競速",
+    "駕駛",
+    "街機",
+    "跑酷",
+    "自訂角色",
+    "可愛",
+    "3D",
+    "等角視角",
+    "色彩鮮艷",
+    "控制器",
+    "卡通風格",
+    "風格化"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/library_600x900_tchinese.jpg?t=1753707913",
+   "min": 1010,
+   "ach": [
+    17,
+    25
+   ]
+  },
+  "840800": {
+   "name": "Outlaws of the Old West",
+   "nameEn": "Outlaws of the Old West",
+   "developer": "Virtual Basement LLC",
+   "released": "2019-03-13",
+   "tags": [
+    "開放世界生存工藝",
+    "西部",
+    "生存",
+    "開放世界",
+    "多人",
+    "大型多人",
+    "獨立",
+    "冒險",
+    "搶先體驗",
+    "策略",
+    "角色扮演",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/840800/library_600x900.jpg?t=1768516990",
+   "min": 298
+  },
+  "843380": {
+   "name": "Super Animal Royale",
+   "nameEn": "Super Animal Royale",
+   "developer": "Pixile",
+   "released": "2021-08-27",
+   "tags": [
+    "大逃殺",
+    "動物",
+    "俯視視角射擊",
+    "可愛",
+    "多人",
+    "免費遊玩",
+    "玩家對戰",
+    "射擊",
+    "色彩鮮艷",
+    "搞笑",
+    "自訂角色",
+    "大型多人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/3ecc420aabf7d7a6f3625a98d8743399b57a44b2/library_capsule.jpg?t=1796752112",
+   "min": 1020,
+   "ach": [
+    0,
+    13
+   ]
+  },
+  "858820": {
+   "name": "Tribes of Midgard",
+   "nameEn": "Tribes of Midgard",
+   "developer": "Norsfell",
+   "released": "2021-07-28",
+   "tags": [
+    "開放世界生存工藝",
+    "線上合作",
+    "多人",
+    "動作角色扮演",
+    "玩家合作",
+    "基地建設",
+    "維京",
+    "生存",
+    "輕度 Rogue",
+    "合作",
+    "動作",
+    "探索"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/library_600x900.jpg?t=1781819055",
+   "min": 847,
+   "ach": [
+    17,
+    26
+   ]
+  },
+  "881100": {
+   "name": "Noita",
+   "nameEn": "Noita",
+   "developer": "Nolla Games",
+   "released": "2020-10-16",
+   "tags": [
+    "物理",
+    "類 Rogue",
+    "像素風格",
+    "低容錯",
+    "迷宮探索",
+    "沙盒",
+    "獨立",
+    "2D",
+    "開放世界",
+    "永久死亡",
+    "動作類 Rogue",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/library_600x900.jpg?t=1675987871",
+   "min": 1582,
+   "ach": [
+    1,
+    14
+   ]
+  },
+  "892970": {
+   "name": "Valheim",
+   "nameEn": "Valheim",
+   "developer": "Iron Gate AB",
+   "released": "2026-09-09",
+   "tags": [
+    "開放世界生存工藝",
+    "生存",
+    "線上合作",
+    "開放世界",
+    "多人",
+    "建造",
+    "工藝",
+    "基地建設",
+    "探索",
+    "合作",
+    "冒險",
+    "低容錯"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/3dee2eb67bca0660c5ca3c9e1cfbdfc1063333ba/library_capsule.jpg?t=1791544831",
+   "min": 8283,
+   "ach": [
+    0,
+    53
+   ]
+  },
+  "899440": {
+   "name": "GOD EATER 3",
+   "nameEn": "GOD EATER 3",
+   "developer": "BANDAI NAMCO Studios Inc.",
+   "released": "2019-02-08",
+   "tags": [
+    "日本動畫",
+    "動作",
+    "自訂角色",
+    "砍殺",
+    "多人",
+    "狩獵",
+    "合作",
+    "日系角色扮演",
+    "角色扮演",
+    "線上合作",
+    "單人",
+    "動作角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899440/library_600x900.jpg?t=1701317278",
+   "min": 698,
+   "ach": [
+    15,
+    32
+   ]
+  },
+  "899770": {
+   "name": "Last Epoch",
+   "nameEn": "Last Epoch",
+   "developer": "Eleventh Hour Games",
+   "released": "2024-02-22",
+   "tags": [
+    "動作角色扮演",
+    "打寶",
+    "砍殺",
+    "角色扮演",
+    "等角視角",
+    "多人",
+    "俯視視角",
+    "動作",
+    "合作",
+    "迷宮探索",
+    "冒險",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/0c54016cffa331e93ce9af6ac2364d6ee45f881e/library_capsule.jpg?t=1792426633",
+   "min": 1405
+  },
+  "910490": {
+   "name": "Killsquad",
+   "nameEn": "Killsquad",
+   "developer": "Novarama",
+   "released": "2021-10-21",
+   "tags": [
+    "動作",
+    "砍殺",
+    "俯視視角射擊",
+    "合作",
+    "線上合作",
+    "角色扮演",
+    "打寶",
+    "雙搖桿射擊",
+    "動作角色扮演",
+    "俯視視角",
+    "獨立",
+    "多人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/library_600x900.jpg?t=1678348175",
+   "min": 143,
+   "ach": [
+    6,
+    156
+   ]
+  },
+  "943370": {
+   "name": "Bravery and Greed",
+   "nameEn": "Bravery and Greed",
+   "developer": "Rekka Games",
+   "released": "2022-11-16",
+   "tags": [
+    "多人",
+    "輕度 Rogue",
+    "砍殺",
+    "帶狀捲軸動作",
+    "動作類 Rogue",
+    "動作",
+    "類 Rogue",
+    "永久死亡",
+    "角色扮演",
+    "動作角色扮演",
+    "迷宮探索",
+    "像素風格"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/library_600x900.jpg?t=1780479530",
+   "min": 127,
+   "ach": [
+    6,
+    50
+   ]
+  },
+  "1007040": {
+   "name": "EARTH DEFENSE FORCE 5",
+   "nameEn": "EARTH DEFENSE FORCE 5",
+   "developer": "SANDLOT",
+   "released": "2019-07-11",
+   "tags": [
+    "動作",
+    "線上合作",
+    "第三人稱射擊",
+    "合作",
+    "機甲",
+    "外星人",
+    "射擊",
+    "單機合作",
+    "科幻",
+    "分割畫面",
+    "多人",
+    "搞笑"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1007040/library_600x900.jpg?t=1782115502",
+   "min": 1237,
+   "ach": [
+    3,
+    39
+   ]
+  },
+  "1035510": {
+   "name": "Ultimate Zombie Defense",
+   "nameEn": "Ultimate Zombie Defense",
+   "developer": "Terror Dog Studio",
+   "released": "2020-12-08",
+   "tags": [
+    "動作",
+    "休閒",
+    "喪屍",
+    "線上合作",
+    "塔防",
+    "俯視視角射擊",
+    "合作",
+    "鮮血",
+    "生存",
+    "多人",
+    "策略",
+    "冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035510/library_600x900.jpg?t=1752253100",
+   "min": 298,
+   "ach": [
+    10,
+    12
+   ]
+  },
+  "1056640": {
+   "name": "Phantasy Star Online 2 New Genesis",
+   "nameEn": "Phantasy Star Online 2 New Genesis",
+   "developer": "SEGA",
+   "released": "2020-08-05",
+   "tags": [
+    "免費遊玩",
+    "MMORPG",
+    "自訂角色",
+    "日本動畫",
+    "多人",
+    "角色扮演",
+    "動作",
+    "線上合作",
+    "日系角色扮演",
+    "大型多人",
+    "科幻",
+    "動作角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/611393612f99ed3b839e133e57de258a4dca2b9c/library_capsule.jpg?t=1796283673",
+   "min": 168,
+   "ach": [
+    1,
+    45
+   ]
+  },
+  "1149460": {
+   "name": "翼星求生 ICARUS",
+   "nameEn": "ICARUS",
+   "developer": "RocketWerkz",
+   "released": "2021-12-04",
+   "tags": [
+    "生存",
+    "開放世界生存工藝",
+    "多人",
+    "基地建設",
+    "線上合作",
+    "工藝",
+    "開放世界",
+    "探索",
+    "合作",
+    "建造",
+    "玩家合作",
+    "第一人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/4a4138e161c66ee2c19c4637bfcb04e6276db9e0/library_capsule.jpg?t=1796853765",
+   "min": 4635,
+   "ach": [
+    23,
+    171
+   ]
+  },
+  "1167450": {
+   "name": "DAEMON X MACHINA",
+   "nameEn": "DAEMON X MACHINA",
+   "developer": "Marvelous Inc.",
+   "released": "2020-02-14",
+   "tags": [
+    "機甲",
+    "動作",
+    "自訂角色",
+    "機器人",
+    "日本動畫",
+    "科幻",
+    "單人",
+    "末日之後",
+    "多人",
+    "玩家對戰",
+    "第三人稱射擊",
+    "好評原聲帶"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/library_600x900.jpg?t=1752000237",
+   "min": 351,
+   "ach": [
+    5,
+    61
+   ]
+  },
+  "1169040": {
+   "name": "奈斯啟示錄 Necesse",
+   "nameEn": "Necesse",
+   "developer": "Fair Games ApS",
+   "released": "2025-10-17",
+   "tags": [
+    "開放世界生存工藝",
+    "像素風格",
+    "多人",
+    "開放世界",
+    "沙盒",
+    "生存",
+    "工藝",
+    "冒險",
+    "獨立",
+    "角色扮演",
+    "合作",
+    "建造"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/73be140f37a59049fcd67e44c641618ac95a13af/library_capsule.jpg?t=1797603042",
+   "min": 2052,
+   "ach": [
+    28,
+    51
+   ]
+  },
+  "1171690": {
+   "name": "Wayfinder",
+   "nameEn": "Wayfinder",
+   "developer": "Airship Syndicate",
+   "released": "2024-10-22",
+   "tags": [
+    "動作角色扮演",
+    "線上合作",
+    "打寶",
+    "迷宮探索",
+    "第三人稱視角",
+    "探索",
+    "動作",
+    "角色扮演",
+    "冒險",
+    "控制器",
+    "團隊角色扮演",
+    "開放世界"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171690/library_600x900.jpg?t=1768340055",
+   "min": 745,
+   "ach": [
+    18,
+    49
+   ]
+  },
+  "1172470": {
+   "name": "《Apex 英雄》",
+   "nameEn": "Apex Legends™",
+   "developer": "Respawn",
+   "released": "2020-11-05",
+   "tags": [
+    "免費遊玩",
+    "多人",
+    "大逃殺",
+    "第一人稱射擊",
+    "射擊",
+    "第一人稱視角",
+    "玩家對戰",
+    "動作",
+    "英雄射擊",
+    "團隊導向",
+    "戰術",
+    "科幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/b727d513ccbd272e35095089837d386176c59a97/library_capsule.jpg?t=1794958367",
+   "min": 23102,
+   "ach": [
+    12,
+    12
+   ]
+  },
+  "1172620": {
+   "name": "Sea of Thieves: 2026 Edition",
+   "nameEn": "Sea of Thieves: 2026 Edition",
+   "developer": "Rare Ltd",
+   "released": "2020-06-03",
+   "tags": [
+    "多人",
+    "開放世界",
+    "冒險",
+    "海盜",
+    "合作",
+    "線上合作",
+    "玩家對戰",
+    "航海",
+    "動作",
+    "第一人稱視角",
+    "探索",
+    "海軍"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/library_600x900.jpg?t=1793617680",
+   "min": 291,
+   "ach": [
+    14,
+    293
+   ]
+  },
+  "1217060": {
+   "name": "槍火重生",
+   "nameEn": "Gunfire Reborn",
+   "developer": "Gunfire Reborn Studio",
+   "released": "2021-11-18",
+   "tags": [
+    "輕度 Rogue",
+    "類 Rogue",
+    "第一人稱射擊",
+    "線上合作",
+    "合作",
+    "多人",
+    "刷寶射擊",
+    "獨立",
+    "動作",
+    "動作類 Rogue",
+    "射擊",
+    "角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/5c9dcd047797af73a6ab83523f6585a4256ee657/library_capsule_tchinese.jpg?t=1797563932",
+   "min": 11941,
+   "ach": [
+    102,
+    141
+   ]
+  },
+  "1245620": {
+   "name": "艾爾登法環",
+   "nameEn": "ELDEN RING",
+   "developer": "FromSoftware, Inc.",
+   "released": "2022-02-25",
+   "tags": [
+    "類魂",
+    "開放世界",
+    "黑暗奇幻",
+    "角色扮演",
+    "低容錯",
+    "動作角色扮演",
+    "多人",
+    "第三人稱視角",
+    "奇幻",
+    "單人",
+    "線上合作",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg?t=1790290043",
+   "min": 6167,
+   "ach": [
+    23,
+    42
+   ]
+  },
+  "1254120": {
+   "name": "Bless Unleashed",
+   "nameEn": "Bless Unleashed",
+   "developer": "VALOFE",
+   "released": "2021-08-06",
+   "tags": [
+    "角色扮演",
+    "MMORPG",
+    "免費遊玩",
+    "開放世界",
+    "多人",
+    "色情內容",
+    "大型多人",
+    "動作",
+    "冒險",
+    "動作角色扮演",
+    "第三人稱視角",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1254120/library_600x900.jpg?t=1734325138",
+   "min": 23998,
+   "ach": [
+    30,
+    43
+   ]
+  },
+  "1307550": {
+   "name": "Craftopia / 始世樂土",
+   "nameEn": "Craftopia",
+   "developer": "Pocketpair",
+   "released": "2020-09-04",
+   "tags": [
+    "開放世界",
+    "工藝",
+    "生存",
+    "多人",
+    "開放世界生存工藝",
+    "沙盒",
+    "角色扮演",
+    "建造",
+    "線上合作",
+    "冒險",
+    "動作",
+    "搶先體驗"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307550/library_600x900.jpg?t=1789461983",
+   "min": 733,
+   "ach": [
+    0,
+    50
+   ]
+  },
+  "1329410": {
+   "name": "雀魂麻將",
+   "nameEn": "雀魂麻將(MahjongSoul)",
+   "developer": "Catfood Studio",
+   "released": "2020-07-15",
+   "tags": [
+    "麻將",
+    "免費遊玩",
+    "日本動畫",
+    "桌上遊戲",
+    "低容錯",
+    "策略",
+    "多人",
+    "玩家對戰",
+    "休閒",
+    "可愛",
+    "賭博",
+    "心理"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/1a58cfa95acd511b97903380e48c65e837d5bde9/library_600x900_tchinese.jpg?t=1797329082",
+   "min": 1350,
+   "ach": [
+    0,
+    28
+   ]
+  },
+  "1337520": {
+   "name": "Risk of Rain Returns",
+   "nameEn": "Risk of Rain Returns",
+   "developer": "Hopoo Games",
+   "released": "2023-11-09",
+   "tags": [
+    "動作類 Rogue",
+    "線上合作",
+    "多人",
+    "2D",
+    "玩家合作",
+    "單機合作",
+    "刷寶射擊",
+    "科幻",
+    "動作",
+    "控制器",
+    "類 Rogue",
+    "街機"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337520/library_600x900.jpg?t=1782157557",
+   "min": 1568,
+   "ach": [
+    73,
+    155
+   ]
+  },
+  "1361210": {
+   "name": "戰鎚40K：黑潮",
+   "nameEn": "Warhammer 40,000: Darktide",
+   "developer": "Fatshark",
+   "released": "2022-12-01",
+   "tags": [
+    "合作",
+    "玩家合作",
+    "第一人稱射擊",
+    "職業導向",
+    "戰鬥",
+    "鮮血",
+    "暴力",
+    "動作角色扮演",
+    "氛圍",
+    "恐怖",
+    "擬真",
+    "自訂角色"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule.jpg?t=1796672718",
+   "min": 1339,
+   "ach": [
+    11,
+    36
+   ]
+  },
+  "1377380": {
+   "name": "Night of the Dead",
+   "nameEn": "Night of the Dead",
+   "developer": "Jackto Studios",
+   "released": "2024-05-31",
+   "tags": [
+    "開放世界生存工藝",
+    "喪屍",
+    "塔防",
+    "多人",
+    "線上合作",
+    "單人",
+    "開放世界",
+    "工藝",
+    "生存",
+    "沙盒",
+    "基地建設",
+    "建造"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377380/library_600x900.jpg?t=1760364619",
+   "min": 1089,
+   "ach": [
+    27,
+    80
+   ]
+  },
+  "1377580": {
+   "name": "Soulworker (靈魂行者)",
+   "nameEn": "Soulworker",
+   "developer": "VALOFE",
+   "released": "2021-05-13",
+   "tags": [
+    "日本動畫",
+    "免費遊玩",
+    "色情內容",
+    "MMORPG",
+    "裸露",
+    "角色扮演",
+    "動作",
+    "砍殺",
+    "動作角色扮演",
+    "多人",
+    "第三人稱視角",
+    "合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377580/library_600x900_tchinese.jpg?t=1746809881",
+   "min": 1145
+  },
+  "1386650": {
+   "name": "ZCREW",
+   "nameEn": "ZCREW",
+   "developer": "Emotion Studio",
+   "released": "2022-09-12",
+   "tags": [
+    "動作冒險",
+    "3D",
+    "喪屍",
+    "俯視視角射擊",
+    "刷寶射擊",
+    "槍械改造",
+    "輕度 Rogue",
+    "四人單機",
+    "第三人稱視角",
+    "等角視角",
+    "線上合作",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386650/library_600x900.jpg?t=1698349221",
+   "min": 632,
+   "ach": [
+    10,
+    27
+   ]
+  },
+  "1422450": {
+   "name": "Deadlock",
+   "nameEn": "Deadlock",
+   "developer": "Valve",
+   "tags": [
+    "多人線上戰術競技",
+    "第三人稱射擊",
+    "多人",
+    "英雄射擊",
+    "團隊導向",
+    "競技",
+    "射擊",
+    "第三人稱視角",
+    "玩家對戰",
+    "動作",
+    "搶先體驗",
+    "免費遊玩"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/43ca731f79816ad94bfcd45287c2e0a22080dab7/library_capsule.jpg?t=1790716179",
+   "min": 304
+  },
+  "1425000": {
+   "name": "無盡愛麗絲",
+   "nameEn": "Endless Alice",
+   "developer": "HowlingRain、台灣響雨互娛、響雨@OSAKA",
+   "released": "2025-01-16",
+   "tags": [
+    "動作類 Rogue",
+    "獨立",
+    "第三人稱射擊",
+    "線上合作",
+    "砍殺",
+    "日本動畫",
+    "日系角色扮演",
+    "動作",
+    "玩家合作",
+    "射擊",
+    "輕度 Rogue",
+    "刷寶射擊"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425000/09e7f657ca81f8cefb716e03ffcf0ff4a3506b4e/library_capsule.jpg?t=1797025961",
+   "min": 506,
+   "ach": [
+    27,
+    54
+   ]
+  },
+  "1446780": {
+   "name": "MONSTER HUNTER RISE",
+   "nameEn": "MONSTER HUNTER RISE",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2022-01-13",
+   "tags": [
+    "動作",
+    "狩獵",
+    "線上合作",
+    "自訂角色",
+    "角色扮演",
+    "多人",
+    "動作角色扮演",
+    "合作",
+    "單人",
+    "第三人稱視角",
+    "日系角色扮演",
+    "玩家合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/library_600x900.jpg?t=1792548454",
+   "min": 8029,
+   "ach": [
+    28,
+    100
+   ]
+  },
+  "1487390": {
+   "name": "ANVIL",
+   "nameEn": "ANVIL",
+   "developer": "ACTION SQUARE",
+   "released": "2023-07-27",
+   "tags": [
+    "俯視視角射擊",
+    "動作類 Rogue",
+    "線上合作",
+    "多人",
+    "類 Rogue",
+    "動作",
+    "雙搖桿射擊",
+    "射擊",
+    "俯視視角",
+    "科幻",
+    "彈幕",
+    "合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1487390/library_600x900.jpg?t=1712642074",
+   "min": 3536,
+   "ach": [
+    8,
+    61
+   ]
+  },
+  "1582170": {
+   "name": "《躲避球特攻隊》試玩版",
+   "nameEn": "Knockout City™ Trial",
+   "developer": "Velan Studios",
+   "released": "2021-05-21",
+   "tags": [
+    "多人",
+    "運動",
+    "團隊導向",
+    "第三人稱視角",
+    "玩家對戰",
+    "動作冒險",
+    "動作",
+    "合作",
+    "物理",
+    "競技",
+    "冒險",
+    "免費遊玩"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582170/library_600x900.jpg?t=1686052889",
+   "min": 242,
+   "ach": [
+    1,
+    50
+   ]
+  },
+  "1584640": {
+   "name": "NARAKA: BLADEPOINT Playtest",
+   "nameEn": "NARAKA: BLADEPOINT Playtest",
+   "released": "2021-04-16",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584640/library_600x900.jpg?t=1618588662",
+   "min": 295
+  },
+  "1604030": {
+   "name": "夜族崛起",
+   "nameEn": "V Rising",
+   "developer": "Stunlock Studios",
+   "released": "2024-05-08",
+   "tags": [
+    "生存",
+    "開放世界",
+    "基地建設",
+    "吸血鬼",
+    "多人",
+    "工藝",
+    "線上合作",
+    "玩家合作",
+    "建造",
+    "沙盒",
+    "自訂角色",
+    "玩家對戰"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/ca28e9f8487563163dfd25eb1f6d5e26bde87c18/library_capsule.jpg?t=1793181016",
+   "min": 4284,
+   "ach": [
+    44,
+    49
+   ]
+  },
+  "1621690": {
+   "name": "Core Keeper",
+   "nameEn": "Core Keeper",
+   "developer": "Pugstorm",
+   "released": "2024-08-27",
+   "tags": [
+    "開放世界",
+    "生存",
+    "像素風格",
+    "多人",
+    "探索",
+    "沙盒",
+    "工藝",
+    "合作",
+    "建造",
+    "基地建設",
+    "動作",
+    "線上合作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/8166800c6b6950289d8d1657586ff143305a9bda/library_capsule.jpg?t=1797928645",
+   "min": 2165,
+   "ach": [
+    24,
+    59
+   ]
+  },
+  "1623730": {
+   "name": "Palworld / 幻獸帕魯",
+   "nameEn": "Palworld",
+   "developer": "Pocketpair",
+   "released": "2026-07-10",
+   "tags": [
+    "開放世界",
+    "生存",
+    "生物收集",
+    "多人",
+    "開放世界生存工藝",
+    "線上合作",
+    "工藝",
+    "獨立",
+    "合作",
+    "冒險",
+    "基地建設",
+    "沙盒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e2e1eca988ee5c91d64e9549b02e544a95deeb3e/library_capsule_tchinese.jpg?t=1797307552",
+   "min": 7908,
+   "ach": [
+    54,
+    84
+   ]
+  },
+  "1657090": {
+   "name": "Mini Royale",
+   "nameEn": "Mini Royale",
+   "developer": "IndigoBlue",
+   "released": "2025-03-28",
+   "tags": [
+    "大逃殺",
+    "多人",
+    "射擊",
+    "免費遊玩",
+    "玩家對戰",
+    "動作",
+    "第三人稱視角",
+    "軍事",
+    "冒險",
+    "第一人稱射擊",
+    "生存",
+    "刷寶射擊"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657090/library_600x900.jpg?t=1748336130",
+   "min": 183,
+   "ach": [
+    5,
+    31
+   ]
+  },
+  "1672970": {
+   "name": "Minecraft Dungeons",
+   "nameEn": "Minecraft Dungeons",
+   "developer": "Mojang Studios、‪Double Eleven",
+   "released": "2021-09-22",
+   "tags": [
+    "迷宮探索",
+    "砍殺",
+    "冒險",
+    "角色扮演",
+    "動作",
+    "動作角色扮演",
+    "打寶",
+    "動作冒險",
+    "探索",
+    "俯視視角",
+    "多人",
+    "等角視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/library_600x900.jpg?t=1787063807",
+   "min": 2744,
+   "ach": [
+    44,
+    104
+   ]
+  },
+  "1679220": {
+   "name": "傳送地下城",
+   "nameEn": "Portal Dungeon",
+   "developer": "Dusk Dog Studio",
+   "released": "2023-07-26",
+   "tags": [
+    "動作類 Rogue",
+    "輕度 Rogue",
+    "多人",
+    "像素風格",
+    "橫向捲軸",
+    "類 Rogue",
+    "玩家合作",
+    "射擊",
+    "迷宮探索",
+    "平台",
+    "2D 平台",
+    "2D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679220/library_600x900_tchinese.jpg?t=1790244024",
+   "min": 939,
+   "ach": [
+    65,
+    148
+   ]
+  },
+  "1724660": {
+   "name": "New World Playtest",
+   "nameEn": "New World Playtest",
+   "released": "2024-09-07",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724660/library_600x900.jpg?t=1725651064",
+   "min": 1222
+  },
+  "1794680": {
+   "name": "Vampire Survivors",
+   "nameEn": "Vampire Survivors",
+   "developer": "poncle",
+   "released": "2022-10-21",
+   "tags": [
+    "動作類 Rogue",
+    "彈幕",
+    "輕度 Rogue",
+    "像素風格",
+    "吸血鬼",
+    "2D",
+    "獨立",
+    "單人",
+    "類 Rogue",
+    "休閒",
+    "街機",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/96947acc36ca29e24084ffb5858062d478c2ce6b/library_capsule.jpg?t=1797451797",
+   "min": 1087,
+   "ach": [
+    58,
+    501
+   ]
+  },
+  "1868140": {
+   "name": "潛水員戴夫 DAVE THE DIVER",
+   "nameEn": "DAVE THE DIVER",
+   "developer": "MINTROCKET",
+   "released": "2023-06-28",
+   "tags": [
+    "像素風格",
+    "管理",
+    "休閒",
+    "冒險",
+    "放鬆",
+    "探索",
+    "單人",
+    "釣魚",
+    "水底",
+    "角色扮演",
+    "模擬",
+    "農場模擬"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/library_600x900.jpg?t=1791478061",
+   "min": 586,
+   "ach": [
+    15,
+    56
+   ]
+  },
+  "1928980": {
+   "name": "夜鶯傳說",
+   "nameEn": "Nightingale",
+   "developer": "Inflexion Games",
+   "released": "2024-02-21",
+   "tags": [
+    "開放世界生存工藝",
+    "生存",
+    "多人",
+    "開放世界",
+    "線上合作",
+    "建造",
+    "工藝",
+    "基地建設",
+    "合作",
+    "探索",
+    "冒險",
+    "角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928980/library_600x900.jpg?t=1769102593",
+   "min": 2804,
+   "ach": [
+    19,
+    28
+   ]
+  },
+  "1942280": {
+   "name": "Brotato",
+   "nameEn": "Brotato",
+   "developer": "Blobfish",
+   "released": "2023-06-23",
+   "tags": [
+    "類 Rogue",
+    "單人",
+    "彈幕",
+    "動作類 Rogue",
+    "單機合作",
+    "逆彈幕",
+    "多人",
+    "生存",
+    "競技場射擊",
+    "輕度 Rogue",
+    "科幻",
+    "值得重玩"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900.jpg?t=1797559420",
+   "min": 2956,
+   "ach": [
+    87,
+    200
+   ]
+  },
+  "1954420": {
+   "name": "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
+   "nameEn": "[Riichi City] × [Kaiji: Against All Rules] Collab Confirmed!",
+   "developer": "Formirai Co., Ltd.",
+   "released": "2022-09-08",
+   "tags": [
+    "色情內容",
+    "麻將",
+    "休閒",
+    "日本動畫",
+    "驚悚",
+    "卡牌遊戲",
+    "可愛",
+    "策略",
+    "恐怖",
+    "現代",
+    "即時策略",
+    "日系角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/library_600x900_tchinese.jpg?t=1796036574",
+   "min": 1959
+  },
+  "1974050": {
+   "name": "火炬之光：無限",
+   "nameEn": "Torchlight: Infinite",
+   "developer": "XD",
+   "released": "2023-05-10",
+   "tags": [
+    "角色扮演",
+    "砍殺",
+    "打寶",
+    "動作角色扮演",
+    "免費遊玩",
+    "多人",
+    "動作",
+    "冒險",
+    "迷宮探索",
+    "戰鬥",
+    "俯視視角",
+    "單人"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/72eb7825e1a0021cdb0df5ee625260c2f1e80d83/library_capsule.jpg?t=1794568224",
+   "min": 3063,
+   "ach": [
+    0,
+    43
+   ]
+  },
+  "2016590": {
+   "name": "Dark and Darker",
+   "nameEn": "Dark and Darker",
+   "developer": "IRONMACE",
+   "released": "2024-06-08",
+   "tags": [
+    "迷宮探索",
+    "多人",
+    "打寶",
+    "中世紀",
+    "撤離射擊",
+    "玩家對戰",
+    "角色扮演",
+    "線上合作",
+    "玩家合作",
+    "大逃殺",
+    "第一人稱視角",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/library_600x900.jpg?t=1791275491",
+   "min": 13646
+  },
+  "2066020": {
+   "name": "Soulstone Survivors",
+   "nameEn": "Soulstone Survivors",
+   "developer": "Game Smithing Limited",
+   "released": "2025-06-18",
+   "tags": [
+    "逆彈幕",
+    "動作類 Rogue",
+    "輕度 Rogue",
+    "彈幕",
+    "動作角色扮演",
+    "類 Rogue",
+    "工藝",
+    "角色扮演",
+    "砍殺",
+    "動作",
+    "單人",
+    "競分"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066020/06afc2aa62a70ad4a6cafcdc174872519fb3ed15/library_600x900.jpg?t=1795093252",
+   "min": 298,
+   "ach": [
+    36,
+    483
+   ]
+  },
+  "2126550": {
+   "name": "The Outlast Trials Playtest",
+   "nameEn": "The Outlast Trials Playtest",
+   "released": "2022-10-28",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126550/library_600x900.jpg?t=1666964651",
+   "min": 123
+  },
+  "2246340": {
+   "name": "Monster Hunter Wilds",
+   "nameEn": "Monster Hunter Wilds",
+   "developer": "CAPCOM Co., Ltd.",
+   "released": "2025-02-28",
+   "tags": [
+    "狩獵",
+    "動作",
+    "多人",
+    "線上合作",
+    "合作",
+    "自訂角色",
+    "開放世界",
+    "龍",
+    "第三人稱視角",
+    "動作角色扮演",
+    "戀愛模擬",
+    "冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1797310963",
+   "min": 4368,
+   "ach": [
+    35,
+    50
+   ]
+  },
+  "2351560": {
+   "name": "零號計劃2：天啟派對",
+   "nameEn": "Apocalypse Party",
+   "developer": "Breaker Games",
+   "released": "2023-12-01",
+   "tags": [
+    "休閒",
+    "單人",
+    "動作類 Rogue",
+    "線上合作",
+    "俯視視角射擊",
+    "彈幕",
+    "輕度 Rogue",
+    "清版射擊",
+    "類 Rogue",
+    "喪屍",
+    "俯視視角",
+    "卡通風格"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2351560/library_600x900.jpg?t=1748419582",
+   "min": 927,
+   "ach": [
+    26,
+    44
+   ]
+  },
+  "2357570": {
+   "name": "《鬥陣特攻®》",
+   "nameEn": "Overwatch®",
+   "developer": "Blizzard Entertainment, Inc.",
+   "released": "2023-08-11",
+   "tags": [
+    "免費遊玩",
+    "英雄射擊",
+    "第一人稱射擊",
+    "多人",
+    "團隊導向",
+    "第一人稱視角",
+    "第三人稱射擊",
+    "多人線上戰術競技",
+    "第三人稱視角",
+    "玩家對戰",
+    "競技",
+    "射擊"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/96206d8a524094c532be9312e4869862c7040b78/library_capsule_tchinese.jpg?t=1797461827",
+   "min": 6046,
+   "ach": [
+    82,
+    164
+   ]
+  },
+  "2436940": {
+   "name": "Sephiria",
+   "nameEn": "Sephiria",
+   "developer": "TEAM HORAY",
+   "released": "2026-07-31",
+   "tags": [
+    "動作類 Rogue",
+    "輕度 Rogue",
+    "類 Rogue",
+    "合作",
+    "庫存管理",
+    "像素風格",
+    "動作",
+    "角色扮演",
+    "戰鬥",
+    "可愛",
+    "單人",
+    "俯視視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/39159a42dadad75a754ba2321849b74c4e2c0b55/library_capsule.jpg?t=1795155791",
+   "min": 3044,
+   "ach": [
+    27,
+    27
+   ]
+  },
+  "2444750": {
+   "name": "夢之形",
+   "nameEn": "Shape of Dreams",
+   "developer": "Lizard Smoothie",
+   "released": "2025-09-11",
+   "tags": [
+    "動作類 Rogue",
+    "合作",
+    "玩家合作",
+    "砍殺",
+    "輕度 Rogue",
+    "俯視視角",
+    "動作",
+    "迷宮探索",
+    "多人線上戰術競技",
+    "3D",
+    "超現實",
+    "色彩鮮艷"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/7a873fb5c5416900f50152600b2f9cf582681c4e/library_capsule_tchinese.jpg?t=1790918045",
+   "min": 1981,
+   "ach": [
+    58,
+    93
+   ]
+  },
+  "2767030": {
+   "name": "漫威爭鋒",
+   "nameEn": "Marvel Rivals",
+   "developer": "NetEase Games",
+   "released": "2024-12-06",
+   "tags": [
+    "免費遊玩",
+    "多人",
+    "英雄射擊",
+    "第三人稱射擊",
+    "超級英雄",
+    "色情內容",
+    "玩家對戰",
+    "動作",
+    "團隊導向",
+    "競技",
+    "射擊",
+    "3D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1796983207",
+   "min": 210,
+   "ach": [
+    4,
+    49
+   ]
+  },
+  "2796010": {
+   "name": "小動物餐吧",
+   "nameEn": "Party Club",
+   "developer": "Lucid11 Interactive",
+   "released": "2025-03-17",
+   "tags": [
+    "單機合作",
+    "四人單機",
+    "可愛",
+    "動作",
+    "獨立",
+    "派對",
+    "烹飪",
+    "多人",
+    "單人",
+    "線上合作",
+    "搞笑",
+    "闔家"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2796010/93d2b09113303b36c6740643c855c2ef5f903cb9/library_capsule_tchinese.jpg?t=1787646860",
+   "min": 127,
+   "ach": [
+    3,
+    14
+   ]
+  },
+  "2868840": {
+   "name": "Slay the Spire 2",
+   "nameEn": "Slay the Spire 2",
+   "developer": "Mega Crit",
+   "released": "2026-03-06",
+   "tags": [
+    "類 Rogue",
+    "卡牌遊戲",
+    "牌組製作",
+    "合作",
+    "策略",
+    "多人",
+    "類 Rogue 牌組製作",
+    "回合制戰鬥",
+    "卡牌對戰",
+    "獨立",
+    "低容錯",
+    "輕度 Rogue"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
+   "min": 4522
+  },
+  "2904000": {
+   "name": "法術小隊",
+   "nameEn": "The Spell Brigade",
+   "developer": "Bolt Blaster Games",
+   "released": "2026-04-29",
+   "tags": [
+    "逆彈幕",
+    "線上合作",
+    "輕度 Rogue",
+    "彈幕",
+    "合作",
+    "動作類 Rogue",
+    "類 Rogue",
+    "多人",
+    "魔法",
+    "動作",
+    "俯視視角射擊",
+    "3D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/e54d8db4f178b6f632aaa38bdcbaebb9fd5b5d7e/library_capsule_tchinese.jpg?t=1797585306",
+   "min": 823,
+   "ach": [
+    65,
+    128
+   ]
+  },
+  "2956680": {
+   "name": "落逃之地 LORT",
+   "nameEn": "LORT",
+   "developer": "Big Distraction",
+   "released": "2026-01-21",
+   "tags": [
+    "動作類 Rogue",
+    "線上合作",
+    "第三人稱射擊",
+    "玩家合作",
+    "輕度 Rogue",
+    "類 Rogue",
+    "刷寶射擊",
+    "搞笑",
+    "第三人稱視角",
+    "3D",
+    "單人",
+    "程序生成"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956680/f3b81bb7eed661c3333cd4b1297e2f906e097060/library_capsule_tchinese.jpg?t=1796743157",
+   "min": 1081,
+   "ach": [
+    48,
+    88
+   ]
+  },
+  "3041230": {
+   "name": "Windrose",
+   "nameEn": "Windrose",
+   "developer": "Kraken Express",
+   "released": "2026-04-14",
+   "tags": [
+    "海盜",
+    "線上合作",
+    "開放世界生存工藝",
+    "生存",
+    "工藝",
+    "玩家合作",
+    "探索",
+    "海戰",
+    "建造",
+    "航海",
+    "開放世界",
+    "基地建設"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/a33ca1d700b9b82884a9d908c4ed078ba3a9e2ed/library_capsule.jpg?t=1797858743",
+   "min": 241
+  },
+  "3065170": {
+   "name": "Monster Hunter Wilds: Ascendance Beta test",
+   "nameEn": "Monster Hunter Wilds: Ascendance Beta test",
+   "released": "2026-12-11",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/98f73c3635471540b54b69ce386ff23a2ab8d6f4/library_capsule.jpg?t=1796956105",
+   "min": 154
+  },
+  "3178350": {
+   "name": "無雙深淵",
+   "nameEn": "WARRIORS: Abyss",
+   "developer": "KOEI TECMO GAMES CO., LTD.",
+   "released": "2025-02-13",
+   "tags": [
+    "動作",
+    "無雙",
+    "砍殺",
+    "動作類 Rogue",
+    "輕度 Rogue",
+    "動作角色扮演",
+    "角色扮演",
+    "武術",
+    "類 Rogue",
+    "歷史",
+    "單人",
+    "俯視視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178350/0b5f35c79224593e7d93c79f2ffb1d475b137223/library_600x900_tchinese.jpg?t=1775537715",
+   "min": 987,
+   "ach": [
+    29,
+    35
+   ]
+  },
+  "3218230": {
+   "name": "上古世紀編年史",
+   "nameEn": "ArcheAge Chronicles",
+   "developer": "XLGAMES",
+   "released": "2026-11-04",
+   "tags": [
+    "開放世界",
+    "MMORPG",
+    "動作角色扮演",
+    "探索",
+    "玩家合作",
+    "控制器",
+    "玩家對戰",
+    "角色扮演",
+    "動作",
+    "冒險",
+    "動作冒險",
+    "自選冒險體驗"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/library_600x900.jpg?t=1797498226",
+   "min": 7961
+  },
+  "3249650": {
+   "name": "Little Fighter 2 Remastered",
+   "nameEn": "Little Fighter 2 Remastered",
+   "developer": "Little Fighter Co Pty Ltd、Marti Wong",
+   "released": "2025-07-18",
+   "tags": [
+    "動作",
+    "2D 格鬥",
+    "街機",
+    "帶狀捲軸動作",
+    "2D",
+    "卡通",
+    "卡通風格",
+    "可愛",
+    "極簡主義",
+    "90 年代",
+    "老式",
+    "武術"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249650/c573c9083d0b0a6bab700184968bc6aa94a64fe1/library_600x900.jpg?t=1753761665",
+   "min": 247,
+   "ach": [
+    4,
+    83
+   ]
+  },
+  "3275270": {
+   "name": "Shape of Dreams: Prologue",
+   "nameEn": "Shape of Dreams: Prologue",
+   "developer": "Lizard Smoothie",
+   "released": "2024-11-12",
+   "tags": [
+    "動作",
+    "類 Rogue",
+    "動作類 Rogue",
+    "線上合作",
+    "迷宮探索",
+    "多人",
+    "探索",
+    "單人",
+    "輕度 Rogue",
+    "俯視視角",
+    "冒險",
+    "奇幻"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275270/74c3fde7cc7a8453156afe6f48e2230fef38ab3b/library_600x900.jpg?t=1754569075",
+   "min": 1511
+  },
+  "3405340": {
+   "name": "Megabonk",
+   "nameEn": "Megabonk",
+   "developer": "vedinad、Dani",
+   "released": "2025-09-19",
+   "tags": [
+    "逆彈幕",
+    "動作類 Rogue",
+    "類 Rogue",
+    "輕度 Rogue",
+    "獨立",
+    "彈幕",
+    "打寶",
+    "生存",
+    "動作",
+    "單人",
+    "像素風格",
+    "3D"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/82061d7868598ec310ee43f38122a5b3470f5c4f/library_capsule.jpg?t=1797631950",
+   "min": 1651,
+   "ach": [
+    104,
+    139
+   ]
+  },
+  "3478870": {
+   "name": "GeoGuessr Steam Edition",
+   "nameEn": "GeoGuessr Steam Edition",
+   "developer": "GeoGuessr",
+   "released": "2025-05-08",
+   "tags": [
+    "策略",
+    "多人",
+    "玩家對戰",
+    "探索",
+    "動作",
+    "競技",
+    "自然",
+    "線上合作",
+    "解謎",
+    "益智問答",
+    "派對遊戲",
+    "教育學習"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478870/5c1dfeac6425e5523d1e7533822367c74bf9524e/library_capsule.jpg?t=1795688647",
+   "min": 209,
+   "ach": [
+    3,
+    45
+   ]
+  },
+  "3513350": {
+   "name": "Wuthering Waves",
+   "nameEn": "Wuthering Waves",
+   "developer": "KURO GAMES",
+   "released": "2025-04-29",
+   "tags": [
+    "開放世界",
+    "日本動畫",
+    "免費遊玩",
+    "動作",
+    "劇情豐富",
+    "角色扮演",
+    "冒險",
+    "戰鬥",
+    "探索",
+    "3D",
+    "單人",
+    "第三人稱視角"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/c0d2a64aed5f4e0e6f24b64c12cf872baf1a2929/library_capsule_tchinese.jpg?t=1797895525",
+   "min": 1830
+  },
+  "3527290": {
+   "name": "PEAK",
+   "nameEn": "PEAK",
+   "developer": "Team PEAK",
+   "released": "2025-06-17",
+   "tags": [
+    "多人",
+    "線上合作",
+    "合作",
+    "冒險",
+    "物理",
+    "探索",
+    "第一人稱視角",
+    "歡樂",
+    "3D",
+    "程序生成",
+    "氛圍",
+    "動作類 Rogue"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg?t=1797261619",
+   "min": 497,
+   "ach": [
+    7,
+    64
+   ]
+  },
+  "3609080": {
+   "name": "星之救援者",
+   "nameEn": "StarSavior",
+   "developer": "Studiobside",
+   "released": "2025-12-11",
+   "tags": [
+    "角色扮演",
+    "色情內容",
+    "免費遊玩",
+    "回合制策略",
+    "日本動畫",
+    "回合制戰術",
+    "3D",
+    "奇幻",
+    "玩家合作",
+    "玩家對戰",
+    "女主人翁",
+    "選擇導向"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/96058b4d100252262825720217d47a0a9841a97b/library_capsule_tchinese.jpg?t=1794966045",
+   "min": 3338
+  },
+  "4001890": {
+   "name": "How to Fish",
+   "nameEn": "How to Fish",
+   "developer": "Dazed Games",
+   "released": "2026-08-20",
+   "tags": [
+    "多人",
+    "線上合作",
+    "合作",
+    "獨立",
+    "釣魚",
+    "射擊",
+    "第一人稱視角",
+    "物理",
+    "冒險",
+    "第一人稱射擊",
+    "自然",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/280684ffc5f512083f4e81a551df2b9ae3ff71db/library_capsule.jpg?t=1797504747",
+   "min": 814,
+   "ach": [
+    23,
+    31
+   ]
+  },
+  "4147820": {
+   "name": "你媽",
+   "nameEn": "Your Mom",
+   "developer": "Mom Game",
+   "released": "2025-12-26",
+   "tags": [
+    "裸露",
+    "Hentai",
+    "色情內容",
+    "模擬",
+    "日本動畫",
+    "休閒",
+    "可愛",
+    "女主人翁",
+    "3D",
+    "沉浸模擬",
+    "角色扮演",
+    "生活模擬"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4147820/985cb7eaf0273e748ae789a736b8b12d77d1702a/library_capsule_tchinese.jpg?t=1790923613",
+   "min": 3444,
+   "ach": [
+    12,
+    20
+   ]
+  },
+  "4227400": {
+   "name": "聖火守望者：共築防線",
+   "nameEn": "Sineus Arena Survivors",
+   "developer": "Sineus Games",
+   "released": "2026-06-23",
+   "tags": [
+    "逆彈幕",
+    "動作類 Rogue",
+    "類 Rogue",
+    "線上合作",
+    "合作",
+    "彈幕",
+    "打寶",
+    "塔防",
+    "競分",
+    "獨立",
+    "生存",
+    "動作"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4227400/1bb5ee4d54ec4beae33da0801582e4414dddc5e9/library_capsule_tchinese.jpg?t=1797542222",
+   "min": 379,
+   "ach": [
+    38,
+    139
+   ]
+  },
+  "4704690": {
+   "name": "MECCHA CHAMELEON",
+   "nameEn": "MECCHA CHAMELEON",
+   "developer": "lemorion_1224",
+   "released": "2026-06-10",
+   "tags": [
+    "多人",
+    "休閒",
+    "派對遊戲",
+    "搞笑",
+    "線上合作",
+    "隱藏物件",
+    "手繪",
+    "歡樂",
+    "潛行",
+    "色彩鮮艷",
+    "合作",
+    "獨立"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/ac3c3c6d61e772101de5f95ac08b425e1b878ca8/library_capsule.jpg?t=1789464996",
+   "min": 1205
+  }
+ },
  "library": [
   [
    251570,
@@ -758,6 +4524,7 @@
    123
   ]
  ],
- "req": "6afa8414a3b9",
- "syncedAt": "2026-12-22T09:10:22Z"
+ "error": "private",
+ "req": "f57b66cada6a",
+ "syncedAt": "2026-12-22T09:11:32Z"
 }
