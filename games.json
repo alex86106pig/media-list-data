@@ -86,7 +86,21 @@
    "tags": {}
   },
   "steamDates": true,
-  "steamMinHours": 2
+  "steamMinHours": 2,
+  "viewDefaults": {
+   "table": {
+    "sort": [
+     {
+      "key": "endDate",
+      "dir": -1
+     },
+     {
+      "key": "updatedAt",
+      "dir": -1
+     }
+    ]
+   }
+  }
  },
  "items": [
   {
