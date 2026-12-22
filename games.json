@@ -3,7 +3,28 @@
  "settings": {
   "steamLibrary": true,
   "steamAuto": true,
-  "steamSkip": []
+  "steamSkip": [],
+  "options": {
+   "status": [
+    "想玩",
+    "遊玩中",
+    "玩過",
+    "已破關",
+    "全成就"
+   ]
+  },
+  "optionColors": {
+   "status": {
+    "全成就": "orange",
+    "已破關": "pink",
+    "玩過": "green",
+    "遊玩中": "yellow",
+    "想玩": "blue"
+   }
+  },
+  "optionAlias": {
+   "status": {}
+  }
  },
  "items": [
   {
