@@ -4518,6 +4518,36 @@
     }
    ],
    "xuReview": "所有的錢都花在宣傳，然後因為宣傳跟照著漫畫演的關係，所有都早就知道Doom就是壞人，然而還要花電影一半的時間讓我們看Doom假裝跟大家一起當好人，他甚至也沒裝，單純李德一直為他辯解。90%的角色都只是在，什麼表現都沒有，頂多被分配至少講一句話，所有劇情都缺少鋪陳，剪接超亂，場景切換很突兀，角色到處瞬移。讓人失望透頂的電影。"
+  },
+  {
+   "id": "2ab167ffc02943bc732307090de08026",
+   "title": "來自遠方",
+   "status": "想看",
+   "tags": [
+    "戰鬥",
+    "奇幻"
+   ],
+   "cover": "https://image.tmdb.org/t/p/w342/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+   "category": "動畫",
+   "origin": "日本",
+   "popularity": "冷門",
+   "season": "第1季",
+   "premiere": "2026年10月",
+   "episodes": 24,
+   "minutes": 24,
+   "tmdb": "tv/329096",
+   "themes": [
+    {
+     "id": "b6f770557cce92a6adba4723a83180d5",
+     "kind": "片頭曲",
+     "title": "TVアニメ『彼方から』ノンクレジットオープニング映像",
+     "artist": "NBCUniversal Anime/Music",
+     "url": "https://www.youtube.com/watch?v=RbpGT6B6vVY",
+     "start": 0
+    }
+   ],
+   "createdAt": "2026-12-22T02:13:45.330Z",
+   "updatedAt": "2026-12-22T02:13:45.331Z"
   }
  ],
  "deleted": {}
