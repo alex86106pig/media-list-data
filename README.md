@@ -21,4 +21,4 @@ Settings → Secrets and variables → Actions：
 - `STEAM_ID`：17 位數 SteamID（或自訂網址名稱）
 - `STEAM_EXCLUDE`（選填）：不想出現在遊戲庫清單的 Steam 編號，用逗號分開
 
-不會存最後遊玩時間；遊戲庫清單要在網頁設定打開才會輸出。
+遊戲庫清單、遊玩日期（第一次與最近一次，只到日期）要在網頁設定打開才會輸出。

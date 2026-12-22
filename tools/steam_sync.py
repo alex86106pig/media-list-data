@@ -98,11 +98,37 @@ def owned(sid):
     return {g['appid']: g for g in d['response']['games']}
 
 
+def day(t):
+    return datetime.fromtimestamp(t, timezone(timedelta(hours=8))).strftime('%Y-%m-%d') if t and t > 86400 else None
+
+
+def play_dates(mine):
+    """{appid: (第一次, 最近一次)}，台灣時間、只到日期。第一次遊玩只有金鑰本人查得到，抓不到就留空"""
+    first = {}
+    try:
+        code, d = get('IPlayerService/ClientGetLastPlayedTimes/v1', key=KEY)
+        if code == 200: first = {g['appid']: g for g in d.get('response', {}).get('games', [])}
+    except Fail: pass
+    out = {}
+    for a, g in mine.items():
+        last, f = g.get('rtime_last_played', 0), first.get(a, {})
+        # 最近一次對不上，代表金鑰和 STEAM_ID 不是同一個帳號
+        out[a] = (day(f.get('first_playtime')) if f.get('last_playtime') == last else None, day(last))
+    return out
+
+
+def has_achievements(appid):
+    code, d = get('ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2', gameid=appid)
+    return code == 200 and bool(d.get('achievementpercentages', {}).get('achievements'))
+
+
 def achievements(sid, appid):
     """[已解鎖, 全部]；沒有成就回 None"""
     code, d = get('ISteamUserStats/GetPlayerAchievements/v1', key=KEY, steamid=sid, appid=appid)
-    if code == 403: raise Fail('private')
     if code == 401: raise Fail('bad-key')
+    # 沒有成就的遊戲，Steam 有時回 403 或 500，要另外查才分得出來
+    if (code == 403 or code >= 500) and not has_achievements(appid): return None
+    if code == 403: raise Fail('private')
     if code >= 500 or code == 429: raise Fail('network')
     a = d.get('playerstats', {}).get('achievements') or []
     return [sum(1 for x in a if x.get('achieved')), len(a)] if a else None
@@ -118,9 +144,12 @@ def main():
     out = {'version': 1, 'games': games}
     errors = []
 
+    dates = bool(db.get('settings', {}).get('steamDates'))
+    if not dates:
+        for g in games.values(): g.pop('first', None); g.pop('last', None)
     try:
         for a, m in metadata(appids).items() if appids else []:
-            keep = {k: games[a][k] for k in ('min', 'ach') if k in games[a]}
+            keep = {k: games[a][k] for k in ('min', 'ach', 'noAch', 'first', 'last') if k in games[a]}
             if a in games: games[a] = {**m, **keep}
     except Fail as e: errors.append(e.code)
 
@@ -134,6 +163,10 @@ def main():
         mine = owned(sid)
         for a in appids:
             if a in mine: games[a]['min'] = mine[a].get('playtime_forever', 0)
+        if dates:
+            for a, (f, l) in play_dates({a: mine[a] for a in appids if a in mine}).items():
+                if f: games[a]['first'] = f
+                if l: games[a]['last'] = l
         if show_library:
             lib = [[a, g.get('name') or str(a), g.get('playtime_forever', 0)] for a, g in mine.items()
                    if a not in EXCLUDE and g.get('playtime_forever', 0) >= least]
@@ -145,8 +178,8 @@ def main():
         with ThreadPoolExecutor(8) as ex:
             for a, r, err in ex.map(one, appids):
                 if err: errors.append(err)
-                elif r: games[a]['ach'] = r
-                else: games[a].pop('ach', None)
+                elif r: games[a]['ach'] = r; games[a].pop('noAch', None)
+                else: games[a].pop('ach', None); games[a]['noAch'] = True
     except Fail as e: errors.append(e.code)
 
     out['games'] = {str(a): games[a] for a in appids}
