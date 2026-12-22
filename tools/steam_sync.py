@@ -5,7 +5,7 @@
 - 不存最後遊玩時間和近兩週時數
 - 遊戲庫清單只有在網頁設定打開（games.json 的 settings.steamLibrary）時才輸出，並扣掉 STEAM_EXCLUDE
 """
-import json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import json, os, re, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -31,11 +31,12 @@ def get(path, **params):
                 return r.status, json.loads(r.read() or b'{}')
         except urllib.error.HTTPError as e:
             if e.code == 429 or e.code >= 500:
-                if attempt < 2: continue
+                if attempt < 2: time.sleep(4 * (attempt + 1)); continue   # Steam 限流時等一下再試
             try: body = json.loads(e.read() or b'{}')
             except ValueError: body = {}
             return e.code, body
         except (urllib.error.URLError, TimeoutError, ValueError):
+            time.sleep(1)
             if attempt == 2: raise Fail('network') from None   # 不帶原始錯誤，避免網址裡的金鑰進到紀錄
     raise Fail('network')
 
