@@ -688,12 +688,12 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252610/library_600x900.jpg?t=1795211899",
    "min": 366,
-   "first": "2025-05-27",
-   "last": "2025-06-03",
    "ach": [
     0,
     72
-   ]
+   ],
+   "first": "2025-05-27",
+   "last": "2025-06-03"
   },
   "257750": {
    "name": "Bloody Trapland",
@@ -2818,7 +2818,7 @@
     "擬真",
     "自訂角色"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule.jpg?t=1796672718",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule.jpg?t=1797940682",
    "min": 1339,
    "ach": [
     11,
@@ -3565,12 +3565,12 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420510/4fe4a46c533931695265008aa6158f947bb7ddde/library_600x900.jpg?t=1740642230",
    "min": 7233,
-   "first": "2023-08-24",
-   "last": "2024-11-16",
    "ach": [
     73,
     97
-   ]
+   ],
+   "first": "2023-08-24",
+   "last": "2024-11-16"
   },
   "2436940": {
    "name": "Sephiria",
@@ -3640,21 +3640,21 @@
     "打寶",
     "等角視角",
     "MMORPG",
-    "黑暗奇幻",
     "類魂",
+    "黑暗奇幻",
     "動作",
     "迷宮探索",
     "多人",
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797031047",
-   "min": 1983,
-   "first": "2026-12-12",
-   "last": "2026-12-22",
+   "min": 2291,
    "ach": [
-    18,
+    21,
     25
-   ]
+   ],
+   "first": "2026-12-12",
+   "last": "2026-12-23"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3955,12 +3955,12 @@
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380760/fad146b606344d049ae3f866fa9a4d5a4b9c9922/library_600x900.jpg?t=1760618110",
    "min": 948,
-   "first": "2026-04-22",
-   "last": "2026-07-29",
    "ach": [
     64,
     96
-   ]
+   ],
+   "first": "2026-04-22",
+   "last": "2026-07-29"
   },
   "3405340": {
    "name": "Megabonk",
@@ -4448,6 +4448,11 @@
    2439
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   2291
+  ],
+  [
    619820,
    "鐵鎚守衛英雄傳2",
    2268
@@ -4466,11 +4471,6 @@
    1169040,
    "奈斯啟示錄 Necesse",
    2052
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   1983
   ],
   [
    2444750,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-22T09:30:33Z"
+ "syncedAt": "2026-12-22T19:21:59Z"
 }
