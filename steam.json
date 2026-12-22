@@ -667,6 +667,34 @@
    "first": "2017-02-26",
    "last": "2025-09-07"
   },
+  "252610": {
+   "name": "Death Road to Canada",
+   "nameEn": "Death Road to Canada",
+   "developer": "Rocketcat Games、Madgarden",
+   "released": "2016-07-22",
+   "tags": [
+    "喪屍",
+    "像素風格",
+    "動作類 Rogue",
+    "單機合作",
+    "生存",
+    "類 Rogue",
+    "動作",
+    "獨立",
+    "自訂角色",
+    "歡樂",
+    "好評原聲帶",
+    "角色扮演"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252610/library_600x900.jpg?t=1795211899",
+   "min": 366,
+   "first": "2025-05-27",
+   "last": "2025-06-03",
+   "ach": [
+    0,
+    72
+   ]
+  },
   "257750": {
    "name": "Bloody Trapland",
    "nameEn": "Bloody Trapland",
@@ -3516,6 +3544,34 @@
    "first": "2024-04-14",
    "last": "2026-11-02"
   },
+  "2420510": {
+   "name": "HoloCure - Save the Fans!",
+   "nameEn": "HoloCure - Save the Fans!",
+   "developer": "KayAnimate",
+   "released": "2023-08-17",
+   "tags": [
+    "像素風格",
+    "逆彈幕",
+    "日本動畫",
+    "動作類 Rogue",
+    "彈幕",
+    "可愛",
+    "輕度 Rogue",
+    "2D",
+    "單人",
+    "動作",
+    "俯視視角射擊",
+    "休閒"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420510/4fe4a46c533931695265008aa6158f947bb7ddde/library_600x900.jpg?t=1740642230",
+   "min": 7233,
+   "first": "2023-08-24",
+   "last": "2024-11-16",
+   "ach": [
+    73,
+    97
+   ]
+  },
   "2436940": {
    "name": "Sephiria",
    "nameEn": "Sephiria",
@@ -3571,6 +3627,34 @@
    ],
    "first": "2025-09-12",
    "last": "2026-09-12"
+  },
+  "2694490": {
+   "name": "Path of Exile 2",
+   "nameEn": "Path of Exile 2",
+   "developer": "Grinding Gear Games",
+   "released": "2026-12-12",
+   "tags": [
+    "動作角色扮演",
+    "砍殺",
+    "角色扮演",
+    "打寶",
+    "等角視角",
+    "MMORPG",
+    "黑暗奇幻",
+    "類魂",
+    "動作",
+    "迷宮探索",
+    "多人",
+    "冒險"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797031047",
+   "min": 1983,
+   "first": "2026-12-12",
+   "last": "2026-12-22",
+   "ach": [
+    18,
+    25
+   ]
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3849,6 +3933,34 @@
    "noAch": true,
    "first": "2025-01-05",
    "last": "2025-01-18"
+  },
+  "3380760": {
+   "name": "2024: Mosaic Retrospective",
+   "nameEn": "2024: Mosaic Retrospective",
+   "developer": "Mark Ffrench",
+   "released": "2024-12-30",
+   "tags": [
+    "解謎",
+    "遞增",
+    "收集型平台",
+    "教育學習",
+    "2D",
+    "歷史",
+    "冷戰",
+    "放鬆",
+    "諧仿",
+    "超現實",
+    "休閒",
+    "諷刺"
+   ],
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380760/fad146b606344d049ae3f866fa9a4d5a4b9c9922/library_600x900.jpg?t=1760618110",
+   "min": 948,
+   "first": "2026-04-22",
+   "last": "2026-07-29",
+   "ach": [
+    64,
+    96
+   ]
   },
   "3405340": {
    "name": "Megabonk",
@@ -4871,6 +4983,6 @@
    123
   ]
  ],
- "req": "0dca3ff496c3",
- "syncedAt": "2026-12-22T09:27:53Z"
+ "req": "69524631978c",
+ "syncedAt": "2026-12-22T09:30:33Z"
 }
