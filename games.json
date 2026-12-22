@@ -2804,6 +2804,50 @@
    "updatedAt": "2026-12-22T09:11:36.440Z",
    "nameEn": "The Outlast Trials Playtest",
    "released": "2022-10-28"
+  },
+  {
+   "id": "steam-2420510",
+   "title": "HoloCure - Save the Fans!",
+   "steam": 2420510,
+   "steamFill": "HoloCure - Save the Fans!",
+   "createdAt": "2026-12-22T09:29:56.684Z",
+   "tags": [],
+   "platform": "PC",
+   "status": "玩過",
+   "updatedAt": "2026-12-22T09:29:56.684Z"
+  },
+  {
+   "id": "steam-2694490",
+   "title": "Path of Exile 2",
+   "steam": 2694490,
+   "steamFill": "Path of Exile 2",
+   "createdAt": "2026-12-22T09:29:56.684Z",
+   "tags": [],
+   "platform": "PC",
+   "status": "玩過",
+   "updatedAt": "2026-12-22T09:29:56.684Z"
+  },
+  {
+   "id": "steam-3380760",
+   "title": "2024: Mosaic Retrospective",
+   "steam": 3380760,
+   "steamFill": "2024: Mosaic Retrospective",
+   "createdAt": "2026-12-22T09:29:56.684Z",
+   "tags": [],
+   "platform": "PC",
+   "status": "玩過",
+   "updatedAt": "2026-12-22T09:29:56.684Z"
+  },
+  {
+   "id": "steam-252610",
+   "title": "Death Road to Canada",
+   "steam": 252610,
+   "steamFill": "Death Road to Canada",
+   "createdAt": "2026-12-22T09:29:56.684Z",
+   "tags": [],
+   "platform": "PC",
+   "status": "玩過",
+   "updatedAt": "2026-12-22T09:29:56.684Z"
   }
  ],
  "deleted": {}
