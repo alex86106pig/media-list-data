@@ -1,0 +1,35 @@
+# 用 IMDb 官方免費資料集（每日更新）同步評分到 media.json
+# 觸發：每天凌晨（台灣時間約 03:17）、media.json 有新作品時、或在 Actions 頁手動執行
+name: IMDb 評分同步
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  push:
+    branches: [main]
+    paths: [media.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: imdb
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 tools/imdb_sync.py
+      - name: 有變動才存
+        run: |
+          git add media.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'IMDb 評分同步 [skip ci]'
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 2))
+          done
+          exit 1
