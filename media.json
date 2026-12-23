@@ -5032,7 +5032,7 @@
   {
    "id": "43c70cd7c619801fa232eb6f5106574a",
    "createdAt": "2026-12-20T08:51:28.971Z",
-   "updatedAt": "2026-12-23T16:31:57.897Z",
+   "updatedAt": "2026-12-23T16:32:11.204Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-20",
@@ -5065,7 +5065,8 @@
    "imdbScore": 6.7,
    "imdbVotes": 201220,
    "imdbUpdatedAt": "2026-12-23",
-   "zhuScore": 7
+   "zhuScore": 7,
+   "zhuNote": "希望有完整版"
   },
   {
    "id": "2ab167ffc02943bc732307090de08026",
