@@ -4555,6 +4555,26 @@
    ],
    "createdAt": "2026-12-22T02:13:45.330Z",
    "updatedAt": "2026-12-22T02:13:45.331Z"
+  },
+  {
+   "id": "282a5aa54944a08dce85d0ac5daf30f4",
+   "title": "雷岡恩：黑暗星城",
+   "status": "想看",
+   "tags": [
+    "奇幻",
+    "懸疑"
+   ],
+   "category": "動畫電影",
+   "cover": "https://image.tmdb.org/t/p/w342/2UOL88AhAiy7NMu1efZzQR7Wfao.jpg",
+   "origin": "歐美",
+   "popularity": "普通",
+   "season": "全1部",
+   "premiere": "2026年12月",
+   "episodes": 1,
+   "minutes": 120,
+   "tmdb": "movie/940009",
+   "createdAt": "2026-12-23T04:36:43.627Z",
+   "updatedAt": "2026-12-23T04:36:43.630Z"
   }
  ],
  "deleted": {}
