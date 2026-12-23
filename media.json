@@ -182,7 +182,7 @@
    "gallery": {
     "fields": [
      "category",
-     "season",
+     "endDate",
      "xuScore",
      "zhuScore"
     ],
