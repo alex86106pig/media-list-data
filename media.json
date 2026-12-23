@@ -264,7 +264,11 @@
      "url": "https://www.youtube.com/watch?v=ry9Mlnj3lnc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt31976125",
+   "imdbScore": 7.5,
+   "imdbVotes": 456,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f370cd7c6198045b109cd45dac2cb7f",
@@ -300,7 +304,11 @@
      "url": "https://www.youtube.com/watch?v=bP9yvQKl02Q",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt33472011",
+   "imdbScore": 7.7,
+   "imdbVotes": 843,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "39070cd7c61980169195fb189ac8dcd9",
@@ -329,7 +337,11 @@
      "url": "https://www.youtube.com/watch?v=tN_1OM5BGws",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt32550889",
+   "imdbScore": 8.3,
+   "imdbVotes": 10081,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c6198056bf18dee08af89a8e",
@@ -362,7 +374,11 @@
      "url": "https://www.youtube.com/watch?v=qRcfxfHvdes",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt23139038",
+   "imdbScore": 8.5,
+   "imdbVotes": 11748,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f670cd7c61980868f99c3df4f00bce8",
@@ -390,7 +406,11 @@
      "url": "https://www.youtube.com/watch?v=1l3iLpOiSHQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2861424",
+   "imdbScore": 9.0,
+   "imdbVotes": 720927,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "39070cd7c6198000923ceb43727dd37f",
@@ -419,7 +439,11 @@
      "url": "https://www.youtube.com/watch?v=YJJSdQldxtM",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt31889371",
+   "imdbScore": 7.7,
+   "imdbVotes": 8354,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c61980d18516cfd3e25dfadc",
@@ -444,7 +468,11 @@
      "url": "https://www.youtube.com/watch?v=9N1xDowNWSo",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt31806037",
+   "imdbScore": 8.1,
+   "imdbVotes": 324061,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f670cd7c61980929aecd75a7598c538",
@@ -472,7 +500,11 @@
      "url": "https://www.youtube.com/watch?v=66VnOdk6oto",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5753856",
+   "imdbScore": 8.7,
+   "imdbVotes": 572557,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980668fc7d56c066a4d3b",
@@ -500,7 +532,11 @@
      "url": "https://www.youtube.com/watch?v=N79bSihoRUk",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt32536168",
+   "imdbScore": 7.9,
+   "imdbVotes": 7716,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980ae8553ef51a32f05ab",
@@ -538,7 +574,11 @@
      "url": "https://www.youtube.com/watch?v=ZWvFR00t-NE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt21030032",
+   "imdbScore": 8.3,
+   "imdbVotes": 18996,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ef70cd7c6198078b506de3f1b8b26ce",
@@ -566,7 +606,11 @@
      "url": "https://www.youtube.com/watch?v=yBm4K00SMEk",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt3032476",
+   "imdbScore": 9.0,
+   "imdbVotes": 883993,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ef70cd7c619804fb531df10ec680ee9",
@@ -594,7 +638,11 @@
      "url": "https://www.youtube.com/watch?v=ilfYnhXD-bE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0903747",
+   "imdbScore": 9.5,
+   "imdbVotes": 2718572,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980c8bdbdd51f5547c530",
@@ -622,7 +670,11 @@
      "url": "https://www.youtube.com/watch?v=jdB-2YgI7Bw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt15686254",
+   "imdbScore": 8.2,
+   "imdbVotes": 12008,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f470cd7c61980c89fdccfa6041e36b1",
@@ -641,7 +693,11 @@
    "minutes": 60,
    "premiere": "2023年10月",
    "title": "PLUTO冥王",
-   "cover": "covers/2f470cd7c61980c89fdccfa6041e36b1.webp"
+   "cover": "covers/2f470cd7c61980c89fdccfa6041e36b1.webp",
+   "imdb": "tt26737616",
+   "imdbScore": 8.1,
+   "imdbVotes": 22202,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f470cd7c6198033b618c9ac98fea73e",
@@ -669,7 +725,11 @@
      "url": "https://www.youtube.com/watch?v=A0ajIeNqHVI",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt6660498",
+   "imdbScore": 7.6,
+   "imdbVotes": 37941,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c619801cb0fef5ea5b1d9afb",
@@ -698,7 +758,11 @@
      "url": "https://www.youtube.com/watch?v=do8EmK-XoAg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt32612521",
+   "imdbScore": 8.0,
+   "imdbVotes": 18026,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c61980c1b1c4db7779e50525",
@@ -727,7 +791,11 @@
      "url": "https://www.youtube.com/watch?v=oHs-XfeUjIU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt35636155",
+   "imdbScore": 7.4,
+   "imdbVotes": 655,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2fc70cd7c619808485b7cefb9e68930f",
@@ -752,7 +820,11 @@
      "url": "https://www.youtube.com/watch?v=gtDC6VtAk8c",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt10954274",
+   "imdbScore": 7.5,
+   "imdbVotes": 3949,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2fc70cd7c619801d845dec1d9db4bd95",
@@ -767,7 +839,11 @@
    "minutes": 10,
    "premiere": "2024年7月",
    "title": "哎咕島消失的舔甜歌姬",
-   "cover": "covers/2fc70cd7c619801d845dec1d9db4bd95.webp"
+   "cover": "covers/2fc70cd7c619801d845dec1d9db4bd95.webp",
+   "imdb": "tt32898183",
+   "imdbScore": 7.9,
+   "imdbVotes": 32,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "34870cd7c619803892f7c1c0d3fc8f20",
@@ -785,7 +861,11 @@
      "url": "https://www.youtube.com/watch?v=6i0a7RDPkM8",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0944947",
+   "imdbScore": 9.2,
+   "imdbVotes": 2694746,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "35870cd7c61980feac58d4e0ab14395e",
@@ -793,7 +873,11 @@
    "updatedAt": "2026-08-10T01:24:31.386Z",
    "status": "考慮看",
    "origin": "日本",
-   "title": "GNOSIA"
+   "title": "GNOSIA",
+   "imdb": "tt34852231",
+   "imdbScore": 7.3,
+   "imdbVotes": 897,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198093afbef5011eb3a548",
@@ -824,7 +908,11 @@
      "url": "https://www.youtube.com/watch?v=YGOX7Tj0dMY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt13718450",
+   "imdbScore": 8.3,
+   "imdbVotes": 18136,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980039f07e5abd2321cd2",
@@ -865,7 +953,11 @@
      "url": "https://www.youtube.com/watch?v=DScR3LonMFA",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9522300",
+   "imdbScore": 8.5,
+   "imdbVotes": 32996,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980f9ad12eeecf2d8c642",
@@ -906,7 +998,11 @@
      "url": "https://www.youtube.com/watch?v=Q-0s23Wu4QI",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt7222086",
+   "imdbScore": 8.3,
+   "imdbVotes": 23102,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198050a768efd82c159938",
@@ -947,7 +1043,11 @@
      "url": "https://www.youtube.com/watch?v=1XT3x16sJE0",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5897304",
+   "imdbScore": 8.5,
+   "imdbVotes": 74299,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980f5aeedf61a3de1d583",
@@ -978,7 +1078,11 @@
      "url": "https://www.youtube.com/watch?v=nPJhLiqv8Jc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5370118",
+   "imdbScore": 7.8,
+   "imdbVotes": 23413,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980f18207ff0c800f0c67",
@@ -1009,7 +1113,11 @@
      "url": "https://www.youtube.com/watch?v=YoeP9w5UIlg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0388629",
+   "imdbScore": 9.0,
+   "imdbVotes": 374929,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980ad97aef755bf7e7a3c",
@@ -1041,7 +1149,11 @@
      "url": "https://www.youtube.com/watch?v=zVgKnfN9i34",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0409591",
+   "imdbScore": 8.4,
+   "imdbVotes": 178904,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980f3be8dcec6081df461",
@@ -1084,7 +1196,11 @@
      "url": "https://www.youtube.com/watch?v=gqsMJ1wezOY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0988818",
+   "imdbScore": 8.7,
+   "imdbVotes": 22919,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c6198035a82be29bd20acf01",
@@ -1123,7 +1239,11 @@
      "url": "https://www.youtube.com/watch?v=MCYm453CE6Y",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2098220",
+   "imdbScore": 9.0,
+   "imdbVotes": 211547,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c619806ebdbfdb4c5778e916",
@@ -1153,7 +1273,11 @@
      "url": "https://www.youtube.com/watch?v=asyT-N1Ip70",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt21621494",
+   "imdbScore": 8.1,
+   "imdbVotes": 15843,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f370cd7c61980ee9b65c094340b6593",
@@ -1186,7 +1310,11 @@
      "url": "https://www.youtube.com/watch?v=qUk1ZoCGqsA",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2098308",
+   "imdbScore": 8.3,
+   "imdbVotes": 4798,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c61980b5928fc6a2e826a5c8",
@@ -1225,7 +1353,11 @@
      "url": "https://www.youtube.com/watch?v=cKoB_R3paik",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt7836688",
+   "imdbScore": 8.1,
+   "imdbVotes": 3686,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c619800498a1c69c6ae4e8cc",
@@ -1265,7 +1397,11 @@
      "url": "https://www.youtube.com/watch?v=5MdJDg5dJq0",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt8225204",
+   "imdbScore": 8.1,
+   "imdbVotes": 4119,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "34870cd7c61980708629c8074cf14f1b",
@@ -1304,7 +1440,11 @@
      "url": "https://www.youtube.com/watch?v=Yny1Z5v7A2c",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9054354",
+   "imdbScore": 7.1,
+   "imdbVotes": 1965,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "35f70cd7c619801bad75c78d8e7d72ba",
@@ -1335,7 +1475,11 @@
      "url": "https://www.youtube.com/watch?v=tujQOScrVR4",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0133240",
+   "imdbScore": 7.2,
+   "imdbVotes": 152337,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "38870cd7c61980d189f4e656b3e43040",
@@ -1365,7 +1509,11 @@
      "url": "https://www.youtube.com/watch?v=h4VJGNNSQnw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt12590266",
+   "imdbScore": 8.3,
+   "imdbVotes": 146145,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "43b70cd7c6198055b00fe3f7758b6f64",
@@ -1394,7 +1542,11 @@
      "url": "https://www.youtube.com/watch?v=0yFhWmSGYOU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt43691412",
+   "imdbScore": 7.1,
+   "imdbVotes": 507,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c619802badd7cb645bfc728e",
@@ -1424,7 +1576,11 @@
      "url": "https://www.youtube.com/watch?v=2obv0DHuhu4",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt4574334",
+   "imdbScore": 8.6,
+   "imdbVotes": 1764086,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980da8c6be8e0d2e18558",
@@ -1456,7 +1612,11 @@
      "url": "https://www.youtube.com/watch?v=YOIJOJsUkUg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt13706018",
+   "imdbScore": 8.2,
+   "imdbVotes": 67102,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "31370cd7c61980bcbcf5c5c9038f56fd",
@@ -1489,7 +1649,11 @@
      "url": "https://www.youtube.com/watch?v=xXQNdUpCQzw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1305826",
+   "imdbScore": 8.7,
+   "imdbVotes": 138616,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "31b70cd7c61980808a69f230dfdd6a9f",
@@ -1522,7 +1686,11 @@
      "url": "https://www.youtube.com/watch?v=NT_xceS621Q",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0206512",
+   "imdbScore": 8.2,
+   "imdbVotes": 129724,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619801b8a2fe25988d60638",
@@ -1555,7 +1723,11 @@
      "url": "https://www.youtube.com/watch?v=ChukpOHfAI8",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt21975436",
+   "imdbScore": 8.2,
+   "imdbVotes": 35481,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980d1bae3c887b69d9073",
@@ -1587,7 +1759,11 @@
      "url": "https://www.youtube.com/watch?v=Wb-EeKm497o",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt3398540",
+   "imdbScore": 8.7,
+   "imdbVotes": 58616,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "43b70cd7c6198008ba73ed63995de4ac",
@@ -1619,7 +1795,11 @@
      "url": "https://www.youtube.com/watch?v=YpFweSMfEYs",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt22084616",
+   "imdbScore": 7.8,
+   "imdbVotes": 435707,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "36070cd7c61980a1a4fdf2ee1c130690",
@@ -1653,7 +1833,11 @@
      "url": "https://www.youtube.com/watch?v=nbpkxGkb_4w",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt29623480",
+   "imdbScore": 8.1,
+   "imdbVotes": 245454,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "33470cd7c61980208988d39835ce47a7",
@@ -1689,7 +1873,11 @@
      "url": "https://www.youtube.com/watch?v=6UF_qprQiu0",
      "start": 59
     }
-   ]
+   ],
+   "imdb": "tt38268282",
+   "imdbScore": 9.3,
+   "imdbVotes": 33875,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42e70cd7c6198001a82be3f5eea872db",
@@ -1723,7 +1911,11 @@
      "url": "https://www.youtube.com/watch?v=g2qteuFPdZQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt10676052",
+   "imdbScore": 6.8,
+   "imdbVotes": 313067,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42370cd7c61980acb66ccf7c569d8b68",
@@ -1755,7 +1947,11 @@
      "url": "https://www.youtube.com/watch?v=yV_76cm2BWU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9140554",
+   "imdbScore": 8.2,
+   "imdbVotes": 506409,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42d70cd7c6198044b337eaef471dee27",
@@ -1788,7 +1984,11 @@
      "url": "https://www.youtube.com/watch?v=8-Jzgp1jNiQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt20969586",
+   "imdbScore": 7.1,
+   "imdbVotes": 326452,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42d70cd7c6198043a943ce01f7ef9e29",
@@ -1820,7 +2020,11 @@
      "url": "https://www.youtube.com/watch?v=Z6sfzLzqREw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt14513804",
+   "imdbScore": 5.6,
+   "imdbVotes": 205110,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42b70cd7c61980dfa4e9d199aa1aa040",
@@ -1852,7 +2056,11 @@
      "url": "https://www.youtube.com/watch?v=OYy81a5K6Jo",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt6263850",
+   "imdbScore": 7.5,
+   "imdbVotes": 611744,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42770cd7c6198071aa6be27a41a11eb4",
@@ -1884,7 +2092,11 @@
      "url": "https://www.youtube.com/watch?v=MH4uuWITmgY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1877832",
+   "imdbScore": 7.9,
+   "imdbVotes": 806060,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "42370cd7c619800c906fc402c1dec214",
@@ -1916,7 +2128,11 @@
      "url": "https://www.youtube.com/watch?v=kXORoQZLZ2M",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt6791350",
+   "imdbScore": 7.9,
+   "imdbVotes": 499551,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "41e70cd7c619806ea3fae4620deb7bda",
@@ -1948,7 +2164,11 @@
      "url": "https://www.youtube.com/watch?v=odZTmtqL8Z8",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9419884",
+   "imdbScore": 6.8,
+   "imdbVotes": 574245,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "41b70cd7c61980dfa804e452a98a65ce",
@@ -1981,7 +2201,11 @@
      "url": "https://www.youtube.com/watch?v=b5cchtusa0w",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt35538033",
+   "imdbScore": 7.4,
+   "imdbVotes": 204156,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "41b70cd7c61980719d67c639fac8db75",
@@ -2013,7 +2237,11 @@
      "url": "https://www.youtube.com/watch?v=PDmE1thmRFI",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt10872600",
+   "imdbScore": 8.1,
+   "imdbVotes": 1099194,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3f870cd7c61980aba98ff5875662ea5a",
@@ -2046,7 +2274,11 @@
      "url": "https://www.youtube.com/watch?v=yV_76cm2BWU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9140554",
+   "imdbScore": 8.2,
+   "imdbVotes": 506409,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "40b70cd7c61980dbb8c4f7babacf38d5",
@@ -2079,7 +2311,11 @@
      "url": "https://www.youtube.com/watch?v=-WjCo0IgNgc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1872194",
+   "imdbScore": 7.4,
+   "imdbVotes": 226457,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "39070cd7c61980579b34ee1142b9cfe3",
@@ -2113,7 +2349,11 @@
      "url": "https://www.youtube.com/watch?v=E1fSjs1bA04",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt37532356",
+   "imdbScore": 7.6,
+   "imdbVotes": 4896,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c619808eaf94c7d96c0517c3",
@@ -2145,7 +2385,11 @@
      "url": "https://www.youtube.com/watch?v=eoSDzpU5XVE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt6320628",
+   "imdbScore": 7.3,
+   "imdbVotes": 691456,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "38770cd7c619807e8f5df47efe476030",
@@ -2180,7 +2424,11 @@
      "url": "https://www.youtube.com/watch?v=VDGG9zi53rQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5607616",
+   "imdbScore": 8.3,
+   "imdbVotes": 101687,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3a370cd7c61980c783e5f904157f5aa9",
@@ -2214,7 +2462,11 @@
      "url": "https://www.youtube.com/watch?v=UKcJqQqiXq0",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt13293588",
+   "imdbScore": 8.2,
+   "imdbVotes": 68393,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c61980d79c67c7ec6bf8e8c9",
@@ -2246,7 +2498,11 @@
      "url": "https://www.youtube.com/watch?v=F_mhWxOjxp4",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt4154796",
+   "imdbScore": 8.4,
+   "imdbVotes": 1525171,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c619806b86f4f999914f57ff",
@@ -2278,7 +2534,11 @@
      "url": "https://www.youtube.com/watch?v=IVTCGE0359U",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt4154664",
+   "imdbScore": 6.7,
+   "imdbVotes": 682490,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c619804e9ddbf55e74aaed8c",
@@ -2310,7 +2570,11 @@
      "url": "https://www.youtube.com/watch?v=E8nxMWr2sr4",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5095030",
+   "imdbScore": 7.0,
+   "imdbVotes": 515550,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c6198063be1ee79cc8bb4dde",
@@ -2342,7 +2606,11 @@
      "url": "https://www.youtube.com/watch?v=a10dXUS3ch0",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt4154756",
+   "imdbScore": 8.4,
+   "imdbVotes": 1438547,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3ed70cd7c619800d830dc3df63f61caa",
@@ -2374,7 +2642,11 @@
      "url": "https://www.youtube.com/watch?v=zlCWHebx0oc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1825683",
+   "imdbScore": 7.3,
+   "imdbVotes": 938143,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3d670cd7c61980538ceaf0c491ad9a2e",
@@ -2406,7 +2678,11 @@
      "url": "https://www.youtube.com/watch?v=G22gUee8ijU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt3501632",
+   "imdbScore": 7.9,
+   "imdbVotes": 927081,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3cd70cd7c61980698eceee10cc59ba67",
@@ -2438,7 +2714,11 @@
      "url": "https://www.youtube.com/watch?v=I42Y1bl5uXs",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2250912",
+   "imdbScore": 7.4,
+   "imdbVotes": 853674,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3cd70cd7c61980d2b634e3aca4ba48b5",
@@ -2470,7 +2750,11 @@
      "url": "https://www.youtube.com/watch?v=Isl7vY5FjAE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt3896198",
+   "imdbScore": 7.6,
+   "imdbVotes": 858522,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3cd70cd7c619805ea9d4cdcc05fb6547",
@@ -2502,7 +2786,11 @@
      "url": "https://www.youtube.com/watch?v=O6Gkdme2bck",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1211837",
+   "imdbScore": 7.5,
+   "imdbVotes": 910088,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3c470cd7c6198037a445d3993d2bc55f",
@@ -2534,7 +2822,11 @@
      "url": "https://www.youtube.com/watch?v=tvNEBzNj_TE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt3498820",
+   "imdbScore": 7.8,
+   "imdbVotes": 964342,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3c470cd7c6198072bcfff58556a42d39",
@@ -2568,7 +2860,11 @@
      "url": "https://www.youtube.com/watch?v=O_5NwVy8L5M",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0478970",
+   "imdbScore": 7.2,
+   "imdbVotes": 805278,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3be70cd7c61980f78c13e11475db25b2",
@@ -2600,7 +2896,11 @@
      "url": "https://www.youtube.com/watch?v=cVq4zJ1WbaQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2395427",
+   "imdbScore": 7.3,
+   "imdbVotes": 1039704,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b870cd7c6198010aa9fdee8cc512d78",
@@ -2632,7 +2932,11 @@
      "url": "https://www.youtube.com/watch?v=9jtTYm4Yi30",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1843866",
+   "imdbScore": 7.7,
+   "imdbVotes": 1002795,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b870cd7c619802a9591edce05d00c0a",
@@ -2664,7 +2968,11 @@
      "url": "https://www.youtube.com/watch?v=GBp1Y-LoObs",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2015381",
+   "imdbScore": 8.0,
+   "imdbVotes": 1398720,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b170cd7c619805eabecc49f296fcf23",
@@ -2696,7 +3004,11 @@
      "url": "https://www.youtube.com/watch?v=F1Y5fg7l1PI",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1300854",
+   "imdbScore": 7.1,
+   "imdbVotes": 995879,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b870cd7c61980019816dac9051cac6b",
@@ -2729,7 +3041,11 @@
      "url": "https://www.youtube.com/watch?v=Bd6F2UOjOI8",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1981115",
+   "imdbScore": 6.7,
+   "imdbVotes": 802475,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b070cd7c61980ef9d9fde189e6a04b7",
@@ -2763,7 +3079,11 @@
      "url": "https://www.youtube.com/watch?v=II21X3AZTUE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0458339",
+   "imdbScore": 6.9,
+   "imdbVotes": 1001256,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b070cd7c6198020b032ddfa8e8f6d45",
@@ -2797,7 +3117,11 @@
      "url": "https://www.youtube.com/watch?v=cVq4zJ1WbaQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0848228",
+   "imdbScore": 8.0,
+   "imdbVotes": 1602296,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b070cd7c61980b885b8cae5754c5103",
@@ -2831,7 +3155,11 @@
      "url": "https://www.youtube.com/watch?v=s5Cf2J64Xmk",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0371746",
+   "imdbScore": 7.9,
+   "imdbVotes": 1266001,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b070cd7c619805ba743d93e6bd5ae5d",
@@ -2865,7 +3193,11 @@
      "url": "https://www.youtube.com/watch?v=xRQnJyP77tY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1228705",
+   "imdbScore": 6.9,
+   "imdbVotes": 969972,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "3b070cd7c619806599d0e45dfa541fde",
@@ -2899,7 +3231,11 @@
      "url": "https://www.youtube.com/watch?v=tTNC_8nCJdo",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt0800369",
+   "imdbScore": 7.0,
+   "imdbVotes": 996043,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "38e70cd7c619804a91d7dfc49aa90c3b",
@@ -2923,7 +3259,11 @@
    "premiere": "2026年6月",
    "zhuScore": 6,
    "title": "母性本能：德州奪胎案",
-   "cover": "covers/38e70cd7c619804a91d7dfc49aa90c3b.webp"
+   "cover": "covers/38e70cd7c619804a91d7dfc49aa90c3b.webp",
+   "imdb": "tt42863533",
+   "imdbScore": 7.2,
+   "imdbVotes": 13964,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2fc70cd7c61980b9a7f4f8dc9771d3e3",
@@ -2959,7 +3299,11 @@
      "url": "https://www.youtube.com/watch?v=LKMw0hBDBUw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt14134550",
+   "imdbScore": 8.3,
+   "imdbVotes": 8671,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "38870cd7c619800492b4d97323e1c8eb",
@@ -2994,7 +3338,11 @@
      "url": "https://www.youtube.com/watch?v=DNZUKm0ApEM",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1979376",
+   "imdbScore": 7.6,
+   "imdbVotes": 335296,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "38870cd7c61980f2b421d0bd3225fabc",
@@ -3030,7 +3378,11 @@
      "url": "https://www.youtube.com/watch?v=DwuJeGYlYyw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt15789038",
+   "imdbScore": 7.0,
+   "imdbVotes": 172373,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619805fa55ecfb038f31cbf",
@@ -3066,7 +3418,11 @@
      "url": "https://www.youtube.com/watch?v=CWZ0lTUs5Mk",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt32600395",
+   "imdbScore": 7.6,
+   "imdbVotes": 9758,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "31f70cd7c619808a9cd2fb189039b931",
@@ -3101,7 +3457,11 @@
      "url": "https://www.youtube.com/watch?v=T2rvU_G8TKo",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt27610198",
+   "imdbScore": 8.1,
+   "imdbVotes": 23952,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f470cd7c61980469a3ae9ddd4015565",
@@ -3137,7 +3497,11 @@
      "url": "https://www.youtube.com/watch?v=a8dgNdJVluc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt33044444",
+   "imdbScore": 8.4,
+   "imdbVotes": 8174,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198097bd18faf1ce9b1c05",
@@ -3172,7 +3536,11 @@
      "url": "https://www.youtube.com/watch?v=Xr032EhUDPw",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt12343534",
+   "imdbScore": 8.5,
+   "imdbVotes": 229483,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980bb8a79cb67639f2d11",
@@ -3206,7 +3574,11 @@
      "url": "https://www.youtube.com/watch?v=v8bZVdTgXoY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt12343534",
+   "imdbScore": 8.5,
+   "imdbVotes": 229483,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980ddaff6df77e404a7be",
@@ -3242,7 +3614,11 @@
      "url": "https://www.youtube.com/watch?v=C0BG3B7aksU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt22248376",
+   "imdbScore": 8.9,
+   "imdbVotes": 88854,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "33b70cd7c6198092a82afe6f55f843b5",
@@ -3274,7 +3650,11 @@
      "url": "https://www.youtube.com/watch?v=jeRu6h4XbUU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt38984207",
+   "imdbScore": 7.1,
+   "imdbVotes": 1029,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198029b766ee32ced318b4",
@@ -3310,7 +3690,11 @@
      "url": "https://www.youtube.com/watch?v=l2j1qM7gx54",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5626028",
+   "imdbScore": 8.2,
+   "imdbVotes": 130884,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198033a42ed43a862107df",
@@ -3334,7 +3718,11 @@
    "premiere": "2025年12月",
    "zhuScore": 7,
    "title": "黑白大廚-S2",
-   "cover": "covers/2ee70cd7c6198033a42ed43a862107df.webp"
+   "cover": "covers/2ee70cd7c6198033a42ed43a862107df.webp",
+   "imdb": "tt33040785",
+   "imdbScore": 8.5,
+   "imdbVotes": 5517,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198040aba7eb61f1e7d36c",
@@ -3371,7 +3759,11 @@
      "url": "https://www.youtube.com/watch?v=Kw3935PH01E",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2948356",
+   "imdbScore": 8.0,
+   "imdbVotes": 656281,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980389c31d6445ccbffb4",
@@ -3406,7 +3798,11 @@
      "url": "https://www.youtube.com/watch?v=Yd8kUoB72xU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt17158756",
+   "imdbScore": 8.3,
+   "imdbVotes": 10110,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198090946ce2e61eb663e9",
@@ -3442,7 +3838,11 @@
      "url": "https://www.youtube.com/watch?v=LmZD-TU96q4",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt30472557",
+   "imdbScore": 8.3,
+   "imdbVotes": 75766,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198068b552c1c1901b5900",
@@ -3476,7 +3876,11 @@
      "url": "https://www.youtube.com/watch?v=dFlDRhvM4L0",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt13616990",
+   "imdbScore": 8.3,
+   "imdbVotes": 116743,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980508f33eb84094372b3",
@@ -3511,7 +3915,11 @@
      "url": "https://www.youtube.com/watch?v=fE9trKOuT3Q",
      "start": 9
     }
-   ]
+   ],
+   "imdb": "tt13293588",
+   "imdbScore": 8.2,
+   "imdbVotes": 68393,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980698d94c5c49f390d02",
@@ -3546,7 +3954,11 @@
      "url": "https://www.youtube.com/watch?v=Nw_XzGZ35As",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt30217403",
+   "imdbScore": 8.3,
+   "imdbVotes": 61338,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619801f9233ec5c884acb05",
@@ -3582,7 +3994,11 @@
      "url": "https://www.youtube.com/watch?v=tIhL2KHVdgE",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt5607616",
+   "imdbScore": 8.3,
+   "imdbVotes": 101687,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980dca23ed85136ccb543",
@@ -3618,7 +4034,11 @@
      "url": "https://www.youtube.com/watch?v=DJOf0XtVpkI",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt32820897",
+   "imdbScore": 8.3,
+   "imdbVotes": 93134,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198080b893c183866eadce",
@@ -3654,7 +4074,11 @@
      "url": "https://www.youtube.com/watch?v=s7FgdaGOw9s",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt36988358",
+   "imdbScore": 8.7,
+   "imdbVotes": 31399,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619801780a3cb0e122f0af9",
@@ -3689,7 +4113,11 @@
      "url": "https://www.youtube.com/watch?v=YxzIwX5g_eY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt16311594",
+   "imdbScore": 7.6,
+   "imdbVotes": 407894,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ef70cd7c61980d7bfa2cb91208ef9e0",
@@ -3724,7 +4152,11 @@
      "url": "https://www.youtube.com/watch?v=YaZbrXAs5Wg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt10919420",
+   "imdbScore": 7.9,
+   "imdbVotes": 786844,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619805ab84ec0adb54b6488",
@@ -3759,7 +4191,11 @@
      "url": "https://www.youtube.com/watch?v=S2IOrt-n2fc",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1355642",
+   "imdbScore": 9.1,
+   "imdbVotes": 263985,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980caa0eadc0549722f56",
@@ -3793,7 +4229,11 @@
      "url": "https://www.youtube.com/watch?v=XqD0oCHLIF8",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt21209876",
+   "imdbScore": 8.5,
+   "imdbVotes": 126239,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f570cd7c61980e29d35c4d98c600b90",
@@ -3818,7 +4258,11 @@
    "premiere": "2025年2月",
    "zhuScore": 7,
    "title": "童話故事下集",
-   "cover": "covers/2f570cd7c61980e29d35c4d98c600b90.webp"
+   "cover": "covers/2f570cd7c61980e29d35c4d98c600b90.webp",
+   "imdb": "tt34896296",
+   "imdbScore": 7.1,
+   "imdbVotes": 666,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ef70cd7c619806bbfa2fb911fe6a2a5",
@@ -3854,7 +4298,11 @@
      "url": "https://www.youtube.com/watch?v=E2Rj2gQAyPA",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt11126994",
+   "imdbScore": 9.0,
+   "imdbVotes": 464735,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198066b587d6c5ea438922",
@@ -3889,7 +4337,11 @@
      "url": "https://www.youtube.com/watch?v=PgBvV9ofjmA",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt21030032",
+   "imdbScore": 8.3,
+   "imdbVotes": 18996,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980b9a15ed30da7af5133",
@@ -3912,7 +4364,11 @@
    "premiere": "2024年9月",
    "zhuScore": 8,
    "title": "黑白大廚",
-   "cover": "covers/2ee70cd7c61980b9a15ed30da7af5133.webp"
+   "cover": "covers/2ee70cd7c61980b9a15ed30da7af5133.webp",
+   "imdb": "tt33040785",
+   "imdbScore": 8.5,
+   "imdbVotes": 5517,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198083b824f6c52d9a3679",
@@ -3949,7 +4405,11 @@
      "url": "https://www.youtube.com/watch?v=dnHpo1CVbLg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt31711040",
+   "imdbScore": 7.8,
+   "imdbVotes": 25725,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "30670cd7c61980c2849cce0ac2cc1491",
@@ -3984,7 +4444,11 @@
      "url": "https://www.youtube.com/watch?v=B9BbpW-zTeQ",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt22022452",
+   "imdbScore": 7.5,
+   "imdbVotes": 265451,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198070a73dd72e85f7b2d2",
@@ -4019,7 +4483,11 @@
      "url": "https://www.youtube.com/watch?v=x1FV6IrjZCY",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt9335498",
+   "imdbScore": 8.5,
+   "imdbVotes": 243816,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198035a36bdda448e930f8",
@@ -4056,7 +4524,11 @@
      "url": "https://www.youtube.com/watch?v=OIBODIPC_8Y",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt22248376",
+   "imdbScore": 8.9,
+   "imdbVotes": 88854,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980258abfc93dbbef6e10",
@@ -4080,7 +4552,11 @@
    "premiere": "2021年10月",
    "zhuScore": 4,
    "title": "沙丘",
-   "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp"
+   "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
+   "imdb": "tt1160419",
+   "imdbScore": 8.0,
+   "imdbVotes": 1125719,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980b58570d3d050f4b85e",
@@ -4104,7 +4580,11 @@
    "premiere": "2023年4月",
    "zhuScore": 6,
    "title": "超級瑪利歐兄弟電影版",
-   "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp"
+   "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
+   "imdb": "tt6718170",
+   "imdbScore": 7.0,
+   "imdbVotes": 305940,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980cb8db7cd33f2ed5649",
@@ -4141,7 +4621,11 @@
      "url": "https://www.youtube.com/watch?v=8OkpRK2_gVs",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2560140",
+   "imdbScore": 9.1,
+   "imdbVotes": 767514,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c61980e395aded66347cdfab",
@@ -4176,7 +4660,11 @@
      "url": "https://www.youtube.com/watch?v=v-x_9-PZ3lM",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt27445004",
+   "imdbScore": 7.2,
+   "imdbVotes": 2156,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198087a7a4d9bc5d29d346",
@@ -4211,7 +4699,11 @@
      "url": "https://www.youtube.com/watch?v=cW8VLC9nnTo",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt1517268",
+   "imdbScore": 6.7,
+   "imdbVotes": 713813,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c619808ebb2ad0549c3921e9",
@@ -4236,7 +4728,11 @@
    "premiere": "2023年7月",
    "zhuScore": 8,
    "title": "奧本海默",
-   "cover": "covers/2f070cd7c619808ebb2ad0549c3921e9.webp"
+   "cover": "covers/2f070cd7c619808ebb2ad0549c3921e9.webp",
+   "imdb": "tt15398776",
+   "imdbScore": 8.2,
+   "imdbVotes": 1120724,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619807d8e63c69ccd4bdc65",
@@ -4270,7 +4766,11 @@
      "url": "https://www.youtube.com/watch?v=yebNIHKAC4A",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt14205554",
+   "imdbScore": 7.4,
+   "imdbVotes": 147805,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2f070cd7c6198017b039f7b014c3e048",
@@ -4293,7 +4793,11 @@
    "premiere": "2024年6月",
    "zhuScore": 8,
    "title": "誰偷了垃圾桶",
-   "cover": "covers/2f070cd7c6198017b039f7b014c3e048.webp"
+   "cover": "covers/2f070cd7c6198017b039f7b014c3e048.webp",
+   "imdb": "tt26548265",
+   "imdbScore": 8.3,
+   "imdbVotes": 88495,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198055b702e3e917f44aeb",
@@ -4316,7 +4820,11 @@
    "premiere": "2024年4月",
    "zhuScore": 7.5,
    "title": "馴鹿寶貝",
-   "cover": "covers/2ee70cd7c6198055b702e3e917f44aeb.webp"
+   "cover": "covers/2ee70cd7c6198055b702e3e917f44aeb.webp",
+   "imdb": "tt13649112",
+   "imdbScore": 7.7,
+   "imdbVotes": 199639,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619802d9a7ec840e2726667",
@@ -4339,7 +4847,11 @@
    "premiere": "2023年12月",
    "zhuScore": 6,
    "title": "單身即地獄-S3",
-   "cover": "covers/2ee70cd7c619802d9a7ec840e2726667.webp"
+   "cover": "covers/2ee70cd7c619802d9a7ec840e2726667.webp",
+   "imdb": "tt16283666",
+   "imdbScore": 7.3,
+   "imdbVotes": 4800,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198090bca2f7570fcac699",
@@ -4374,7 +4886,11 @@
      "url": "https://www.youtube.com/watch?v=bvWRMAU6V-c",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2953050",
+   "imdbScore": 7.2,
+   "imdbVotes": 304982,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c619806f8a8ce5a5689e068d",
@@ -4398,7 +4914,11 @@
    "premiere": "2021年2月",
    "zhuScore": 8,
    "title": "三人要守密兩人得死去",
-   "cover": "covers/2ee70cd7c619806f8a8ce5a5689e068d.webp"
+   "cover": "covers/2ee70cd7c619806f8a8ce5a5689e068d.webp",
+   "imdb": "tt9698442",
+   "imdbScore": 7.2,
+   "imdbVotes": 99256,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198082aa93e08a57c97be5",
@@ -4432,7 +4952,11 @@
      "url": "https://www.youtube.com/watch?v=ApXoWvfEYVU",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt4633694",
+   "imdbScore": 8.4,
+   "imdbVotes": 830200,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c6198064bbbcf6f78c6fef8f",
@@ -4467,7 +4991,11 @@
      "url": "https://www.youtube.com/watch?v=A0azOIk0Kvg",
      "start": 0
     }
-   ]
+   ],
+   "imdb": "tt2380307",
+   "imdbScore": 8.4,
+   "imdbVotes": 739406,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ee70cd7c61980cb92c5ef39486b156a",
@@ -4490,7 +5018,11 @@
    "premiere": "2017年1月",
    "zhuScore": 9,
    "title": "關鍵少數",
-   "cover": "covers/2ee70cd7c61980cb92c5ef39486b156a.webp"
+   "cover": "covers/2ee70cd7c61980cb92c5ef39486b156a.webp",
+   "imdb": "tt4846340",
+   "imdbScore": 7.8,
+   "imdbVotes": 297398,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "43c70cd7c619801fa232eb6f5106574a",
@@ -4523,7 +5055,11 @@
      "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g",
      "start": 6
     }
-   ]
+   ],
+   "imdb": "tt21357150",
+   "imdbScore": 6.7,
+   "imdbVotes": 201220,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "2ab167ffc02943bc732307090de08026",
@@ -4553,7 +5089,11 @@
     }
    ],
    "createdAt": "2026-12-22T02:13:45.330Z",
-   "updatedAt": "2026-12-22T02:13:45.331Z"
+   "updatedAt": "2026-12-22T02:13:45.331Z",
+   "imdb": "tt43691315",
+   "imdbScore": 6.6,
+   "imdbVotes": 56,
+   "imdbUpdatedAt": "2026-12-23"
   },
   {
    "id": "282a5aa54944a08dce85d0ac5daf30f4",
@@ -4573,7 +5113,11 @@
    "minutes": 120,
    "tmdb": "movie/940009",
    "createdAt": "2026-12-23T04:36:43.627Z",
-   "updatedAt": "2026-12-23T04:36:43.630Z"
+   "updatedAt": "2026-12-23T04:36:43.630Z",
+   "imdb": "tt18270542",
+   "imdbScore": 7.4,
+   "imdbVotes": 15021,
+   "imdbUpdatedAt": "2026-12-23"
   }
  ],
  "deleted": {}
