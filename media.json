@@ -409,7 +409,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 720927,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -610,7 +610,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 883993,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -762,7 +762,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18026,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 374929,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -1245,7 +1245,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 211547,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -1960,7 +1960,7 @@
   {
    "id": "42d70cd7c6198044b337eaef471dee27",
    "createdAt": "2026-12-05T15:14:17.115Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-23T15:11:27.459Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-05",
@@ -1978,7 +1978,7 @@
    "premiere": "2025年5月",
    "zhuScore": 8.1,
    "title": "雷霆特攻隊",
-   "cover": "covers/42d70cd7c6198044b337eaef471dee27.webp",
+   "cover": "https://image.tmdb.org/t/p/w342/lmiHB63P5YDqRIzOdiQWpU3qLBq.jpg",
    "themes": [
     {
      "id": "f4d42a0334eef809c047bd7f182f7241",
@@ -1992,7 +1992,8 @@
    "imdb": "tt20969586",
    "imdbScore": 7.1,
    "imdbVotes": 326452,
-   "imdbUpdatedAt": "2026-12-23"
+   "imdbUpdatedAt": "2026-12-23",
+   "tmdb": "movie/986056"
   },
   {
    "id": "42d70cd7c6198043a943ce01f7ef9e29",
@@ -2576,7 +2577,7 @@
     }
    ],
    "imdb": "tt5095030",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 515550,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -2974,7 +2975,7 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1398720,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -3123,7 +3124,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1602296,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -3237,7 +3238,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 996043,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -3384,7 +3385,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172373,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -3765,7 +3766,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 656281,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -4304,7 +4305,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 464735,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -4558,7 +4559,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1125719,
    "imdbUpdatedAt": "2026-12-23"
   },
@@ -4586,7 +4587,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 305940,
    "imdbUpdatedAt": "2026-12-23"
   },
