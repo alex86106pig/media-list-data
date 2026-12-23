@@ -3582,8 +3582,8 @@
     "輕度 Rogue",
     "類 Rogue",
     "合作",
-    "庫存管理",
     "像素風格",
+    "庫存管理",
     "動作",
     "角色扮演",
     "戰鬥",
@@ -3648,13 +3648,13 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 2534,
+   "min": 2641,
    "ach": [
     22,
     25
    ],
    "first": "2026-12-12",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -4433,14 +4433,14 @@
    2744
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   2641
+  ],
+  [
    440900,
    "Conan Exiles Enhanced",
    2628
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   2534
   ],
   [
    593600,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-23T13:51:31Z"
+ "syncedAt": "2026-12-23T22:58:41Z"
 }
