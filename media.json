@@ -182,11 +182,12 @@
    "gallery": {
     "fields": [
      "category",
+     "season",
      "endDate",
      "xuScore",
      "zhuScore"
     ],
-    "cardW": 210,
+    "cardW": 280,
     "layout": "v",
     "sort": [
      {
@@ -1960,7 +1961,7 @@
   {
    "id": "42d70cd7c6198044b337eaef471dee27",
    "createdAt": "2026-12-05T15:14:17.115Z",
-   "updatedAt": "2026-12-23T15:11:27.459Z",
+   "updatedAt": "2026-12-23T15:11:29.645Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-12-05",
@@ -1978,7 +1979,7 @@
    "premiere": "2025年5月",
    "zhuScore": 8.1,
    "title": "雷霆特攻隊",
-   "cover": "https://image.tmdb.org/t/p/w342/lmiHB63P5YDqRIzOdiQWpU3qLBq.jpg",
+   "cover": "covers/42d70cd7c6198044b337eaef471dee27-my09t6rb.webp",
    "themes": [
     {
      "id": "f4d42a0334eef809c047bd7f182f7241",
