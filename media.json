@@ -3,57 +3,57 @@
  "settings": {
   "optionColors": {
    "status": {
-    "超想看": "red",
-    "想看": "blue",
-    "考慮看": "gray",
-    "想推坑": "pink",
-    "觀看中": "yellow",
+    "已看完": "green",
     "棄坑中": "purple",
-    "已看完": "green"
+    "觀看中": "yellow",
+    "想推坑": "pink",
+    "考慮看": "gray",
+    "想看": "blue",
+    "超想看": "red"
    },
    "category": {
-    "動畫": "yellow",
-    "劇": "blue",
-    "實境秀": "purple",
+    "電影": "green",
     "動畫電影": "red",
-    "電影": "green"
+    "實境秀": "purple",
+    "劇": "blue",
+    "動畫": "yellow"
    },
    "origin": {
-    "日本": "blue",
-    "歐美": "yellow",
-    "韓國": "green",
-    "台灣": "purple",
+    "印度": "default",
     "中國": "red",
-    "印度": "default"
+    "台灣": "purple",
+    "韓國": "green",
+    "歐美": "yellow",
+    "日本": "blue"
    },
    "popularity": {
-    "霸權": "red",
-    "有名": "blue",
+    "冷門": "gray",
     "普通": "green",
-    "冷門": "gray"
+    "有名": "blue",
+    "霸權": "red"
    },
    "tags": {
-    "熱血": "red",
-    "奇幻": "blue",
-    "運動": "purple",
-    "劇情": "yellow",
-    "日常": "brown",
-    "戀愛": "pink",
-    "搞笑": "green",
-    "洋蔥": "purple",
-    "治癒": "orange",
-    "致鬱": "default",
-    "溫腥": "pink",
-    "戰鬥": "brown",
-    "音樂": "green",
-    "異世界": "blue",
-    "經費": "yellow",
-    "懸疑": "gray",
-    "勵志": "orange",
-    "實境": "default",
-    "英雄": "brown",
+    "血腥": "red",
     "恐怖": "purple",
-    "血腥": "red"
+    "英雄": "brown",
+    "實境": "default",
+    "勵志": "orange",
+    "懸疑": "gray",
+    "經費": "yellow",
+    "異世界": "blue",
+    "音樂": "green",
+    "戰鬥": "brown",
+    "溫腥": "pink",
+    "致鬱": "default",
+    "治癒": "orange",
+    "洋蔥": "purple",
+    "搞笑": "green",
+    "戀愛": "pink",
+    "日常": "brown",
+    "劇情": "yellow",
+    "運動": "purple",
+    "奇幻": "blue",
+    "熱血": "red"
    }
   },
   "siteTitle": "Our Media List",
@@ -221,6 +221,13 @@
      }
     }
    }
+  },
+  "optionAlias": {
+   "status": {},
+   "category": {},
+   "origin": {},
+   "popularity": {},
+   "tags": {}
   }
  },
  "items": [
