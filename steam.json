@@ -3648,9 +3648,9 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 2291,
+   "min": 2534,
    "ach": [
-    21,
+    22,
     25
    ],
    "first": "2026-12-12",
@@ -4438,6 +4438,11 @@
    2628
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   2534
+  ],
+  [
    593600,
    "PixARK",
    2533
@@ -4446,11 +4451,6 @@
    424370,
    "Wolcen: Lords of Mayhem",
    2439
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   2291
   ],
   [
    619820,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-23T06:03:18Z"
+ "syncedAt": "2026-12-23T13:51:31Z"
 }
