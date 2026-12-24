@@ -3021,7 +3021,7 @@
   {
    "id": "3b870cd7c61980019816dac9051cac6b",
    "createdAt": "2026-08-10T00:44:37.975Z",
-   "updatedAt": "2026-12-24T17:49:59.588Z",
+   "updatedAt": "2026-12-24T17:50:09.821Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-08",
@@ -3053,7 +3053,9 @@
    "imdb": "tt1981115",
    "imdbScore": 6.7,
    "imdbVotes": 802598,
-   "imdbUpdatedAt": "2026-12-24"
+   "imdbUpdatedAt": "2026-12-24",
+   "zhuReview": "珍好煩。索爾媽媽死了。洛基跟索爾有些有趣的互動，他死那邊我有感動，但果然是假的XD",
+   "zhuScore": 7
   },
   {
    "id": "3b070cd7c61980ef9d9fde189e6a04b7",
