@@ -409,7 +409,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 720962,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -610,7 +610,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 884088,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -762,7 +762,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18032,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 374953,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -1245,7 +1245,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 211564,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -2577,7 +2577,7 @@
     }
    ],
    "imdb": "tt5095030",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 515650,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -2975,7 +2975,7 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1398856,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -3124,7 +3124,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1602569,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -3238,7 +3238,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 996185,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -3273,7 +3273,7 @@
   {
    "id": "2fc70cd7c61980b9a7f4f8dc9771d3e3",
    "createdAt": "2026-02-03T00:44:21.133Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-24T11:28:06.480Z",
    "season": "全1季+廣播劇+劇場版",
    "episodes": 13,
    "startDate": "2026-06-05",
@@ -3308,7 +3308,8 @@
    "imdb": "tt14134550",
    "imdbScore": 8.3,
    "imdbVotes": 8672,
-   "imdbUpdatedAt": "2026-12-24"
+   "imdbUpdatedAt": "2026-12-24",
+   "zhuReview": "每次看這種伏筆都好好收好了的劇都好爽~"
   },
   {
    "id": "38870cd7c619800492b4d97323e1c8eb",
@@ -3385,7 +3386,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172390,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -3766,7 +3767,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 656315,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -4305,7 +4306,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 464767,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -4559,7 +4560,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1126533,
    "imdbUpdatedAt": "2026-12-24"
   },
@@ -4587,7 +4588,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 305966,
    "imdbUpdatedAt": "2026-12-24"
   },
