@@ -3648,7 +3648,7 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 2641,
+   "min": 2761,
    "ach": [
     22,
     25
@@ -4090,7 +4090,7 @@
     "女主人翁",
     "選擇導向"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/96058b4d100252262825720217d47a0a9841a97b/library_capsule_tchinese.jpg?t=1794966045",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/96058b4d100252262825720217d47a0a9841a97b/library_capsule_tchinese.jpg?t=1798098390",
    "min": 3338,
    "noAch": true,
    "first": "2026-03-20",
@@ -4428,14 +4428,14 @@
    2804
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   2761
+  ],
+  [
    1672970,
    "Minecraft Dungeons",
    2744
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   2641
   ],
   [
    440900,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-23T22:58:41Z"
+ "syncedAt": "2026-12-24T13:56:19Z"
 }
