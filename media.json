@@ -1924,7 +1924,7 @@
   {
    "id": "42370cd7c61980acb66ccf7c569d8b68",
    "createdAt": "2026-11-25T07:44:36.875Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-24T18:59:09.137Z",
    "season": "第2季",
    "episodes": 6,
    "startDate": "2026-11-22",
@@ -1937,7 +1937,7 @@
    "xuNote": "第一集跟最後一集好看，沒辦法掩蓋整部的一堆缺點",
    "xuScore": 7,
    "popularity": "有名",
-   "category": "電影",
+   "category": "劇",
    "minutes": 50,
    "premiere": "2023年10月",
    "title": "洛基-S2",
@@ -3477,7 +3477,7 @@
   {
    "id": "2f470cd7c61980469a3ae9ddd4015565",
    "createdAt": "2026-01-26T09:10:04.584Z",
-   "updatedAt": "2026-12-24T18:56:07.368Z",
+   "updatedAt": "2026-12-24T18:56:09.700Z",
    "season": "全1季",
    "episodes": 25,
    "startDate": "2026-04-11",
@@ -3498,7 +3498,7 @@
    "premiere": "2024年10月",
    "zhuScore": 9,
    "title": "地。-關於地球的運動-",
-   "cover": "https://image.tmdb.org/t/p/w342/s1a9CYX3hUiDLzkyodZL3eCZzkC.jpg",
+   "cover": "covers/2f470cd7c61980469a3ae9ddd4015565-my1x9ylu.webp",
    "themes": [
     {
      "id": "b643586ab7732f5aa0b43f3cc0907baf",
