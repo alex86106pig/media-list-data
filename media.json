@@ -3477,9 +3477,9 @@
   {
    "id": "2f470cd7c61980469a3ae9ddd4015565",
    "createdAt": "2026-01-26T09:10:04.584Z",
-   "updatedAt": "2026-12-24T18:55:24.945Z",
+   "updatedAt": "2026-12-24T18:56:07.368Z",
    "season": "全1季",
-   "episodes": 24,
+   "episodes": 25,
    "startDate": "2026-04-11",
    "zhuNote": "歌超級好聽，每過大事件OP都會有變化也很棒，可以看到歷史的殘酷與掙扎，一群想要改變未來的人",
    "endDate": "2026-05-02",
@@ -3494,11 +3494,11 @@
    "xuScore": 9,
    "popularity": "有名",
    "category": "動畫",
-   "minutes": 23,
+   "minutes": 25,
    "premiere": "2024年10月",
    "zhuScore": 9,
-   "title": "地-關於地球的運動",
-   "cover": "covers/2f470cd7c61980469a3ae9ddd4015565.webp",
+   "title": "地。-關於地球的運動-",
+   "cover": "https://image.tmdb.org/t/p/w342/s1a9CYX3hUiDLzkyodZL3eCZzkC.jpg",
    "themes": [
     {
      "id": "b643586ab7732f5aa0b43f3cc0907baf",
@@ -3512,7 +3512,8 @@
    "imdb": "tt33044444",
    "imdbScore": 8.4,
    "imdbVotes": 8177,
-   "imdbUpdatedAt": "2026-12-24"
+   "imdbUpdatedAt": "2026-12-24",
+   "tmdb": "tv/204635"
   },
   {
    "id": "2ee70cd7c6198097bd18faf1ce9b1c05",
