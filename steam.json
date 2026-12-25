@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "可製作模組"
+    "第一人稱視角"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -3648,7 +3648,7 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 2995,
+   "min": 3025,
    "ach": [
     23,
     25
@@ -4415,7 +4415,7 @@
   [
    2694490,
    "Path of Exile 2",
-   2995
+   3025
   ],
   [
    1942280,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-24T22:57:44Z"
+ "syncedAt": "2026-12-25T06:02:50Z"
 }
