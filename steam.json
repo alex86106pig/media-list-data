@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "第一人稱視角"
+    "可製作模組"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -1229,8 +1229,8 @@
     "角色扮演",
     "模擬",
     "農業",
-    "沙盒",
     "工藝",
+    "沙盒",
     "獨立",
     "建造"
    ],
@@ -3068,8 +3068,8 @@
     "工藝",
     "線上合作",
     "玩家合作",
-    "建造",
     "沙盒",
+    "建造",
     "自訂角色",
     "玩家對戰"
    ],
@@ -3388,7 +3388,7 @@
     "俯視視角",
     "單人"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/72eb7825e1a0021cdb0df5ee625260c2f1e80d83/library_capsule.jpg?t=1794568224",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/72eb7825e1a0021cdb0df5ee625260c2f1e80d83/library_capsule.jpg?t=1798186659",
    "min": 3063,
    "ach": [
     0,
@@ -3648,9 +3648,9 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 3025,
+   "min": 3330,
    "ach": [
-    23,
+    24,
     25
    ],
    "first": "2026-12-12",
@@ -3675,7 +3675,7 @@
     "射擊",
     "3D"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1796983207",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1798186226",
    "min": 210,
    "ach": [
     4,
@@ -4403,6 +4403,11 @@
    3338
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   3330
+  ],
+  [
    1974050,
    "火炬之光：無限",
    3063
@@ -4411,11 +4416,6 @@
    2436940,
    "Sephiria",
    3044
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   3025
   ],
   [
    1942280,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-25T06:02:50Z"
+ "syncedAt": "2026-12-25T13:50:18Z"
 }
