@@ -152,8 +152,8 @@
     "格鬥",
     "快節奏",
     "極簡主義",
-    "競技",
     "派對遊戲",
+    "競技",
     "多人",
     "街機"
    ],
@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "可製作模組"
+    "第一人稱視角"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -2969,8 +2969,8 @@
     "動作",
     "狩獵",
     "線上合作",
-    "自訂角色",
     "角色扮演",
+    "自訂角色",
     "多人",
     "動作角色扮演",
     "合作",
@@ -3728,8 +3728,8 @@
     "回合制戰鬥",
     "卡牌對戰",
     "獨立",
-    "低容錯",
-    "輕度 Rogue"
+    "輕度 Rogue",
+    "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
    "min": 4522,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-25T13:50:18Z"
+ "syncedAt": "2026-12-26T13:07:09Z"
 }
