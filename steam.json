@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "第一人稱視角"
+    "可製作模組"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -3643,8 +3643,8 @@
     "類魂",
     "黑暗奇幻",
     "多人",
-    "動作",
     "迷宮探索",
+    "動作",
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-26T13:07:09Z"
+ "syncedAt": "2026-12-26T21:52:01Z"
 }
