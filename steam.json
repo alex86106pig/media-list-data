@@ -2280,8 +2280,8 @@
     "動作",
     "自訂角色",
     "砍殺",
-    "多人",
     "狩獵",
+    "多人",
     "合作",
     "日系角色扮演",
     "角色扮演",
@@ -3648,7 +3648,7 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 3586,
+   "min": 3602,
    "ach": [
     24,
     25
@@ -4380,7 +4380,7 @@
   [
    2694490,
    "Path of Exile 2",
-   3586
+   3602
   ],
   [
    1487390,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-27T22:18:39Z"
+ "syncedAt": "2026-12-28T06:39:09Z"
 }
