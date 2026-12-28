@@ -2812,8 +2812,8 @@
     "戰鬥",
     "鮮血",
     "暴力",
-    "動作角色扮演",
     "氛圍",
+    "動作角色扮演",
     "恐怖",
     "擬真",
     "自訂角色"
@@ -3643,18 +3643,18 @@
     "類魂",
     "黑暗奇幻",
     "多人",
-    "迷宮探索",
     "動作",
+    "迷宮探索",
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 3602,
+   "min": 4040,
    "ach": [
     24,
     25
    ],
    "first": "2026-12-12",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3732,10 +3732,10 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4522,
+   "min": 4523,
    "noAch": true,
    "first": "2026-03-06",
-   "last": "2026-12-12"
+   "last": "2026-12-28"
   },
   "2904000": {
    "name": "法術小隊",
@@ -4355,7 +4355,7 @@
   [
    2868840,
    "Slay the Spire 2",
-   4522
+   4523
   ],
   [
    552500,
@@ -4373,14 +4373,14 @@
    4284
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   4040
+  ],
+  [
    275850,
    "No Man's Sky 無人深空",
    3991
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   3602
   ],
   [
    1487390,
@@ -4984,5 +4984,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-28T06:39:09Z"
+ "syncedAt": "2026-12-28T22:30:11Z"
 }
