@@ -1812,11 +1812,12 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T09:13:28.816Z",
+   "updatedAt": "2026-12-29T09:13:34.303Z",
    "nameEn": "Apocalypse Party",
    "developer": "Breaker Games",
    "released": "2023-12-01",
-   "xuScore": 6.5
+   "xuScore": 6.5,
+   "xuNote": "普普"
   },
   {
    "id": "steam-315460",
