@@ -556,10 +556,11 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "updatedAt": "2026-12-29T09:14:29.700Z",
    "nameEn": "ELDEN RING",
    "developer": "FromSoftware, Inc.",
-   "released": "2022-02-25"
+   "released": "2022-02-25",
+   "xuScore": 9.5
   },
   {
    "id": "steam-2357570",
