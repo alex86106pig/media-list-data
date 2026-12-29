@@ -2150,10 +2150,11 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "updatedAt": "2026-12-29T06:23:28.436Z",
    "nameEn": "Factorio",
    "developer": "Wube Software LTD.",
-   "released": "2020-08-14"
+   "released": "2020-08-14",
+   "xuScore": 5
   },
   {
    "id": "steam-730",
