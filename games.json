@@ -645,11 +645,12 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T05:37:31.530Z",
+   "updatedAt": "2026-12-29T05:37:45.677Z",
    "nameEn": "Slay the Spire 2",
    "developer": "Mega Crit",
    "released": "2026-03-06",
-   "xuScore": 9
+   "xuScore": 9,
+   "xuNote": "卡牌肉鴿天花板"
   },
   {
    "id": "steam-552500",
