@@ -1751,15 +1751,17 @@
    "createdAt": "2026-12-22T09:10:59.758Z",
    "tags": [
     "競速",
-    "多人"
+    "多人",
+    "休閒"
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T09:12:51.096Z",
+   "updatedAt": "2026-12-29T09:13:16.267Z",
    "nameEn": "You Suck at Parking® - Complete Edition",
    "developer": "Happy Volcano",
    "released": "2022-09-14",
-   "xuScore": 9
+   "xuScore": 9,
+   "xuNote": "超好玩的小品"
   },
   {
    "id": "steam-3178350",
