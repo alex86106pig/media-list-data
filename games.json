@@ -1025,11 +1025,12 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T06:24:49.115Z",
+   "updatedAt": "2026-12-29T06:25:17.972Z",
    "nameEn": "Heroes of Hammerwatch II",
    "developer": "Crackshell",
    "released": "2025-01-15",
-   "xuScore": 7.5
+   "xuScore": 7.5,
+   "xuNote": "有趣，但太農"
   },
   {
    "id": "steam-304050",
