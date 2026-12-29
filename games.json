@@ -694,12 +694,12 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T07:45:50.596Z",
+   "updatedAt": "2026-12-29T08:52:27.953Z",
    "nameEn": "Warhammer: Vermintide 2",
    "developer": "Fatshark",
    "released": "2018-03-09",
    "xuScore": 9,
-   "xuNote": "爽感難度拉滿"
+   "xuNote": "爽感拉滿，難度也有"
   },
   {
    "id": "steam-2246340",
@@ -1274,12 +1274,13 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T07:46:22.041Z",
+   "updatedAt": "2026-12-29T07:47:40.143Z",
    "nameEn": "Noita",
    "developer": "Nolla Games",
    "released": "2020-10-16",
    "xuScore": 8.5,
-   "xuNote": "什麼叫我好不容易破關了結果是新手教學"
+   "xuNote": "什麼叫我好不容易破關了結果是新手教學",
+   "xuReview": "構築法杖像組程式碼"
   },
   {
    "id": "steam-1337520",
