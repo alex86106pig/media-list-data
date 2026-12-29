@@ -3648,7 +3648,7 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 4040,
+   "min": 4162,
    "ach": [
     24,
     25
@@ -3732,10 +3732,10 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4523,
+   "min": 4703,
    "noAch": true,
    "first": "2026-03-06",
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "2904000": {
    "name": "法術小隊",
@@ -3817,16 +3817,6 @@
    "noAch": true,
    "first": "2026-04-23",
    "last": "2026-05-05"
-  },
-  "3065170": {
-   "name": "Monster Hunter Wilds: Ascendance Beta test",
-   "nameEn": "Monster Hunter Wilds: Ascendance Beta test",
-   "released": "2026-12-11",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/98f73c3635471540b54b69ce386ff23a2ab8d6f4/library_capsule.jpg?t=1796956105",
-   "min": 154,
-   "noAch": true,
-   "first": "2024-11-01",
-   "last": "2025-02-16"
   },
   "3178350": {
    "name": "無雙深淵",
@@ -4348,14 +4338,14 @@
    4920
   ],
   [
+   2868840,
+   "Slay the Spire 2",
+   4703
+  ],
+  [
    1149460,
    "翼星求生 ICARUS",
    4635
-  ],
-  [
-   2868840,
-   "Slay the Spire 2",
-   4523
   ],
   [
    552500,
@@ -4375,7 +4365,7 @@
   [
    2694490,
    "Path of Exile 2",
-   4040
+   4162
   ],
   [
    275850,
@@ -4984,5 +4974,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-29T07:11:21Z"
+ "syncedAt": "2026-12-29T19:59:24Z"
 }
