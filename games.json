@@ -2356,9 +2356,10 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "updatedAt": "2026-12-29T09:11:01.049Z",
    "nameEn": "Deadlock",
-   "developer": "Valve"
+   "developer": "Valve",
+   "xuScore": 6
   },
   {
    "id": "steam-671510",
