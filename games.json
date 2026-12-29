@@ -3,7 +3,9 @@
  "settings": {
   "steamLibrary": true,
   "steamAuto": true,
-  "steamSkip": [],
+  "steamSkip": [
+   3065170
+  ],
   "options": {
    "status": [
     "想玩",
@@ -2848,18 +2850,6 @@
    "released": "2006-11-30"
   },
   {
-   "id": "steam-3065170",
-   "title": "Monster Hunter Wilds: Ascendance Beta test",
-   "steam": 3065170,
-   "createdAt": "2026-12-22T09:10:59.758Z",
-   "tags": [],
-   "platform": "PC",
-   "status": "玩過",
-   "updatedAt": "2026-12-22T09:11:36.440Z",
-   "nameEn": "Monster Hunter Wilds: Ascendance Beta test",
-   "released": "2026-12-11"
-  },
-  {
    "id": "steam-910490",
    "title": "Killsquad",
    "steam": 910490,
@@ -3044,5 +3034,7 @@
    "xuNote": "滿搞笑的"
   }
  ],
- "deleted": {}
+ "deleted": {
+  "steam-3065170": "2026-12-29T09:07:54.934Z"
+ }
 }
