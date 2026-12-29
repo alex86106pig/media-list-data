@@ -772,10 +772,11 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-22T09:11:36.440Z",
+   "updatedAt": "2026-12-29T06:01:33.875Z",
    "nameEn": "Your Mom",
    "developer": "Mom Game",
-   "released": "2025-12-26"
+   "released": "2025-12-26",
+   "xuScore": 7.5
   },
   {
    "id": "steam-764920",
