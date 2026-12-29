@@ -1474,11 +1474,12 @@
    ],
    "platform": "PC",
    "status": "玩過",
-   "updatedAt": "2026-12-29T09:04:30.626Z",
+   "updatedAt": "2026-12-29T09:04:48.213Z",
    "nameEn": "Warhammer 40,000: Darktide",
    "developer": "Fatshark",
    "released": "2022-12-01",
-   "xuScore": 7
+   "xuScore": 7,
+   "xuNote": "就是鼠疫2"
   },
   {
    "id": "steam-527230",
