@@ -409,7 +409,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 721355,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -610,7 +610,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 885150,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -762,7 +762,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18107,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 375323,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -1245,7 +1245,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 211911,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -2946,7 +2946,7 @@
   {
    "id": "3b870cd7c619802a9591edce05d00c0a",
    "createdAt": "2026-08-10T00:45:52.307Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-29T12:38:13.453Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-09",
@@ -2975,9 +2975,10 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1400206,
-   "imdbUpdatedAt": "2026-12-29"
+   "imdbUpdatedAt": "2026-12-29",
+   "zhuNote": "Rocket一直搶別人身體部位真的有夠好笑"
   },
   {
    "id": "3b170cd7c619805eabecc49f296fcf23",
@@ -3129,7 +3130,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1605450,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3243,7 +3244,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 997515,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3391,7 +3392,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172572,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3773,7 +3774,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 656753,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4312,7 +4313,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 465218,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4566,7 +4567,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1133636,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4594,7 +4595,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 306203,
    "imdbUpdatedAt": "2026-12-29"
   },
