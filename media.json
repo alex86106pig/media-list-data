@@ -409,7 +409,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 721460,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -610,7 +610,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 885298,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -762,7 +762,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18125,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 375416,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -1245,7 +1245,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 212015,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -2910,7 +2910,7 @@
   {
    "id": "3b870cd7c6198010aa9fdee8cc512d78",
    "createdAt": "2026-08-10T00:44:52.585Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-29T12:42:18.284Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-09",
@@ -2940,8 +2940,9 @@
    ],
    "imdb": "tt1843866",
    "imdbScore": 7.7,
-   "imdbVotes": 1004658,
-   "imdbUpdatedAt": "2026-12-29"
+   "imdbVotes": 1004350,
+   "imdbUpdatedAt": "2026-12-29",
+   "zhuNote": "娜塔莎漂亮😍這部敘事滿不錯的，還有電梯名場面。"
   },
   {
    "id": "3b870cd7c619802a9591edce05d00c0a",
@@ -2975,7 +2976,7 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1400484,
    "imdbUpdatedAt": "2026-12-29",
    "zhuNote": "Rocket一直搶別人身體部位真的有夠好笑",
@@ -3131,7 +3132,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1606023,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3245,7 +3246,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 997812,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3393,7 +3394,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172632,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -3775,7 +3776,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 656895,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4314,7 +4315,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 465283,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4568,7 +4569,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1135375,
    "imdbUpdatedAt": "2026-12-29"
   },
@@ -4596,7 +4597,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 306271,
    "imdbUpdatedAt": "2026-12-29"
   },
