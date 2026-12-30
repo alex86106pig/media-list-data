@@ -3068,9 +3068,9 @@
     "工藝",
     "線上合作",
     "玩家合作",
+    "自訂角色",
     "沙盒",
     "建造",
-    "自訂角色",
     "玩家對戰"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/ca28e9f8487563163dfd25eb1f6d5e26bde87c18/library_capsule.jpg?t=1793181016",
@@ -3553,8 +3553,8 @@
     "像素風格",
     "逆彈幕",
     "日本動畫",
-    "動作類 Rogue",
     "彈幕",
+    "動作類 Rogue",
     "可愛",
     "輕度 Rogue",
     "2D",
@@ -3648,13 +3648,13 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 4162,
+   "min": 4344,
    "ach": [
     24,
     25
    ],
    "first": "2026-12-12",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3675,7 +3675,7 @@
     "射擊",
     "3D"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1798595915",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1798612553",
    "min": 210,
    "ach": [
     4,
@@ -3732,10 +3732,10 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4703,
+   "min": 4777,
    "noAch": true,
    "first": "2026-03-06",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "2904000": {
    "name": "法術小隊",
@@ -4340,7 +4340,7 @@
   [
    2868840,
    "Slay the Spire 2",
-   4703
+   4777
   ],
   [
    1149460,
@@ -4358,14 +4358,14 @@
    4368
   ],
   [
+   2694490,
+   "Path of Exile 2",
+   4344
+  ],
+  [
    1604030,
    "夜族崛起",
    4284
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   4162
   ],
   [
    275850,
@@ -4974,5 +4974,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-30T06:32:38Z"
+ "syncedAt": "2026-12-30T23:41:01Z"
 }
