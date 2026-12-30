@@ -3675,7 +3675,7 @@
     "射擊",
     "3D"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1798186226",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule.jpg?t=1798595915",
    "min": 210,
    "ach": [
     4,
@@ -4974,5 +4974,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-29T19:59:24Z"
+ "syncedAt": "2026-12-30T06:32:38Z"
 }
