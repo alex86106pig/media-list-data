@@ -5158,7 +5158,10 @@
    "tmdb": "tv/326247",
    "imdb": "tt43613803",
    "createdAt": "2026-12-31T04:30:19.686Z",
-   "updatedAt": "2026-12-31T04:30:19.686Z"
+   "updatedAt": "2026-12-31T04:30:19.686Z",
+   "imdbScore": 8.0,
+   "imdbVotes": 5608,
+   "imdbUpdatedAt": "2026-12-31"
   }
  ],
  "deleted": {}
