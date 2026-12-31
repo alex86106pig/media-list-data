@@ -5168,6 +5168,28 @@
    "imdbScore": 8,
    "imdbVotes": 5608,
    "imdbUpdatedAt": "2026-12-31"
+  },
+  {
+   "id": "290a681189dc6e6b414d99f181328a70",
+   "title": "魂環",
+   "status": "想看",
+   "tags": [
+    "劇情",
+    "搞笑",
+    "奇幻"
+   ],
+   "cover": "https://image.tmdb.org/t/p/w342/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
+   "category": "動畫",
+   "origin": "日本",
+   "popularity": "冷門",
+   "season": "第1季",
+   "premiere": "2026年12月",
+   "episodes": 8,
+   "minutes": 24,
+   "tmdb": "tv/341099",
+   "imdb": "tt50591156",
+   "createdAt": "2026-12-31T06:34:37.181Z",
+   "updatedAt": "2026-12-31T06:34:37.182Z"
   }
  ],
  "deleted": {}
