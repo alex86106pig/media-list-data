@@ -5189,7 +5189,10 @@
    "tmdb": "tv/341099",
    "imdb": "tt50591156",
    "createdAt": "2026-12-31T06:34:37.181Z",
-   "updatedAt": "2026-12-31T06:34:37.182Z"
+   "updatedAt": "2026-12-31T06:34:37.182Z",
+   "imdbScore": 9.0,
+   "imdbVotes": 27,
+   "imdbUpdatedAt": "2026-12-31"
   }
  ],
  "deleted": {}
