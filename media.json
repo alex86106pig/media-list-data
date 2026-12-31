@@ -409,7 +409,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 721540,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -610,7 +610,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 885646,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -762,7 +762,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18144,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 375528,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -1245,7 +1245,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 212120,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -2977,7 +2977,7 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1400766,
    "imdbUpdatedAt": "2026-12-31",
    "zhuNote": "Rocket一直搶別人身體部位真的有夠好笑",
@@ -3133,7 +3133,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1606484,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -3247,7 +3247,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 998083,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -3395,7 +3395,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172678,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -3777,7 +3777,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 657015,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -4316,7 +4316,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 465458,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -4570,7 +4570,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1136869,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -4598,7 +4598,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 306322,
    "imdbUpdatedAt": "2026-12-31"
   },
@@ -5137,6 +5137,28 @@
    "imdbScore": 7.4,
    "imdbVotes": 34827,
    "imdbUpdatedAt": "2026-12-31"
+  },
+  {
+   "id": "01164b253e54d98c84c55512341aec41",
+   "title": "愚者之夜",
+   "status": "想看",
+   "tags": [
+    "劇情",
+    "奇幻",
+    "懸疑"
+   ],
+   "cover": "https://image.tmdb.org/t/p/w342/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
+   "category": "動畫",
+   "origin": "日本",
+   "popularity": "冷門",
+   "season": "全1季",
+   "premiere": "2026年11月",
+   "episodes": 12,
+   "minutes": 25,
+   "tmdb": "tv/326247",
+   "imdb": "tt43613803",
+   "createdAt": "2026-12-31T04:30:19.686Z",
+   "updatedAt": "2026-12-31T04:30:19.686Z"
   }
  ],
  "deleted": {}
