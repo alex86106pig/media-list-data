@@ -969,7 +969,7 @@
   {
    "id": "2ee70cd7c61980f9ad12eeecf2d8c642",
    "createdAt": "2026-01-20T08:07:47.364Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-31T06:35:15.326Z",
    "season": "第1~2季+劇場版",
    "episodes": 25,
    "status": "想推坑",
@@ -981,7 +981,7 @@
     "溫腥"
    ],
    "xuNote": "闔家觀賞溫腥首選",
-   "xuScore": 7,
+   "xuScore": 8,
    "popularity": "普通",
    "category": "動畫",
    "minutes": 23,
@@ -5190,7 +5190,7 @@
    "imdb": "tt50591156",
    "createdAt": "2026-12-31T06:34:37.181Z",
    "updatedAt": "2026-12-31T06:34:37.182Z",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 27,
    "imdbUpdatedAt": "2026-12-31"
   }
