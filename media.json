@@ -273,20 +273,21 @@
   {
    "id": "2f370cd7c6198045b109cd45dac2cb7f",
    "createdAt": "2026-01-25T04:33:36.724Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2026-12-31T05:59:51.374Z",
    "season": "第1季",
    "episodes": 13,
    "status": "想看",
    "origin": "日本",
    "tags": [
+    "搞笑",
     "日常"
    ],
    "popularity": "冷門",
    "category": "動畫",
-   "minutes": 23,
+   "minutes": 27,
    "premiere": "2025年7月",
    "title": "CITY",
-   "cover": "covers/2f370cd7c6198045b109cd45dac2cb7f.webp",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181841-R6fB3bmU5eOE.jpg",
    "themes": [
     {
      "id": "a0efa1ceb04f64f49ea016747ca85aa6",
@@ -308,7 +309,9 @@
    "imdb": "tt33472011",
    "imdbScore": 7.7,
    "imdbVotes": 843,
-   "imdbUpdatedAt": "2026-12-23"
+   "imdbUpdatedAt": "2026-12-23",
+   "anilist": 181841,
+   "enTitle": "CITY THE ANIMATION"
   },
   {
    "id": "39070cd7c61980169195fb189ac8dcd9",
@@ -5159,7 +5162,7 @@
    "imdb": "tt43613803",
    "createdAt": "2026-12-31T04:30:19.686Z",
    "updatedAt": "2026-12-31T04:30:19.686Z",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 5608,
    "imdbUpdatedAt": "2026-12-31"
   }
