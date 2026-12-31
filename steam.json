@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "第一人稱視角"
+    "可製作模組"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -1230,8 +1230,8 @@
     "模擬",
     "農業",
     "工藝",
-    "沙盒",
     "獨立",
+    "沙盒",
     "建造"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg?t=1786554168",
@@ -3732,10 +3732,10 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4777,
+   "min": 4782,
    "noAch": true,
    "first": "2026-03-06",
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "2904000": {
    "name": "法術小隊",
@@ -4340,7 +4340,7 @@
   [
    2868840,
    "Slay the Spire 2",
-   4777
+   4782
   ],
   [
    1149460,
@@ -4974,5 +4974,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2026-12-31T06:25:29Z"
+ "syncedAt": "2026-12-31T19:52:35Z"
 }
