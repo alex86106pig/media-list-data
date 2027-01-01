@@ -376,7 +376,7 @@
     "恐怖",
     "動作",
     "生存",
-    "可製作模組"
+    "第一人稱視角"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/library_600x900.jpg?t=1774538987",
    "min": 448,
@@ -1840,8 +1840,8 @@
     "迷宮探索",
     "動作",
     "類 Rogue",
-    "輕度 Rogue",
     "像素風格",
+    "輕度 Rogue",
     "冒險",
     "程序生成",
     "砍殺",
@@ -3345,8 +3345,8 @@
    "last": "2026-01-25"
   },
   "1954420": {
-   "name": "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
-   "nameEn": "[Riichi City] × [Kaiji: Against All Rules] Collab Confirmed!",
+   "name": "『麻雀一番街』×『莉可麗絲』 復刻聯動決定！",
+   "nameEn": "[Riichi City] × [Rikorisu Rikoiru] Collab Confirmed!",
    "developer": "Formirai Co., Ltd.",
    "released": "2022-09-08",
    "tags": [
@@ -3363,7 +3363,7 @@
     "即時策略",
     "日系角色扮演"
    ],
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/library_600x900_tchinese.jpg?t=1796036574",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/library_600x900_tchinese.jpg?t=1798790899",
    "min": 1959,
    "noAch": true,
    "first": "2023-10-10",
@@ -3648,13 +3648,13 @@
     "冒險"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/c7c5fdc822e3dcb4cc39faf79d90d2d7d9a8834e/library_capsule.jpg?t=1797984923",
-   "min": 4344,
+   "min": 4458,
    "ach": [
     24,
     25
    ],
    "first": "2026-12-12",
-   "last": "2026-12-30"
+   "last": "2027-01-02"
   },
   "2767030": {
    "name": "漫威爭鋒",
@@ -3732,10 +3732,10 @@
     "低容錯"
    ],
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg?t=1797608977",
-   "min": 4782,
+   "min": 4847,
    "noAch": true,
    "first": "2026-03-06",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "2904000": {
    "name": "法術小隊",
@@ -4340,12 +4340,17 @@
   [
    2868840,
    "Slay the Spire 2",
-   4782
+   4847
   ],
   [
    1149460,
    "翼星求生 ICARUS",
    4635
+  ],
+  [
+   2694490,
+   "Path of Exile 2",
+   4458
   ],
   [
    552500,
@@ -4356,11 +4361,6 @@
    2246340,
    "Monster Hunter Wilds",
    4368
-  ],
-  [
-   2694490,
-   "Path of Exile 2",
-   4344
   ],
   [
    1604030,
@@ -4469,7 +4469,7 @@
   ],
   [
    1954420,
-   "『麻雀一番街』×『賭博默示錄 破戒錄篇』 聯動決定！",
+   "『麻雀一番街』×『莉可麗絲』 復刻聯動決定！",
    1959
   ],
   [
@@ -4974,5 +4974,5 @@
   ]
  ],
  "req": "69524631978c",
- "syncedAt": "2027-01-01T06:57:27Z"
+ "syncedAt": "2027-01-01T19:53:52Z"
 }
