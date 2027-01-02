@@ -2734,7 +2734,7 @@
   {
    "id": "3cd70cd7c61980d2b634e3aca4ba48b5",
    "createdAt": "2026-08-31T06:50:54.354Z",
-   "updatedAt": "2027-01-02T14:05:52.595Z",
+   "updatedAt": "2027-01-02T14:05:58.343Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-29",
@@ -2744,7 +2744,7 @@
    "tags": [
     "英雄"
    ],
-   "xuNote": "勇度+浣熊那邊劇情很讚，",
+   "xuNote": "勇度+浣熊那邊劇情很讚",
    "xuScore": 7.5,
    "popularity": "普通",
    "category": "電影",
@@ -2765,7 +2765,8 @@
    "imdb": "tt3896198",
    "imdbScore": 7.6,
    "imdbVotes": 860719,
-   "imdbUpdatedAt": "2027-01-02"
+   "imdbUpdatedAt": "2027-01-02",
+   "xuReview": "格魯特可愛，德雷克好笑，勇度被劇情殺QQ"
   },
   {
    "id": "3cd70cd7c619805ea9d4cdcc05fb6547",
