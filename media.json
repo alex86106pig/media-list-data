@@ -3146,7 +3146,7 @@
   {
    "id": "3b070cd7c61980b885b8cae5754c5103",
    "createdAt": "2026-08-02T14:30:27.394Z",
-   "updatedAt": "2027-01-02T13:01:59.332Z",
+   "updatedAt": "2027-01-02T13:02:02.309Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-01",
@@ -3179,7 +3179,8 @@
    "imdb": "tt0371746",
    "imdbScore": 7.9,
    "imdbVotes": 1269680,
-   "imdbUpdatedAt": "2027-01-02"
+   "imdbUpdatedAt": "2027-01-02",
+   "xuReview": "經典洞窟敲鐵錘，不錯，看到鋼鐵人的第一個角色曲線"
   },
   {
    "id": "3b070cd7c619805ba743d93e6bd5ae5d",
@@ -3222,7 +3223,7 @@
   {
    "id": "3b070cd7c619806599d0e45dfa541fde",
    "createdAt": "2026-08-02T14:30:54.843Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2027-01-02T13:02:22.714Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-01",
@@ -3233,7 +3234,7 @@
    "tags": [
     "英雄"
    ],
-   "xuNote": "超級無聊，索爾被毀滅者打飛而已，看起來根本沒事，珍到底在那邊哭三小",
+   "xuNote": "超級無聊，",
    "xuScore": 5,
    "popularity": "有名",
    "category": "電影",
