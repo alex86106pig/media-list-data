@@ -2964,7 +2964,7 @@
   {
    "id": "3b870cd7c619802a9591edce05d00c0a",
    "createdAt": "2026-08-10T00:45:52.307Z",
-   "updatedAt": "2027-01-02T14:03:47.432Z",
+   "updatedAt": "2027-01-02T14:04:02.236Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-09",
@@ -2996,7 +2996,9 @@
    "imdbVotes": 1401413,
    "imdbUpdatedAt": "2027-01-02",
    "zhuNote": "Rocket一直搶別人身體部位真的有夠好笑",
-   "zhuScore": 7
+   "zhuScore": 7,
+   "xuReview": "感覺一部電影的時間不夠讓這些人感情變好，當年 I am Groot 紅透半邊天",
+   "xuNote": "We are Groot"
   },
   {
    "id": "3b170cd7c619805eabecc49f296fcf23",
