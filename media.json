@@ -3116,7 +3116,7 @@
   {
    "id": "3b070cd7c6198020b032ddfa8e8f6d45",
    "createdAt": "2026-08-02T14:31:21.581Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2027-01-02T13:53:16.327Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-02",
@@ -3127,7 +3127,7 @@
    "tags": [
     "英雄"
    ],
-   "xuNote": "好經典，好爽，但為甚麼浩克後面突然就能控制了",
+   "xuNote": "好經典，好爽，",
    "xuScore": 8,
    "popularity": "霸權",
    "category": "電影",
@@ -3149,7 +3149,8 @@
    "imdb": "tt0848228",
    "imdbScore": 8,
    "imdbVotes": 1607548,
-   "imdbUpdatedAt": "2027-01-02"
+   "imdbUpdatedAt": "2027-01-02",
+   "xuReview": "但為甚麼浩克後面突然就能控制了"
   },
   {
    "id": "3b070cd7c61980b885b8cae5754c5103",
