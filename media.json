@@ -412,7 +412,7 @@
     }
    ],
    "imdb": "tt2861424",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 721728,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -613,7 +613,7 @@
     }
    ],
    "imdb": "tt3032476",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 886085,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -765,7 +765,7 @@
     }
    ],
    "imdb": "tt32612521",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 18185,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -1122,7 +1122,7 @@
     }
    ],
    "imdb": "tt0388629",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 375704,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -1248,7 +1248,7 @@
     }
    ],
    "imdb": "tt2098220",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 212284,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -1551,7 +1551,7 @@
     }
    ],
    "imdb": "tt43691412",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 745,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -2842,11 +2842,10 @@
   {
    "id": "3c470cd7c6198072bcfff58556a42d39",
    "createdAt": "2026-08-22T17:59:27.722Z",
-   "updatedAt": "2026-12-21T09:22:14.510Z",
+   "updatedAt": "2027-01-02T12:57:43.066Z",
    "season": "全1部",
    "episodes": 1,
    "startDate": "2026-08-20",
-   "zhuNote": "整體劇情走向是非常老套的英雄誕生片耶，主角被選中、給予能力、掌握技巧、旁人訴說曾經的失敗、主角突破失敗成功，如果他就此消失在量子領域我覺得比較好看。滿好笑的。",
    "endDate": "2026-08-20",
    "status": "已看完",
    "origin": "歐美",
@@ -2983,7 +2982,7 @@
     }
    ],
    "imdb": "tt2015381",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1401245,
    "imdbUpdatedAt": "2027-01-02",
    "zhuNote": "Rocket一直搶別人身體部位真的有夠好笑",
@@ -3139,7 +3138,7 @@
     }
    ],
    "imdb": "tt0848228",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1607275,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -3253,7 +3252,7 @@
     }
    ],
    "imdb": "tt0800369",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 998546,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -3401,7 +3400,7 @@
     }
    ],
    "imdb": "tt15789038",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 172756,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -3783,7 +3782,7 @@
     }
    ],
    "imdb": "tt2948356",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 657232,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -4322,7 +4321,7 @@
     }
    ],
    "imdb": "tt11126994",
-   "imdbScore": 9.0,
+   "imdbScore": 9,
    "imdbVotes": 465627,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -4576,7 +4575,7 @@
    "title": "沙丘",
    "cover": "covers/2f070cd7c61980258abfc93dbbef6e10.webp",
    "imdb": "tt1160419",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 1139509,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -4604,7 +4603,7 @@
    "title": "超級瑪利歐兄弟電影版",
    "cover": "covers/2f070cd7c61980b58570d3d050f4b85e.webp",
    "imdb": "tt6718170",
-   "imdbScore": 7.0,
+   "imdbScore": 7,
    "imdbVotes": 306438,
    "imdbUpdatedAt": "2027-01-02"
   },
@@ -5165,7 +5164,7 @@
    "imdb": "tt43613803",
    "createdAt": "2026-12-31T04:30:19.686Z",
    "updatedAt": "2026-12-31T04:30:19.686Z",
-   "imdbScore": 8.0,
+   "imdbScore": 8,
    "imdbVotes": 5808,
    "imdbUpdatedAt": "2027-01-02"
   },
